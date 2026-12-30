@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- SEO & Academic Project Metadata -->
+  <meta name="description" content="Explore Dining Guide at Lexis Hibiscus Port Dickson - Compare restaurants, cuisines, operating hours, and visit the official dining page.">
+  <meta name="author" content="IMD318 Corporate Website Group - Universiti Teknologi MARA (UiTM)">
+  <title>Explore Dining | Lexis Hibiscus Port Dickson</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .explore-hero {
+      background:
+        linear-gradient(rgba(6, 70, 83, 0.78), rgba(6, 70, 83, 0.86)),
+        url('https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1600&q=85') center/cover no-repeat;
+      padding: 5.5rem 1.5rem 4.5rem;
+      text-align: center;
+      color: #ffffff;
+    }
+    .explore-hero-inner {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .explore-hero .eyebrow {
+      color: var(--soft-champagne, #e2c391);
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      font-size: 0.75rem;
+      font-weight: 600;
+      margin-bottom: 0.85rem;
+    }
+    .explore-hero h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(2.4rem, 4.8vw, 3.8rem);
+      font-weight: 500;
+      line-height: 1.12;
+      letter-spacing: 1px;
+      color: #ffffff;
+      margin: 0 0 1.1rem;
+    }
+    .explore-hero p {
+      font-size: 0.96rem;
+      line-height: 1.75;
+      color: rgba(248, 240, 231, 0.92);
+      max-width: 600px;
+      margin: 0 auto 2rem;
+    }
+    .cta-btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      justify-content: center;
+      align-items: center;
+    }
+    .btn-gold-solid {
+      display: inline-block;
+      padding: 0.85rem 1.75rem;
+      background: var(--soft-champagne, #e2c391) !important;
+      color: #064653 !important;
+      border: 1px solid var(--soft-champagne, #e2c391) !important;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      text-decoration: none;
+      border-radius: 2px;
+      transition: all 0.25s ease;
+    }
+    .btn-gold-solid:hover { background: #edd5ab !important; transform: translateY(-2px); }
+    .btn-ghost-outline {
+      display: inline-block;
+      padding: 0.85rem 1.75rem;
+      background: transparent !important;
+      color: var(--soft-champagne, #e2c391) !important;
+      border: 1px solid var(--soft-champagne, #e2c391) !important;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      text-decoration: none;
+      border-radius: 2px;
+      transition: all 0.25s ease;
+    }
+    .btn-ghost-outline:hover {
+      background: var(--soft-champagne, #e2c391) !important;
+      color: #064653 !important;
+      transform: translateY(-2px);
+    }
+    .cuisine-highlights {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 3.5rem;
+    }
+    .cuisine-card {
+      background: #ffffff;
+      padding: 1.75rem;
+      border-left: 3px solid var(--soft-champagne, #e2c391);
+      box-shadow: 0 8px 24px rgba(6, 70, 83, 0.06);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .cuisine-card:hover { transform: translateY(-5px); box-shadow: 0 14px 28px rgba(6, 70, 83, 0.12); }
+    .cuisine-card small { color: var(--hibiscus-rose, #d98290); font-size: 0.68rem; letter-spacing: 2px; text-transform: uppercase; font-weight: 700; }
+    .cuisine-card h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.55rem; color: var(--midnight-teal, #064653); margin: 0.35rem 0 0.5rem; }
+    .cuisine-card p { font-size: 0.86rem; color: var(--charcoal-slate, #4a5955); line-height: 1.6; margin: 0; }
+    .guide-table-wrap { overflow-x: auto; background: #ffffff; border-top: 4px solid var(--midnight-teal, #064653); box-shadow: 0 12px 30px rgba(6, 70, 83, 0.08); }
+    .guide-table { width: 100%; border-collapse: collapse; min-width: 680px; font-size: 0.9rem; }
+    .guide-table th, .guide-table td { padding: 1rem 1.25rem; text-align: left; border-bottom: 1px solid rgba(6, 70, 83, 0.12); }
+    .guide-table th { background: var(--midnight-teal, #064653); color: var(--soft-champagne, #e2c391); font-size: 0.72rem; letter-spacing: 1.5px; text-transform: uppercase; font-weight: 600; }
+    .guide-table td { color: var(--charcoal-slate, #4a5955); }
+    .guide-table tbody tr:hover { background: rgba(6, 70, 83, 0.03); }
+    .guide-table tr:last-child td { border-bottom: none; }
+    .guide-table a { color: var(--midnight-teal, #064653); font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--soft-champagne, #e2c391); white-space: nowrap; }
+    .official-cta-box {
+      margin-top: 3.5rem;
+      padding: 2.5rem;
+      background: var(--midnight-teal, #064653);
+      color: var(--warm-ivory, #f8f0e7);
+      border-top: 4px solid var(--soft-champagne, #e2c391);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1.5rem;
+    }
+    .official-cta-box h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 2rem; color: #ffffff; margin: 0 0 0.35rem; }
+    .official-cta-box p { font-size: 0.9rem; color: rgba(248, 240, 231, 0.85); max-width: 540px; margin: 0; line-height: 1.6; }
+    .official-cta-box .cta-btn-group { justify-content: flex-start; }
+  </style>
+</head>
+<body>
+
+  <!-- Utility & Accessibility Bar -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="a11y-controls" aria-label="Accessibility Options">
+        <span>Accessibility:</span>
+        <button type="button" onclick="toggleTextSize()">A+ Text Size</button>
+        <button type="button" onclick="toggleTextOnly()">Text-Only Mode</button>
+        <a href="#main-content" style="color: var(--soft-champagne); margin-left: 0.5rem;">Skip to Content</a>
+      </div>
+      <form class="site-search-form" onsubmit="handleSiteSearch(event)">
+        <label for="siteSearch" style="display:none;">Search Website</label>
+        <input type="text" id="siteSearch" placeholder="Search venues, Japanese, reserve...">
+        <button type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <div class="brand-emblem">LH</div>
+        <div class="brand-text">
+          <span>Lexis Hibiscus</span>
+          <span>Port Dickson &bull; Malaysia</span>
+        </div>
+      </a>
+      <button type="button" class="mobile-toggle" onclick="toggleMobileMenu()" aria-label="Toggle Menu">&#9776;</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="accommodation.html">Accommodation</a>
+        <a href="facilities.html">Facilities</a>
+        <a href="dining.html" class="active">Dining</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="dining-reservation.html" class="btn-champagne">Book Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="explore-hero" id="main-content">
+    <div class="explore-hero-inner">
+      <div class="eyebrow">Culinary Directory &amp; Guide</div>
+      <h1>Explore Our Dining Collection</h1>
+      <p>Compare all six dining venues at Lexis Hibiscus Port Dickson at a glance, or head straight to the official resort dining page for the latest menus and promotions.</p>
+      <div class="cta-btn-group">
+       
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content: Highlights & Comparison Table -->
+  <section class="section-ivory">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow rose">At A Glance</div>
+        <h2 style="color: var(--midnight-teal);">Choose Your Dining Style</h2>
+        <p style="color: var(--charcoal-slate);">Find the right spot for morning buffets, authentic Japanese cuisine, casual coffee, or sunset Western dining.</p>
+      </div>
+
+      <div class="cuisine-highlights">
+        <div class="cuisine-card">
+          <small>Buffet &amp; All-Day</small>
+          <h3>Local &amp; International</h3>
+          <p>Full breakfast and dinner spreads at Roselle Coffee House with extra seating at Horizon Deck.</p>
+        </div>
+        <div class="cuisine-card">
+          <small>Specialty Dining</small>
+          <h3>Japanese &amp; Western</h3>
+          <p>Savour fresh sashimi at UMI Japanese Restaurant or modern Western plates at Wave Dining.</p>
+        </div>
+        <div class="cuisine-card">
+          <small>Cafés &amp; Lounges</small>
+          <h3>Coffee &amp; Pastries</h3>
+          <p>Relax with freshly brewed drinks, cakes, and light bites at Coralz Bistro and Captain Lounge.</p>
+        </div>
+      </div>
+
+      <div class="guide-table-wrap">
+        <table class="guide-table">
+          <thead>
+            <tr>
+              <th>Venue</th>
+              <th>Cuisine / Style</th>
+              <th>Location</th>
+              <th>Hours</th>
+              <th>Details</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Roselle Coffee House</strong></td>
+              <td>All-Day Local &amp; International Buffet</td>
+              <td>Ground Floor, Main Building</td>
+              <td>6:30 AM – 11:00 PM</td>
+              <td><a href="roselle.html">View &rarr;</a></td>
+            </tr>
+            <tr>
+              <td><strong>UMI Japanese Restaurant</strong></td>
+              <td>Authentic Japanese Cuisine</td>
+              <td>Ground Floor, Main Building</td>
+              <td>12:00 PM – 10:00 PM</td>
+              <td><a href="umi.html">View &rarr;</a></td>
+            </tr>
+            <tr>
+              <td><strong>Coralz Bistro</strong></td>
+              <td>Casual Café, Pastries &amp; Coffee</td>
+              <td>Ground Floor, Main Building</td>
+              <td>7:00 AM – 10:00 PM</td>
+              <td><a href="coralz.html">View &rarr;</a></td>
+            </tr>
+            <tr>
+              <td><strong>Captain Lounge</strong></td>
+              <td>Lounge, Cakes &amp; Light Bites</td>
+              <td>Ground Level, Lighthouse Club</td>
+              <td>Daily</td>
+              <td><a href="captain-lounge.html">View &rarr;</a></td>
+            </tr>
+            <tr>
+              <td><strong>Wave Dining</strong></td>
+              <td>Modern Western Cuisine</td>
+              <td>2nd Floor, Lighthouse Club</td>
+              <td>7:00 AM – 10:00 PM</td>
+              <td><a href="wave-dining.html">View &rarr;</a></td>
+            </tr>
+            <tr>
+              <td><strong>Horizon Deck</strong></td>
+              <td>Multi-Function Extension Space</td>
+              <td>2nd Floor, Main Building</td>
+              <td>Events &amp; Peak Hours</td>
+              <td><a href="horizon-deck.html">View &rarr;</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="official-cta-box">
+        <div>
+          <h3>Visit the Official Dining Page</h3>
+          <p>For live seasonal menus, buffet pricing, and official dining announcements, explore the Lexis Hibiscus Port Dickson official website.</p>
+        </div>
+        <div class="cta-btn-group">
+          <a href="dining.html" class="btn-ghost-outline">&larr; Back to Dining</a>
+          <a href="https://www.lexishibiscuspd.com/dining" target="_blank" rel="noopener" class="btn-gold-solid">Official Dining Website &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <div class="brand-logo" style="margin-bottom: 1rem;">
+            <div class="brand-emblem">LH</div>
+            <div class="brand-text"><span>Lexis Hibiscus</span><span>Port Dickson</span></div>
+          </div>
+          <p style="font-size: 0.88rem; color: rgba(248,240,231,0.78); max-width: 340px;">An iconic luxury beach resort managed by Lexis Hotel Group, celebrating Malaysian heritage and overwater tranquility.</p>
+        </div>
+        <div>
+          <h4 class="footer-heading">Site Map</h4>
+          <ul class="sitemap-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us &amp; Profile</a></li>
+            <li><a href="accommodation.html">Rooms &amp; Villas</a></li>
+            <li><a href="facilities.html">Facilities &amp; Activities</a></li>
+            <li><a href="dining.html">Restaurants &amp; Dining</a></li>
+            <li><a href="gallery.html">Photo Gallery</a></li>
+            <li><a href="dining-reservation.html">Dining Reservations</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4 class="footer-heading">Dining Desk</h4>
+          <p>&#128205; 12th Mile, Jalan Pantai, Pasir Panjang, 71250 Port Dickson, Negeri Sembilan</p>
+          <p>&#128222; +606-660 2626</p>
+          <p>&#9993; reservations@lexishibiscuspd.com</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Lexis Hibiscus Port Dickson (Academic Corporate Project &ndash; UiTM IMD318).</span>
+        <span>Created: Nov 2026 | Last Updated: Dec 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button type="button" id="backToTop" aria-label="Back to top" style="
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    width: 44px;
+    height: 44px;
+    border: 1px solid var(--soft-champagne, #e2c391);
+    background: var(--midnight-teal, #064653);
+    color: var(--soft-champagne, #e2c391);
+    font-size: 1.2rem;
+    cursor: pointer;
+    border-radius: 4px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease, transform 0.25s ease;
+    z-index: 999;
+  ">&#8593;</button>
+
+  <!-- Interactive Scripts -->
+  <script>
+    function toggleMobileMenu() { document.getElementById('navLinks').classList.toggle('show'); }
+
+    function toggleTextSize() {
+      const active = document.body.classList.toggle('large-text');
+      localStorage.setItem('a11yLargeText', active ? 'on' : 'off');
+    }
+
+    function toggleTextOnly() {
+      const active = document.body.classList.toggle('text-only-mode');
+      localStorage.setItem('a11yTextOnly', active ? 'on' : 'off');
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      if (localStorage.getItem('a11yLargeText') === 'on') document.body.classList.add('large-text');
+      if (localStorage.getItem('a11yTextOnly') === 'on') document.body.classList.add('text-only-mode');
+    });
+
+    function handleSiteSearch(e) {
+      e.preventDefault();
+      const q = document.getElementById('siteSearch').value.toLowerCase().trim();
+      if (!q) return;
+
+      if (q.includes('umi') || q.includes('japanese') || q.includes('japan') || q.includes('sushi') || q.includes('sashimi')) {
+        window.location.href = 'umi.html';
+      } else if (q.includes('roselle') || q.includes('buffet') || q.includes('coffee house') || q.includes('breakfast')) {
+        window.location.href = 'roselle.html';
+      } else if (q.includes('coralz') || q.includes('bistro') || q.includes('pastry') || q.includes('pastries') || q.includes('ice cream')) {
+        window.location.href = 'coralz.html';
+      } else if (q.includes('captain') || q.includes('lounge') || q.includes('cake') || q.includes('sandwich')) {
+        window.location.href = 'captain-lounge.html';
+      } else if (q.includes('wave') || q.includes('western') || q.includes('steak')) {
+        window.location.href = 'wave-dining.html';
+      } else if (q.includes('horizon') || q.includes('deck') || q.includes('extension')) {
+        window.location.href = 'horizon-deck.html';
+      } else if (q.includes('reserve') || q.includes('reservation') || q.includes('book') || q.includes('in-room') || q.includes('in room') || q.includes('table')) {
+        window.location.href = 'dining-reservation.html';
+      } else if (q.includes('explore') || q.includes('compare') || q.includes('guide') || q.includes('directory')) {
+        window.location.href = 'explore-dining.html';
+      } else if (q.includes('food') || q.includes('eat') || q.includes('dining') || q.includes('restaurant') || q.includes('menu')) {
+        window.location.href = 'dining.html';
+      } else if (q.includes('room') || q.includes('villa') || q.includes('suite') || q.includes('stay')) {
+        window.location.href = 'accommodation.html';
+      } else if (q.includes('pool') || q.includes('spa') || q.includes('facility') || q.includes('activity')) {
+        window.location.href = 'facilities.html';
+      } else if (q.includes('photo') || q.includes('gallery') || q.includes('picture')) {
+        window.location.href = 'gallery.html';
+      } else if (q.includes('about') || q.includes('history') || q.includes('profile')) {
+        window.location.href = 'about.html';
+      } else if (q.includes('home')) {
+        window.location.href = 'index.html';
+      } else {
+        alert('No exact match found for "' + q + '". Showing all dining options.');
+        window.location.href = 'explore-dining.html';
+      }
+    }
+
+    const backToTopBtn = document.getElementById('backToTop');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 300) {
+        backToTopBtn.style.opacity = '1';
+        backToTopBtn.style.pointerEvents = 'auto';
+      } else {
+        backToTopBtn.style.opacity = '0';
+        backToTopBtn.style.pointerEvents = 'none';
+      }
+    });
+    backToTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    const revealItems = document.querySelectorAll('section, .cuisine-card, .guide-table-wrap, .official-cta-box');
+    revealItems.forEach(el => el.classList.add('reveal'));
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    revealItems.forEach(el => revealObserver.observe(el));
+  </script>
+</body>
+</html>

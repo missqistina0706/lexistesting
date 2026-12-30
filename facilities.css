@@ -1,0 +1,426 @@
+
+/* ==================================
+   FACILITIES PAGE - LEXIS HIBISCUS
+   ================================== */
+
+.facilities-hero {
+    min-height: 75vh;
+    background:
+        linear-gradient(rgba(6,70,83,0.55), rgba(4,50,59,0.82)),
+        url("images/facilities-hero.jpg") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--warm-ivory);
+    padding: 5rem 1.5rem;
+}
+
+.facilities-hero-content {
+    max-width: 780px;
+}
+
+.facilities-hero h1 {
+    font-size: clamp(2.8rem, 6vw, 5rem);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 1.2rem;
+}
+
+.facilities-hero p {
+    max-width: 650px;
+    margin: 0 auto 2rem;
+    font-size: 1rem;
+    color: rgba(248,240,231,0.9);
+}
+
+.fac-intro {
+    background: var(--warm-ivory);
+    padding: 5rem 0;
+    text-align: center;
+}
+
+.fac-intro-inner {
+    max-width: 780px;
+}
+
+.fac-intro h2 {
+    color: var(--midnight-teal);
+    font-size: 2.6rem;
+    margin-bottom: 1rem;
+}
+
+.fac-intro p {
+    color: var(--text-muted);
+}
+
+.fac-section {
+    padding: 5rem 0;
+}
+
+.fac-dark {
+    background: var(--midnight-teal);
+    color: var(--warm-ivory);
+}
+
+.fac-light {
+    background: var(--warm-ivory);
+    color: var(--text-dark);
+}
+
+.fac-activity {
+    background: var(--dark-teal-deep);
+    color: var(--warm-ivory);
+}
+
+.fac-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 3rem;
+}
+
+.fac-heading h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+}
+
+.fac-heading p {
+    opacity: 0.8;
+}
+
+.fac-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.fac-card {
+    background: var(--dark-teal-deep);
+    border: 1px solid rgba(217,183,126,0.25);
+    transition: var(--transition);
+}
+
+.fac-card:hover,
+.activity-card:hover,
+.fac-small-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--soft-champagne);
+}
+
+.fac-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.fac-card-content {
+    padding: 1.5rem;
+}
+
+.fac-number {
+    color: var(--soft-champagne);
+    font-size: 0.68rem;
+    letter-spacing: 0.16em;
+    font-weight: 600;
+}
+
+.fac-card h3 {
+    color: var(--warm-ivory);
+    font-size: 1.5rem;
+    margin: 0.6rem 0;
+}
+
+.fac-card p {
+    color: rgba(248,240,231,0.75);
+    font-size: 0.88rem;
+}
+
+.fac-feature {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    background: #ffffff;
+    align-items: center;
+    box-shadow: 0 12px 35px rgba(6,70,83,0.1);
+}
+
+.fac-feature-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.fac-feature-text {
+    padding: 2.5rem;
+}
+
+.fac-feature-text h3 {
+    color: var(--midnight-teal);
+    font-size: 2rem;
+    margin: 0.8rem 0;
+}
+
+.fac-feature-text p {
+    color: var(--text-muted);
+    margin-bottom: 1.5rem;
+}
+
+.fac-text-link {
+    color: var(--dusty-rose);
+    font-weight: 600;
+}
+
+.fac-text-link:hover {
+    color: var(--midnight-teal);
+}
+
+
+
+/* Outdoor Facilities - Small Cards Layout */
+
+.fac-small-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto 0;
+    padding: 0 15px;
+    box-sizing: border-box;
+}
+
+.fac-small-card {
+    width: 100%;
+    border: 1px solid var(--soft-champagne);
+    border-radius: 12px;
+    overflow: hidden;
+    box-sizing: border-box;
+    background: #ffffff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.fac-small-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+}
+
+.fac-small-card .fac-card-content {
+    padding: 20px;
+    background: #ffffff;
+}
+
+.fac-small-card h3 {
+    color: var(--midnight-teal);
+    padding: 1rem 1.2rem 0.3rem;
+    font-size: 1.5rem;
+}
+
+.fac-small-card p {
+    padding: 0 1.2rem;
+    color: var(--text-muted);
+    font-size: 0.88rem;
+}
+
+/* Outdoor Swimming Pool */
+
+.fac-feature {
+    border: 1px solid var(--soft-champagne);
+    border-radius: 12px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.fac-feature-image {
+    overflow: hidden;
+}
+
+.fac-feature-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+}
+
+.activity-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.activity-card {
+    background: var(--midnight-teal);
+    border: 1px solid rgba(217,183,126,0.25);
+    transition: var(--transition);
+    overflow: hidden;
+}
+
+.activity-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.activity-card:hover img {
+    transform: scale(1.05);
+}
+
+.activity-content {
+    padding: 1.4rem;
+}
+
+.activity-content span {
+    color: var(--blush-pink);
+    font-size: 0.68rem;
+    letter-spacing: 0.15em;
+}
+
+.activity-content h3 {
+    color: var(--warm-ivory);
+    font-size: 1.5rem;
+    margin: 0.6rem 0;
+}
+
+.activity-content p {
+    color: rgba(248,240,231,0.78);
+    font-size: 0.87rem;
+}
+
+.activity-note {
+    margin-top: 2.5rem;
+    padding: 1.5rem;
+    border-left: 4px solid var(--blush-pink);
+    background: rgba(255,255,255,0.07);
+}
+
+.activity-note strong {
+    color: var(--soft-champagne);
+}
+
+.activity-note p {
+    color: rgba(248,240,231,0.8);
+    font-size: 0.88rem;
+    margin-top: 0.5rem;
+}
+
+.fac-closing {
+    background:
+        linear-gradient(rgba(6,70,83,0.85), rgba(4,50,59,0.9)),
+        url("images/facilities-closing.jpg") center/cover no-repeat;
+    color: var(--warm-ivory);
+    text-align: center;
+    padding: 5rem 1.5rem;
+}
+
+.fac-closing h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin-bottom: 1rem;
+}
+
+.fac-closing p {
+    max-width: 650px;
+    margin: 0 auto 2rem;
+    color: rgba(248,240,231,0.85);
+}
+
+/* Responsive Design */
+
+@media (max-width: 960px) {
+    .fac-grid,
+    .activity-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .fac-feature {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .fac-grid,
+    .activity-grid,
+    .fac-small-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .fac-feature-image img {
+        height: 280px;
+    }
+
+    .fac-feature-text {
+        padding: 1.5rem;
+    }
+
+    .facilities-hero {
+        min-height: 60vh;
+    }
+}
+
+
+
+/* Clickable Facilities and Activities */
+
+.fac-card img,
+.fac-small-card img,
+.activity-card img,
+.fac-feature-image img {
+    cursor: pointer;
+}
+
+.fac-card img,
+.fac-small-card img,
+.activity-card img,
+.fac-feature-image img {
+    transition: transform 0.5s ease;
+}
+
+.fac-card img:hover,
+.fac-small-card img:hover,
+.activity-card img:hover,
+.fac-feature-image img:hover {
+    transform: scale(1.04);
+}
+
+/* Facility and Activity Names Hover */
+
+.fac-card h3 a,
+.fac-small-card h3 a,
+.activity-card h3 a,
+.fac-feature-text h3 a {
+    color: inherit;
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.fac-card h3 a:hover,
+.fac-small-card h3 a:hover,
+.activity-card h3 a:hover,
+.fac-feature-text h3 a:hover {
+    color: var(--blush-pink);
+}
+
+/* Explore More Hover Effect */
+
+.fac-card-content a,
+.activity-content a,
+.fac-feature-text a {
+    display: inline-block;
+    color: var(--soft-champagne);
+    text-decoration: none;
+    font-weight: 600;
+    opacity: 1;
+    visibility: visible;
+    transition: var(--transition);
+}
+
+.fac-card-content a:hover,
+.activity-content a:hover,
+.fac-feature-text a:hover {
+    color: var(--blush-pink);
+    text-shadow: 0 0 8px rgba(232, 160, 168, 0.6);
+    transform: translateX(5px);
+    opacity: 1;
+    visibility: visible;
+}

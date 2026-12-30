@@ -1,0 +1,1258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Luxury Editorial Photo and Video Gallery of Lexis Hibiscus Port Dickson - Rooms, Dining, Facilities, LexSpa, and Weddings.">
+  <meta name="author" content="IMD318 Corporate Website Group - Universiti Teknologi MARA (UiTM)">
+  <meta name="date" content="2026-12-28">
+  <title>Photo & Video Gallery | Lexis Hibiscus Port Dickson</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    /* =========================================================
+       LUXURY EDITORIAL PHOTO & VIDEO GALLERY
+       Theme: Midnight Teal, Warm Ivory & Champagne Gold
+       ========================================================= */
+    :root {
+      --lx-deep: #032229;
+      --lx-teal: #04323b;
+      --lx-teal-mid: #064653;
+      --lx-ivory: #f8f0e7;
+      --lx-gold: #c8a25d;
+      --lx-gold-soft: #dfbe82;
+      --lx-line: rgba(200, 162, 93, 0.28);
+      --lx-serif: 'Cormorant Garamond', Georgia, serif;
+      --lx-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    body {
+      background-color: var(--lx-deep);
+      color: var(--lx-ivory);
+      font-family: var(--lx-sans);
+    }
+
+    /* 1. Cinematic Hero Banner */
+    .lx-hero {
+      position: relative;
+      height: 58vh;
+      min-height: 400px;
+      background: linear-gradient(to bottom, rgba(3, 34, 41, 0.55) 0%, rgba(3, 34, 41, 0.82) 75%, var(--lx-deep) 100%),
+                  url('images/hero-lexis.jpg') center/cover no-repeat,
+                  url('bunga raya.jpeg') center/cover no-repeat;
+      display: flex;
+      align-items: flex-end;
+      padding: 4.5rem 0 3.5rem;
+      border-bottom: 1px solid var(--lx-line);
+    }
+
+    .lx-hero-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 2rem;
+    }
+
+    .lx-eyebrow {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.3em;
+      color: var(--lx-gold-soft);
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .lx-eyebrow::before {
+      content: '';
+      width: 34px;
+      height: 1px;
+      background: var(--lx-gold);
+    }
+
+    .lx-hero h1 {
+      font-family: var(--lx-serif);
+      font-size: clamp(2.9rem, 6vw, 5rem);
+      font-weight: 400;
+      line-height: 1.02;
+      color: #ffffff;
+      margin: 0;
+      letter-spacing: 0.02em;
+    }
+
+    .lx-hero h1 em {
+      font-style: italic;
+      color: var(--lx-gold-soft);
+    }
+
+    .lx-hero-meta {
+      max-width: 390px;
+      border-left: 1px solid var(--lx-gold);
+      padding-left: 1.35rem;
+    }
+
+    .lx-hero-meta p {
+      font-size: 0.9rem;
+      line-height: 1.68;
+      color: rgba(248, 240, 231, 0.84);
+      margin: 0 0 0.75rem 0;
+      font-weight: 300;
+    }
+
+    .lx-hero-stat {
+      font-family: var(--lx-serif);
+      font-style: italic;
+      font-size: 1.08rem;
+      color: var(--lx-gold-soft);
+    }
+
+    /* 2. Minimal Luxury Sticky Filter Bar */
+    .lx-controls-bar {
+      background: rgba(3, 34, 41, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--lx-line);
+      padding: 1.15rem 0;
+      position: sticky;
+      top: 72px;
+      z-index: 800;
+    }
+
+    .lx-controls-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+    }
+
+    .lx-media-switch {
+      display: inline-flex;
+      border: 1px solid var(--lx-line);
+      padding: 0.2rem;
+      background: rgba(6, 70, 83, 0.25);
+    }
+
+    .lx-switch-btn {
+      background: transparent;
+      border: none;
+      color: rgba(248, 240, 231, 0.72);
+      font-family: var(--lx-sans);
+      font-size: 0.7rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      padding: 0.55rem 1.35rem;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .lx-switch-btn.active {
+      background: var(--lx-gold);
+      color: var(--lx-deep);
+    }
+
+    .lx-cat-tabs {
+      display: flex;
+      gap: 1.65rem;
+      flex-wrap: wrap;
+    }
+
+    .lx-cat-btn {
+      background: none;
+      border: none;
+      color: rgba(248, 240, 231, 0.65);
+      font-family: var(--lx-sans);
+      font-size: 0.72rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      padding: 0.45rem 0;
+      position: relative;
+      cursor: pointer;
+      transition: color 0.3s ease;
+    }
+
+    .lx-cat-btn::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 1px;
+      background: var(--lx-gold);
+      transition: width 0.35s ease;
+    }
+
+    .lx-cat-btn:hover,
+    .lx-cat-btn.active {
+      color: var(--lx-gold-soft);
+    }
+
+    .lx-cat-btn.active::after {
+      width: 100%;
+    }
+
+    /* 3. Gallery Container */
+    .lx-section {
+      padding: 3.5rem 0 5.5rem;
+      background: radial-gradient(circle at top right, rgba(6, 70, 83, 0.35), transparent 55%), var(--lx-deep);
+    }
+
+    .lx-grid-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 2rem;
+      padding-bottom: 0.85rem;
+      border-bottom: 1px solid rgba(248, 240, 231, 0.12);
+    }
+
+    .lx-grid-meta h2 {
+      font-family: var(--lx-serif);
+      font-size: 1.55rem;
+      font-weight: 400;
+      color: var(--lx-ivory);
+      margin: 0;
+    }
+
+    .lx-count {
+      font-family: var(--lx-serif);
+      font-style: italic;
+      font-size: 1.05rem;
+      color: var(--lx-gold-soft);
+    }
+
+    /* 4. Asymmetric 12-Column Editorial Grid */
+    .lx-grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 1.5rem;
+      grid-auto-flow: dense;
+    }
+
+    .lx-card {
+      position: relative;
+      overflow: hidden;
+      cursor: pointer;
+      background: var(--lx-teal);
+      border: 1px solid rgba(200, 162, 93, 0.2);
+      transition: border-color 0.4s ease, transform 0.5s ease;
+    }
+
+    .lx-card.hide { display: none !important; }
+
+    .lx-card:hover {
+      border-color: var(--lx-gold);
+    }
+
+    /* Column spans for magazine rhythm */
+    .span-12 { grid-column: span 12; height: 470px; }
+    .span-8  { grid-column: span 8;  height: 410px; }
+    .span-7  { grid-column: span 7;  height: 400px; }
+    .span-6  { grid-column: span 6;  height: 370px; }
+    .span-5  { grid-column: span 5;  height: 400px; }
+    .span-4  { grid-column: span 4;  height: 390px; }
+
+    .lx-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1), filter 0.6s ease;
+      filter: brightness(0.86) contrast(1.04);
+    }
+
+    .lx-card:hover img {
+      transform: scale(1.06);
+      filter: brightness(0.96) contrast(1.06);
+    }
+
+    /* Luxury Overlay Gradient */
+    .lx-overlay {
+      position: absolute;
+      inset: 0;
+      padding: 1.8rem 2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      background: linear-gradient(to top, rgba(3, 28, 34, 0.92) 0%, rgba(3, 28, 34, 0.28) 46%, rgba(3, 28, 34, 0.08) 100%);
+      pointer-events: none;
+    }
+
+    .lx-top-badges {
+      position: absolute;
+      top: 1.35rem;
+      left: 1.5rem;
+      right: 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      pointer-events: none;
+    }
+
+    .lx-badge {
+      font-size: 0.62rem;
+      text-transform: uppercase;
+      letter-spacing: 0.22em;
+      padding: 0.32rem 0.78rem;
+      background: rgba(3, 34, 41, 0.78);
+      border: 1px solid rgba(200, 162, 93, 0.45);
+      color: var(--lx-gold-soft);
+      backdrop-filter: blur(4px);
+    }
+
+    .lx-num {
+      font-family: var(--lx-serif);
+      font-style: italic;
+      font-size: 1.25rem;
+      color: rgba(248, 240, 231, 0.85);
+    }
+
+    /* Video Play Button */
+    .lx-play-ring {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      border: 1px solid rgba(223, 190, 130, 0.85);
+      background: rgba(3, 34, 41, 0.55);
+      backdrop-filter: blur(5px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--lx-gold-soft);
+      font-size: 1.3rem;
+      padding-left: 4px;
+      transition: all 0.35s ease;
+    }
+
+    .lx-card:hover .lx-play-ring {
+      background: var(--lx-gold);
+      color: var(--lx-deep);
+      transform: translate(-50%, -50%) scale(1.1);
+    }
+
+    .lx-cat {
+      font-size: 0.64rem;
+      text-transform: uppercase;
+      letter-spacing: 0.26em;
+      color: var(--lx-gold-soft);
+      margin-bottom: 0.35rem;
+    }
+
+    .lx-title {
+      font-family: var(--lx-serif);
+      font-size: clamp(1.4rem, 2.1vw, 2.05rem);
+      font-weight: 400;
+      color: #ffffff;
+      margin: 0 0 0.3rem 0;
+      line-height: 1.15;
+    }
+
+    .lx-desc-preview {
+      font-size: 0.82rem;
+      color: rgba(248, 240, 231, 0.78);
+      max-width: 520px;
+      margin: 0 0 0.6rem 0;
+      font-weight: 300;
+      opacity: 0;
+      transform: translateY(8px);
+      transition: all 0.4s ease;
+    }
+
+    .lx-gold-line {
+      width: 36px;
+      height: 1px;
+      background: var(--lx-gold);
+      transition: width 0.45s ease;
+    }
+
+    .lx-card:hover .lx-desc-preview {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .lx-card:hover .lx-gold-line {
+      width: 96px;
+    }
+
+    /* 5. Editorial Quote Strip */
+    .lx-quote-band {
+      background: linear-gradient(135deg, #064653 0%, #032229 100%);
+      border-top: 1px solid var(--lx-line);
+      border-bottom: 1px solid var(--lx-line);
+      padding: 4.5rem 1.5rem;
+      text-align: center;
+    }
+
+    .lx-quote-band blockquote {
+      font-family: var(--lx-serif);
+      font-style: italic;
+      font-size: clamp(1.5rem, 3vw, 2.3rem);
+      font-weight: 400;
+      max-width: 820px;
+      margin: 0 auto 1rem;
+      color: var(--lx-ivory);
+    }
+
+    .lx-quote-band span {
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.28em;
+      color: var(--lx-gold-soft);
+    }
+
+    /* 6. Cinematic Lightbox Modal */
+    .lx-lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 18, 22, 0.96);
+      z-index: 3000;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      backdrop-filter: blur(8px);
+    }
+
+    .lx-lightbox.open { display: flex; }
+
+    .lx-lb-inner {
+      max-width: 1020px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .lx-lb-media {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+    }
+
+    .lx-lb-media img {
+      max-width: 100%;
+      max-height: 68vh;
+      object-fit: contain;
+      border: 1px solid rgba(200, 162, 93, 0.45);
+      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.65);
+    }
+
+    .lx-lb-video-wrap {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      max-height: 68vh;
+      background: #000000;
+      border: 1px solid rgba(200, 162, 93, 0.45);
+    }
+
+    .lx-lb-video-wrap iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    .lx-lb-details {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      margin-top: 1.4rem;
+      border-top: 1px solid var(--lx-line);
+      padding-top: 1.15rem;
+    }
+
+    .lx-lb-details h3 {
+      font-family: var(--lx-serif);
+      font-size: 1.8rem;
+      font-weight: 400;
+      color: var(--lx-gold-soft);
+      margin: 0 0 0.25rem 0;
+    }
+
+    .lx-lb-details p {
+      font-size: 0.86rem;
+      color: rgba(248, 240, 231, 0.82);
+      max-width: 600px;
+      margin: 0;
+      font-weight: 300;
+    }
+
+    .lx-lb-controls {
+      display: flex;
+      gap: 0.65rem;
+    }
+
+    .lx-lb-controls button {
+      background: transparent;
+      border: 1px solid var(--lx-gold);
+      color: var(--lx-gold-soft);
+      padding: 0.55rem 1.3rem;
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .lx-lb-controls button:hover {
+      background: var(--lx-gold);
+      color: var(--lx-deep);
+    }
+
+    .lx-lb-close {
+      position: fixed;
+      top: 1.25rem;
+      right: 1.85rem;
+      background: none;
+      border: none;
+      color: var(--lx-ivory);
+      font-size: 2.5rem;
+      font-weight: 300;
+      cursor: pointer;
+      line-height: 1;
+    }
+
+    .lx-lb-close:hover { color: var(--lx-gold-soft); }
+
+    @media (max-width: 960px) {
+      .span-12, .span-8, .span-7, .span-6, .span-5, .span-4 {
+        grid-column: span 6;
+        height: 340px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .span-12, .span-8, .span-7, .span-6, .span-5, .span-4 {
+        grid-column: span 12;
+        height: 300px;
+      }
+      .lx-controls-bar { position: static; }
+      .lx-cat-tabs { gap: 1rem; }
+      .lx-desc-preview { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Accessibility & Site Search Utility Bar -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="a11y-controls" aria-label="Accessibility Options">
+        <span>Accessibility:</span>
+        <button type="button" onclick="toggleTextSize()">A+ Text Size</button>
+        <button type="button" onclick="toggleTextOnly()">Text-Only Mode</button>
+        <a href="#gallery-content" style="color: var(--soft-champagne); margin-left: 0.5rem;">Skip to Content</a>
+      </div>
+      <form class="site-search-form" onsubmit="handleSiteSearch(event)">
+        <label for="siteSearch" style="display:none;">Search Website</label>
+        <input type="text" id="siteSearch" placeholder="Search villas, dining, history...">
+        <button type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Main Navigation Header -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <div class="brand-emblem">LH</div>
+        <div class="brand-text">
+          <span>Lexis Hibiscus</span>
+          <span>Port Dickson &bull; Malaysia</span>
+        </div>
+      </a>
+
+      <button class="mobile-toggle" onclick="toggleMobileMenu()" aria-label="Toggle Menu">&#9776;</button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="accommodation.html">Accommodation</a>
+        <a href="facilities.html">Facilities</a>
+        <a href="dining.html">Dining</a>
+        <a href="gallery.html" class="active">Gallery</a>
+        <a href="contact.html" class="btn-champagne">Book Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 1. Cinematic Hero -->
+  <section class="lx-hero">
+    <div class="container lx-hero-inner">
+      <div>
+        <div class="lx-eyebrow">Curated Visual Lookbook &bull; 2026</div>
+        <h1>The <em>Hibiscus</em><br>Archive</h1>
+      </div>
+      <div class="lx-hero-meta">
+        <p>An intimate visual journey through our overwater rooms, waterfront dining, LexSpa sanctuary, coastal weddings, and world-class resort facilities.</p>
+        <span class="lx-hero-stat">2&times; Guinness World Records Holder &bull; 643 Private Pools</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Minimal Luxury Filter Bar -->
+  <div class="lx-controls-bar" id="gallery-content">
+    <div class="container lx-controls-inner">
+      <div class="lx-media-switch" role="tablist">
+        <button type="button" class="lx-switch-btn active" onclick="setMediaType('all', this)">All Media</button>
+        <button type="button" class="lx-switch-btn" onclick="setMediaType('photo', this)">Photos</button>
+        <button type="button" class="lx-switch-btn" onclick="setMediaType('video', this)">Videos</button>
+      </div>
+
+      <div class="lx-cat-tabs">
+        <button type="button" class="lx-cat-btn active" onclick="setCategory('all', this)">All</button>
+        <button type="button" class="lx-cat-btn" onclick="setCategory('room', this)">Rooms</button>
+        <button type="button" class="lx-cat-btn" onclick="setCategory('dining', this)">Dining</button>
+        <button type="button" class="lx-cat-btn" onclick="setCategory('wedding', this)">Wedding</button>
+        <button type="button" class="lx-cat-btn" onclick="setCategory('lexspa', this)">LexSpa</button>
+        <button type="button" class="lx-cat-btn" onclick="setCategory('facilities', this)">Facilities</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. Asymmetric Editorial Grid (36 Frames Total) -->
+  <section class="lx-section">
+    <div class="container">
+      <div class="lx-grid-meta">
+        <h2>Selected Frames &amp; Films</h2>
+        <div class="lx-count" id="galleryCount">Showing 36 items</div>
+      </div>
+
+      <div class="lx-grid" id="galleryGrid">
+
+        <!-- =====================================================
+             ROOMS (9 Frames: 01 - 09)
+             ===================================================== -->
+        <article class="lx-card span-12" data-type="video" data-cat="room" data-video="https://www.youtube.com/embed/ScMzIvxBSi4?autoplay=1" data-title="Overwater Villa & Resort Virtual Tour" data-desc="Take a cinematic aerial and interior tour across our iconic hibiscus-shaped resort, blooming gracefully over the Straits of Malacca." onclick="openLightbox(this)">
+          <img src="bunga raya.jpeg" onerror="this.src='bunga raya.jpeg'" alt="Overwater Villa Virtual Tour" loading="lazy">
+          <div class="lx-top-badges"><span class="lx-badge">Featured Film</span><span class="lx-num">01</span></div>
+          <div class="lx-play-ring">&#9658;</div>
+          <div class="lx-overlay">
+            <span class="lx-cat">Rooms &bull; Official Tour</span>
+            <h3 class="lx-title">The Hibiscus Overwater Experience</h3>
+            <p class="lx-desc-preview">Step inside our signature pool villas suspended above calm coastal waters.</p>
+            <div class="lx-gold-line"></div>
+          </div>
+        </article>
+
+        <article class="lx-card span-8" data-type="photo" data-cat="room" data-title="Executive Pool Villa" data-desc="Forming the petals of Malaysia's national flower, complete with two king beds, private dip pool, and steam room." onclick="openLightbox(this)">
+          <img src="images/villa-executive.jpg" onerror="this.src='executive.jpeg'" alt="Executive Pool Villa" loading="lazy">
+          <div class="lx-top-badges"><span class="lx-badge">Photo</span><span class="lx-num">02</span></div>
+          <div class="lx-overlay">
+            <span class="lx-cat">Rooms</span>
+            <h3 class="lx-title">Executive Pool Villa</h3>
+            <p class="lx-desc-preview">Overwater living with two king beds, private plunge pool, and glass-floor sea view.</p>
+            <div class="lx-gold-line"></div>
+          </div>
+        </article>
+
+        <article class="lx-card span-4" data-type="photo" data-cat="room" data-title="Premium Pool Villa" data-desc="Spacious overwater sanctuary with unobstructed views of the calm waters and direct private pool access." onclick="openLightbox(this)">
+          <img src="images/villa-premium.jpg" onerror="this.src='premium.jpeg'" alt="Premium Pool Villa" loading="lazy">
+          <div class="lx-top-badges"><span class="lx-badge">Photo</span><span class="lx-num">03</span></div>
+          <div class="lx-overlay">
+            <span class="lx-cat">Rooms</span>
+            <h3 class="lx-title">Premium Pool Villa</h3>
+            <p class="lx-desc-preview">Refined coastal interiors with panoramic glass doors.</p>
+            <div class="lx-gold-line"></div>
+          </div>
+        </article>
+
+        <article class="lx-card span-4" data-type="photo" data-cat="room" data-title="Sky Pool Villa" data-desc="Elevated suites in the Main Building with floor-to-ceiling windows overlooking the hibiscus coastline." onclick="openLightbox(this)">
+          <img src="images/villa-sky.jpg" onerror="this.src='sky.jpeg'" alt="Sky Pool Villa" loading="lazy">
+          <div class="lx-top-badges"><span class="lx-badge">Photo</span><span class="lx-num">04</span></div>
+          <div class="lx-overlay">
+            <span class="lx-cat">Rooms</span>
+            <h3 class="lx-title">Sky Pool Villa</h3>
+            <p class="lx-desc-preview">High-floor suites with private balcony dip pool.</p>
+            <div class="lx-gold-line"></div>
+          </div>
+        </article>
+
+        <article class="lx-card span-4" data-type="photo" data-cat="room" data-title="Royal Pool Villa" data-desc="Situated along the outer petals of the hibiscus with sweeping, unobstructed views of the Straits of Malacca." onclick="openLightbox(this)">
+          <img src="images/villa-panorama.jpg" onerror="this.src='royal.jpeg'" alt="Royal Pool Villa" loading="lazy">
+          <div class="lx-top-badges"><span class="lx-badge">Photo</span><span class="lx-num">05</span></div>
+          <div class="lx-overlay">
+            <span class="lx-cat">Rooms</span>
+            <h3 class="lx-title">Royal Pool Villa</h3>
+            <p class="lx-desc-preview">Outer petal sanctuary with uninterrupted sea views.</p>
+            <div class="lx-gold-line"></div>
+          </div>
+        </article>
+
+        <article class="lx-card span-4" data-type="photo" data-cat="room" data-title="Presidential Suite" data-desc="Our grandest four-bedroom overwater residence designed for families, private gatherings, and luxury retreats." onclick="openLightbox(this)">
+          <img src="images/suite-presidential.jpg" onerror="this.src='presidential.jpeg'" alt="Presidential Suite" loading="lazy">
+          <div class="lx-top-badges"><span class="lx-badge">Photo</span><span class="lx-num">06</span></div>
+          <div class="lx-overlay">
+            <span class="lx-cat">Rooms</span>
+            <h3 class="lx-title">Presidential Suite</h3>
+            <p class="lx-desc-preview">Four-bedroom luxury residence with private living hall.</p>
+            <div class="lx-gold-line"></div>
+          </div>
+        </article>
+
+        <article class="lx-card span-4" data-type="photo" data-cat="room" data-title="Imperial Suite" data-desc="Spacious family accommodation featuring a private living area, deep soaking tub, and calming coastal palette." onclick="openLightbox(this)">
+          <img src="images/suite-imperial.jpg" onerror="this.src='imperial.jpeg'" alt="Imperial Suite" loading="lazy">
+          <div class="lx-top-badges"><span class="lx-badge">Photo</span><span class="lx-num">07</span></div>
+          <div class="lx-overlay">
+            <span class="lx-cat">Rooms</span>
+            <h3 class="lx-title">Imperial Suite</h3>
+            <p class="lx-desc-preview">Refined family suite with panoramic balcony terrace.</p>
+            <div class="lx-gold-line"></div>
+          </div>
+        </article>
+
+        <article class="lx-card span-4" data-type="photo" data-cat="room" data-title="Glass Floor Panel Feature" data-desc="Signature glass viewing panels built right into the floor of our overwater villas to admire marine life below." onclick="openLightbox(this)">
+          <img src="images/villa-glassfloor.jpg" onerror="this.src='panorama.jpeg'" alt="Villa Glass Floor" loading="lazy">
+          <div class="lx-top-badges"><span class="lx-badge">Photo</span><span class="lx-num">08</span></div>
+          <div class="lx-overlay">
+            <span class="lx-cat">Rooms</span>
+            <h3 class="lx-title">Panorama Pool Villa</h3>
+            <p class="lx-desc-preview">Thoughtful interiors crafted for calm seaside living.</p>
+            <div class="lx-gold-line"></div>
+          </div>
+        </article>
+
+        <article class="lx-card span-4" data-type="photo" data-cat="room" data-title="Villa Bathroom & Steam Room" data-desc="Every villa is outfitted with a private in-room steam room, rain shower, and luxury bath amenities." onclick="openLightbox(this)">
+          <img src="images/villa-bathroom.jpg" onerror="this.src='en suite.jpeg'" alt="Villa Bathroom & Steam Room" loading="lazy">
+          <div class="lx-top-badges"><span class="lx-badge">Photo</span><span class="lx-num">09</span></div>
+          <div class="lx-overlay">
+            <span class="lx-cat">Rooms</span>
+            <h3 class="lx-title">En-Suite Steam Room</h3>
+            <p class="lx-desc-preview">Private wellness comfort inside every overwater villa.</p>
+            <div class="lx-gold-line"></div>
+          </div>
+        </article>
+
+        <!-- =====================================================
+             DINING (6 Frames: 10 - 15)
+             ===================================================== -->
+        <article class="lx-card span-7" data-type="video" data-cat="dining" data-video="https://www.youtube.com/embed/ScMzIvxBSi4?autoplay=1" data-title="Culinary Journey at Lexis Hibiscus" data-desc="From fresh sushi and teppanyaki at Umi Japanese Restaurant to sunset refreshments at Lighthouse Club." onclick="openLightbox(this)">
+          <img src="images/video-dining.jpg" onerror="this.src='https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=1200&q=85'" alt="Dining Experience Video" loading="lazy">
+          <div class="lx-top-badges"><span class="lx-badge">Video</span><span class="lx-num">10</span></div>
+          <div class="lx-play-ring">&#9658;</div>
+          <div class="lx-overlay">
+            <span class="lx-cat">Dining &bull; Feature Film</span>
+            <h3 class="lx-title">Umi Japanese &amp; Culinary Tour</h3>
+            <p class="lx-desc-preview">Sashimi, sushi, and live teppanyaki artistry over the sea.</p>
+            <div class="lx-gold-line"></div>
+          </div>
+        </article>
+
+        <article class="lx-card span-5" data-type="photo" data-cat="dining" data-title="Roselle Coffee House" data-desc="All-day dining presenting Negeri Sembilan heritage dishes, Malaysian favorites, and curated international buffets." onclick="openLightbox(this)">
+          <img src="images/dining-roselle.jpg" onerror="this.src='roselle.jpeg'" alt="Roselle Coffee House" loading="lazy">
+          <div class="lx-top-badges"><span class="lx-badge">Photo</span><span class="lx-num">11</span></div>
+          <div class="lx-overlay">
+            <span class="lx-cat">Dining</span>
+            <h3 class="lx-title">Roselle Coffee House</h3>
+            <p class="lx-desc-preview">All-day dining and local Malaysian heritage flavors.</p>
+            <div class="lx-gold-line"></div>
+          </div>
+        </article>
+
+        <article class="lx-card span-4" data-type="photo" data-cat="dining" data-title="Umi Japanese Restaurant" data-desc="Intimate Japanese culinary experience offering fresh sashimi, handcrafted sushi, and live teppanyaki." onclick="openLightbox(this)">
+          <img src="images/dining-umi.jpg" onerror="this.src='japanese.jpeg'" alt="Umi Japanese Restaurant" loading="lazy">
+          <div class="lx-top-badges"><span class="lx-badge">Photo</span><span class="lx-num">12</span></div>
+          <div class="lx-overlay">
+            <span class="lx-cat">Dining</span>
+            <h3 class="lx-title">Umi Japanese</h3>
+            <p class="lx-desc-preview">Handcrafted sushi and authentic Japanese dishes.</p>
+            <div class="lx-gold-line"></div>
+          </div>
+        </article>
+
+        <article class="lx-card span-4" data-type="photo" data-cat="dining" data-title="Wave Dining" data-desc="Situated at the tip of the hibiscus stamen, offering golden-hour refreshments and sweeping 360-degree ocean views." onclick="openLightbox(this)">
+          <img src="images/dining-lighthouse.jpg" onerror="this.src='wave.jpeg'" alt="Lighthouse Club" loading="lazy">
+          <div class="lx-top-badges"><span class="lx-badge">Photo</span><span class="lx-num">13</span></div>
+          <div class="lx-overlay">
+            <span class="lx-cat">Dining</span>
+            <h3 class="lx-title">Wave Dining</h3>
+            <p class="lx-desc-preview">Sunset terrace with 360-degree ocean views.</p>
+            <div class="lx-gold-line"></div>
+          </div>
+        </article>
+
+        <article class="lx-card span-4" data-type="photo" data-cat="dining" data-title="Coral Bistro" data-desc="Refreshing tropical beverages and light coastal bites served right by the resort's main beachfront pool." onclick="openLightbox(this)">
+          <img src="images/dining-coralbar.jpg" onerror="this.src='coral bistro.jpeg'" alt="Coral Pool Bar" loading="lazy">
+          <div class="lx-top-badges"><span class="lx-badge">Photo</span><span class="lx-num">14</span></div>
+          <div class="lx-overlay">
+            <span class="lx-cat">Dining</span>
+            <h3 class="lx-title">Coral Bistro</h3>
+            <p class="lx-desc-preview">Chilled mocktails and light bites by the sea.</p>
+            <div class="lx-gold-line"></div>
+          </div>
+        </article>
+
+        <article class="lx-card span-12" data-type="photo" data-cat="dining" data-title="Horizon Deck" data-desc="Start your morning with a curated floating breakfast served right inside your private overwater plunge pool." onclick="openLightbox(this)">
+          <img src="images/dining-floating.jpg" onerror="this.src='horizon.jpeg'" alt="Floating Breakfast" loading="lazy">
+          <div class="lx-top-badges"><span class="lx-badge">Photo</span><span class="lx-num">15</span></div>
+          <div class="lx-overlay">
+            <span class="lx-cat">Dining &bull; Signature Experience</span>
+            <h3 class="lx-title">Horizon Deck</h3>
+            <p class="lx-desc-preview">Gourmet morning spreads served in the privacy of your own villa pool deck.</p>
+            <div class="lx-gold-line"></div>
+          </div>
+        </article>
+
+        <!-- =====================================================
+             WEDDING (6 Frames: 16 - 21)
+             ===================================================== -->
+        <article class="lx-card span-12" data-type="video" data-cat="wedding" data-video="https://www.youtube.com/embed/ScMzIvxBSi4?autoplay=1" data-title="Weddings at Lexis Hibiscus Port Dickson" data-desc="Celebrate your special day with bespoke coastal backdrops, grand ballroom hospitality, and romantic sunset views." onclick="openLightbox(this)">
+          <img src="images/video-wedding.jpg" onerror="this.src='https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=1600&q=85'" alt="Wedding Film Lexis Hibiscus" loading="lazy">
+          <div class="lx-top-badges"><span class="lx-badge">Wedding Film</span><span class="lx-num">16</span></div>
+          <div class="lx-play-ring">&#9658;</div>
+          <div class="lx-overlay">
+            <span class="lx-cat">Wedding &bull; Highlight Film</span>
+            <h3 class="lx-title">Romance Over the Sea</h3>
+            <p class="lx-desc-preview">A glimpse into timeless wedding celebrations at Lexis Hibiscus Port Dickson.</p>
+            <div class="lx-gold-line"></div>
+          </div>
+        </article>
+
+        <article class="lx-card span-6" data-type="photo" data-cat="wedding" data-title="Western Wedding" data-desc="An elegant coastal venue crafted for grand destination weddings, receptions, and gala celebrations." onclick="openLightbox(this)">
+          <img src="images/wedding-ballroom.jpg" onerror="this.src='western.jpeg'" alt="Western Wedding" loading="lazy">
+          <div class="lx-top-badges"><span class="lx-badge">Photo</span><span class="lx-num">17</span></div>
+          <div class="lx-overlay">
+            <span class="lx-cat">Wedding</span>
+            <h3 class="lx-title">Western Wedding</h3>
+            <p class="lx-desc-preview">Timeless elegance for grand wedding banquets and receptions.</p>
+            <div class="lx-gold-line"></div>
+          </div>
+        </article>
+
+        <article class="lx-card span-6" data-type="photo" data-cat="wedding" data-title="Indian Wedding" data-desc="Exchange vows along the tranquil Pasir Panjang shoreline framed by soft golden sunsets and gentle sea breezes." onclick="openLightbox(this)">
+          <img src="images/wedding-beach.jpg" onerror="this.src='indian.jpeg'" alt="Indian Wedding" loading="lazy">
+          <div class="lx-top-badges"><span class="lx-badge">Photo</span><span class="lx-num">18</span></div>
+          <div class="lx-overlay">
+            <span class="lx-cat">Wedding</span>
+            <h3 class="lx-title">Indian Wedding</h3>
+            <p class="lx-desc-preview">Intimate coastal vows by the Straits of Malacca.</p>
+            <div class="lx-gold-line"></div>
+          </div>
+        </article>
+
+        <article class="lx-card span-4" data-type="photo" data-cat="wedding" data-title="Floral Reception Table Setting" data-desc="Bespoke table arrangements, candlelight, and curated culinary menus tailored for every couple." onclick="openLightbox(this)">
+          <img src="images/wedding-table.jpg" onerror="this.src='carribean.jpeg'" alt="Carribean 	Wedding" loading="lazy">
+          <div class="lx-top-badges"><span class="lx-badge">Photo</span><span class="lx-num">19</span></div>
+          <div class="lx-overlay">
+            <span class="lx-cat">Wedding</span>
+            <h3 class="lx-title">Carribean Wedding</h3>
+            <p class="lx-desc-preview">Refined floral styling and candlelit banquet tables.</p>
+            <div class="lx-gold-line"></div>
+          </div>
+        </article>
+
+        <article class="lx-card span-4" data-type="photo" data-cat="wedding" data-title="Bridal Suite Preparation" data-desc="Serene overwater suites providing the perfect natural light for morning bridal portraits and preparation." onclick="openLightbox(this)">
+          <img src="images/wedding-bridal.jpg" onerror="this.src='outdoor.jpeg'" alt="Outdoor Wedding" loading="lazy">
+          <div class="lx-top-badges"><span class="lx-badge">Photo</span><span class="lx-num">20</span></div>
+          <div class="lx-overlay">
+            <span class="lx-cat">Wedding</span>
+            <h3 class="lx-title">Outdoor Wedding</h3>
+            <p class="lx-desc-preview">Private suites ideal for timeless pre-ceremony portraits.</p>
+            <div class="lx-gold-line"></div>
+          </div>
+        </article>
+
+        <article class="lx-card span-4" data-type="photo" data-cat="wedding" data-title="Candlelight Coastal Dinner" data-desc="Romantic private dining setups along the shoreline for honeymoons and wedding anniversaries." onclick="openLightbox(this)">
+          <img src="images/wedding-dinner.jpg" onerror="this.src='ocean.jpeg'" alt="Ocean Wedding" loading="lazy">
+          <div class="lx-top-badges"><span class="lx-badge">Photo</span><span class="lx-num">21</span></div>
+          <div class="lx-overlay">
+            <span class="lx-cat">Wedding</span>
+            <h3 class="lx-title">Ocean Wedding</h3>
+            <p class="lx-desc-preview">Private beachfront dining beneath the evening sky.</p>
+            <div class="lx-gold-line"></div>
+          </div>
+        </article>
+
+        <!-- =====================================================
+             LEXSPA (6 Frames: 22 - 27)
+             ===================================================== -->
+        <article class="lx-card span-8" data-type="photo" data-cat="lexspa" data-title="LexSpa Wellness Sanctuary" data-desc="Holistic spa rituals blending traditional Malay massage therapies, warm essential oils, and serene private suites." onclick="openLightbox(this)">
+          <img src="images/spa-lexspa.jpg" onerror="this.src='sanctuary.jpeg'" alt="LexSpa Wellness Sanctuary" loading="lazy">
+          <div class="lx-top-badges"><span class="lx-badge">Photo</span><span class="lx-num">22</span></div>
+          <div class="lx-overlay">
+            <span class="lx-cat">LexSpa</span>
+            <h3 class="lx-title">LexSpa Sanctuary</h3>
+            <p class="lx-desc-preview">Restorative Malay massage rituals and private treatment suites.</p>
+            <div class="lx-gold-line"></div>
+          </div>
+        </article>
+
+        <article class="lx-card span-4" data-type="video" data-cat="lexspa" data-video="https://www.youtube.com/embed/ScMzIvxBSi4?autoplay=1" data-title="LexSpa Relaxation Ritual Film" data-desc="Unwind with soothing coastal scents, warm herbal compresses, and tranquil treatment rooms at LexSpa." onclick="openLightbox(this)">
+          <img src="images/video-spa.jpg" onerror="this.src='https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=900&q=85'" alt="LexSpa Video" loading="lazy">
+          <div class="lx-top-badges"><span class="lx-badge">Video</span><span class="lx-num">23</span></div>
+          <div class="lx-play-ring">&#9658;</div>
+          <div class="lx-overlay">
+            <span class="lx-cat">LexSpa</span>
+            <h3 class="lx-title">A Sanctuary of Calm</h3>
+            <p class="lx-desc-preview">Step inside our tranquil wellness suites.</p>
+            <div class="lx-gold-line"></div>
+          </div>
+        </article>
+
+        <article class="lx-card span-6" data-type="photo" data-cat="lexspa" data-title="Botanical & Aromatherapy Rituals" data-desc="Tailored botanical treatments and quiet soaking rituals crafted to restore balance and calm." onclick="openLightbox(this)">
+          <img src="images/spa-treatment.jpg" onerror="this.src='https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1000&q=85'" alt="Aromatherapy Spa Suite" loading="lazy">
+          <div class="lx-top-badges"><span class="lx-badge">Photo</span><span class="lx-num">24</span></div>
+          <div class="lx-overlay">
+            <span class="lx-cat">LexSpa</span>
+            <h3 class="lx-title">Botanical Spa Rituals</h3>
+            <p class="lx-desc-preview">Aromatherapy massages, herbal baths, and calm coastal ambiance.</p>
+            <div class="lx-gold-line"></div>
+          </div>
+        </article>
+
+        <article class="lx-card span-6" data-type="photo" data-cat="lexspa" data-title="Warm Stone Therapy" data-desc="Heated volcanic stones paired with signature essential oils to melt away tension and restore vitality." onclick="openLightbox(this)">
+          <img src="images/spa-hotstone.jpg" onerror="this.src='warm.jpeg'" alt="Hot Stone Therapy" loading="lazy">
+          <div class="lx-top-badges"><span class="lx-badge">Photo</span><span class="lx-num">25</span></div>
+          <div class="lx-overlay">
+            <span class="lx-cat">LexSpa</span>
+            <h3 class="lx-title">Warm Stone Therapy</h3>
+            <p class="lx-desc-preview">Deep relaxation designed for complete body renewal.</p>
+            <div class="lx-gold-line"></div>
+          </div>
+        </article>
+
+        <article class="lx-card span-4" data-type="photo" data-cat="lexspa" data-title="Floral Foot Bath Welcome" data-desc="Every spa journey begins with a soothing warm floral foot bath infused with sea salt and lemongrass." onclick="openLightbox(this)">
+          <img src="images/spa-footbath.jpg" onerror="this.src='ritual.jpeg'" alt="Floral Foot Bath" loading="lazy">
+          <div class="lx-top-badges"><span class="lx-badge">Photo</span><span class="lx-num">26</span></div>
+          <div class="lx-overlay">
+            <span class="lx-cat">LexSpa</span>
+            <h3 class="lx-title">Floral Welcome Ritual</h3>
+            <p class="lx-desc-preview">Lemongrass and sea salt cleansing before your treatment.</p>
+            <div class="lx-gold-line"></div>
+          </div>
+        </article>
+
+        <article class="lx-card span-8" data-type="photo" data-cat="lexspa" data-title="Couples Spa Suite" data-desc="Share unhurried moments of tranquility with our bespoke side-by-side couples spa packages." onclick="openLightbox(this)">
+          <img src="images/spa-couples.jpg" onerror="this.src='couple.jpeg'" alt="Couples Spa Suite" loading="lazy">
+          <div class="lx-top-badges"><span class="lx-badge">Photo</span><span class="lx-num">27</span></div>
+          <div class="lx-overlay">
+            <span class="lx-cat">LexSpa</span>
+            <h3 class="lx-title">Couples Wellness Suite</h3>
+            <p class="lx-desc-preview">Private soaking tubs and tailored therapies for two.</p>
+            <div class="lx-gold-line"></div>
+          </div>
+        </article>
+
+        <!-- =====================================================
+             FACILITIES (9 Frames: 28 - 36)
+             ===================================================== -->
+        <article class="lx-card span-7" data-type="video" data-cat="facilities" data-video="https://www.youtube.com/embed/ScMzIvxBSi4?autoplay=1" data-title="Resort Facilities & Coastline Film" data-desc="Explore Lexis Hibiscus's world-class facilities, private pools, beachfront leisure, and coastal views along Pasir Panjang." onclick="openLightbox(this)">
+          <img src="images/video-facilities.jpg" onerror="this.src='https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=85'" alt="Resort Facilities Video" loading="lazy">
+          <div class="lx-top-badges"><span class="lx-badge">Video</span><span class="lx-num">28</span></div>
+          <div class="lx-play-ring">&#9658;</div>
+          <div class="lx-overlay">
+            <span class="lx-cat">Facilities &bull; Feature Film</span>
+            <h3 class="lx-title">Resort &amp; Beachfront Facilities</h3>
+            <p class="lx-desc-preview">643 pools, water sports, and coastal recreation along Pasir Panjang.</p>
+            <div class="lx-gold-line"></div>
+          </div>
+        </article>
+
+        <article class="lx-card span-5" data-type="photo" data-cat="facilities" data-title="Private Villa Plunge Pool" data-desc="Every single villa includes its own private plunge pool overlooking the calm Straits of Malacca." onclick="openLightbox(this)">
+          <img src="images/pool-private.jpg" onerror="this.src='private.jpeg'" alt="Private Villa Plunge Pool" loading="lazy">
+          <div class="lx-top-badges"><span class="lx-badge">Photo</span><span class="lx-num">29</span></div>
+          <div class="lx-overlay">
+            <span class="lx-cat">Facilities</span>
+            <h3 class="lx-title">Private Plunge Pool</h3>
+            <p class="lx-desc-preview">Secluded outdoor pool deck attached to every villa.</p>
+            <div class="lx-gold-line"></div>
+          </div>
+        </article>
+
+        <article class="lx-card span-4" data-type="photo" data-cat="facilities" data-title="Main Resort Infinity Pool" data-desc="A sunlit beachfront pool where guests can lounge under swaying palms overlooking the Straits of Malacca." onclick="openLightbox(this)">
+          <img src="images/pool-main.jpg" onerror="this.src='pool.jpeg'" alt="Main Resort Infinity Pool" loading="lazy">
+          <div class="lx-top-badges"><span class="lx-badge">Photo</span><span class="lx-num">30</span></div>
+          <div class="lx-overlay">
+            <span class="lx-cat">Facilities</span>
+            <h3 class="lx-title">Resort Infinity Pool</h3>
+            <p class="lx-desc-preview">Oceanfront lounging and sunbeds by the beach.</p>
+            <div class="lx-gold-line"></div>
+          </div>
+        </article>
+
+        <article class="lx-card span-4" data-type="photo" data-cat="facilities" data-title="Family & Kids Splash Area" data-desc="Shallow sunlit water zones crafted for safe, joyful family memories under the tropical sun." onclick="openLightbox(this)">
+          <img src="images/pool-kids.jpg" onerror="this.src='play.jpeg'" alt="Family & Kids Pool" loading="lazy">
+          <div class="lx-top-badges"><span class="lx-badge">Photo</span><span class="lx-num">31</span></div>
+          <div class="lx-overlay">
+            <span class="lx-cat">Facilities</span>
+            <h3 class="lx-title">Family Splash Pool</h3>
+            <p class="lx-desc-preview">Sunlit beachfront pools designed for all ages.</p>
+            <div class="lx-gold-line"></div>
+          </div>
+        </article>
+
+        <article class="lx-card span-4" data-type="photo" data-cat="facilities" data-title="Evening Poolside Ambience" data-desc="Soft ambient lighting reflects across the calm water after dusk for quiet evening swims." onclick="openLightbox(this)">
+          <img src="images/pool-night.jpg" onerror="this.src='bicycle.jpeg'" alt="Evening Poolside Ambience" loading="lazy">
+          <div class="lx-top-badges"><span class="lx-badge">Photo</span><span class="lx-num">32</span></div>
+          <div class="lx-overlay">
+            <span class="lx-cat">Facilities</span>
+            <h3 class="lx-title">Poolside at Dusk</h3>
+            <p class="lx-desc-preview">Tranquil illuminated waters under the coastal night sky.</p>
+            <div class="lx-gold-line"></div>
+          </div>
+        </article>
+
+        <article class="lx-card span-4" data-type="photo" data-cat="facilities" data-title="Fitness & Gymnasium" data-desc="Fully equipped modern gymnasium overlooking the lush coastal surroundings for your daily workout routine." onclick="openLightbox(this)">
+          <img src="images/facility-gym.jpg" onerror="this.src='gym.jpeg'" alt="Fitness & Gymnasium" loading="lazy">
+          <div class="lx-top-badges"><span class="lx-badge">Photo</span><span class="lx-num">33</span></div>
+          <div class="lx-overlay">
+            <span class="lx-cat">Facilities</span>
+            <h3 class="lx-title">Fitness &amp; Gym</h3>
+            <p class="lx-desc-preview">Modern cardio and strength equipment for resort guests.</p>
+            <div class="lx-gold-line"></div>
+          </div>
+        </article>
+
+        <article class="lx-card span-4" data-type="photo" data-cat="facilities" data-title="Water Sports & Beach Activities" data-desc="Exciting coastal adventures including jet skiing, kayaking, and banana boat rides along Pasir Panjang." onclick="openLightbox(this)">
+          <img src="images/facility-watersports.jpg" onerror="this.src='firework.jpeg'" alt="Water Sports" loading="lazy">
+          <div class="lx-top-badges"><span class="lx-badge">Photo</span><span class="lx-num">34</span></div>
+          <div class="lx-overlay">
+            <span class="lx-cat">Facilities</span>
+            <h3 class="lx-title">Water Sports</h3>
+            <p class="lx-desc-preview">Thrilling sea activities right off our private shoreline.</p>
+            <div class="lx-gold-line"></div>
+          </div>
+        </article>
+
+        <article class="lx-card span-4" data-type="photo" data-cat="facilities" data-title="Kidz World Indoor Playground" data-desc="A vibrant, supervised indoor playroom where younger guests can enjoy creative games and activities." onclick="openLightbox(this)">
+          <img src="images/facility-kidzworld.jpg" onerror="this.src='playground.jpeg'" alt="Kidz World Playground" loading="lazy">
+          <div class="lx-top-badges"><span class="lx-badge">Photo</span><span class="lx-num">35</span></div>
+          <div class="lx-overlay">
+            <span class="lx-cat">Facilities</span>
+            <h3 class="lx-title">Kidz World</h3>
+            <p class="lx-desc-preview">Fun and safe indoor recreation space for children.</p>
+            <div class="lx-gold-line"></div>
+          </div>
+        </article>
+
+        <article class="lx-card span-12" data-type="photo" data-cat="facilities" data-title="Hibiscus Walk & Buggy Service" data-desc="Scenic boardwalks connecting the overwater petals with complimentary buggy service for effortless travel." onclick="openLightbox(this)">
+          <img src="images/facility-walkway.jpg" onerror="this.src='lobby.jpeg'" alt="Hibiscus Walk" loading="lazy">
+          <div class="lx-top-badges"><span class="lx-badge">Photo</span><span class="lx-num">36</span></div>
+          <div class="lx-overlay">
+            <span class="lx-cat">Facilities &bull; Signature Access</span>
+            <h3 class="lx-title">Hibiscus Walk &amp; Coastal Promenade</h3>
+            <p class="lx-desc-preview">Scenic overwater walkways framed by tranquil sea views and gentle breezes.</p>
+            <div class="lx-gold-line"></div>
+          </div>
+        </article>
+
+      </div>
+
+     
+     
+
+  <!-- Editorial Quote Break -->
+  <div class="lx-quote-band">
+    <blockquote>“Where Malaysia’s national flower blooms gracefully over the sea, turning every private pool villa into a quiet sanctuary.”</blockquote>
+    <span>Lexis Hibiscus Port Dickson &bull; 2&times; Guinness World Records Holder</span>
+  </div>
+
+  <!-- Cinematic Lightbox (Photo & Video) -->
+  <div class="lx-lightbox" id="lxLightbox" onclick="closeLightboxOutside(event)">
+    <button type="button" class="lx-lb-close" onclick="closeLightbox()" aria-label="Close">&times;</button>
+    <div class="lx-lb-inner">
+      <div class="lx-lb-media" id="lbMediaContainer"></div>
+      <div class="lx-lb-details">
+        <div>
+          <h3 id="lbTitle"></h3>
+          <p id="lbDesc"></p>
+        </div>
+        <div class="lx-lb-controls">
+          <button type="button" onclick="navLightbox(-1)">&#8592; Prev</button>
+          <button type="button" onclick="navLightbox(1)">Next &#8594;</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Master Footer with Full Sitemap -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <div class="brand-logo" style="margin-bottom: 1rem;">
+            <div class="brand-emblem">LH</div>
+            <div class="brand-text">
+              <span>Lexis Hibiscus</span>
+              <span>Port Dickson</span>
+            </div>
+          </div>
+          <p style="font-size: 0.88rem; color: rgba(248,240,231,0.78); max-width: 340px;">
+            An iconic luxury beach resort managed by Lexis Hotel Group, celebrating Malaysian heritage and overwater tranquility.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Site Map</h4>
+          <ul class="sitemap-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us &amp; Profile</a></li>
+            <li><a href="accommodation.html">Rooms &amp; Villas</a></li>
+            <li><a href="facilities.html">Facilities &amp; Activities</a></li>
+            <li><a href="dining.html">Restaurants &amp; Dining</a></li>
+            <li><a href="gallery.html">Photo Gallery</a></li>
+            <li><a href="contact.html">Contact &amp; Booking</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h4 class="footer-heading">Contact &amp; Location</h4>
+          <p>&#128205; 12th Mile, Jalan Pantai, Pasir Panjang, 71250 Port Dickson, Negeri Sembilan</p>
+          <p>&#128222; +606-660 2626</p>
+          <p>&#9993; reservations@lexishibiscuspd.com</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Lexis Hibiscus Port Dickson (Academic Corporate Project &ndash; UiTM IMD318).</span>
+        <span>Created: Nov 28, 2026 | Last Updated: Dec 28, 2026 | Data Verified: Dec 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMobileMenu() { document.getElementById('navLinks').classList.toggle('show'); }
+    function toggleTextSize() { document.body.classList.toggle('large-text'); }
+    function toggleTextOnly() { document.body.classList.toggle('text-only-mode'); }
+
+    function handleSiteSearch(e) {
+      e.preventDefault();
+      const q = document.getElementById('siteSearch').value.toLowerCase().trim();
+      if (!q) return;
+      if (q.includes('room') || q.includes('villa') || q.includes('suite')) window.location.href = 'accommodation.html';
+      else if (q.includes('food') || q.includes('eat') || q.includes('dining')) window.location.href = 'dining.html';
+      else if (q.includes('pool') || q.includes('spa') || q.includes('facility')) window.location.href = 'facilities.html';
+      else if (q.includes('photo') || q.includes('gallery')) window.location.href = 'gallery.html';
+      else if (q.includes('contact') || q.includes('book')) window.location.href = 'contact.html';
+      else window.location.href = 'index.html';
+    }
+
+    let currentMediaType = 'all';
+    let currentCategory = 'all';
+
+    function setMediaType(type, btn) {
+      currentMediaType = type;
+      document.querySelectorAll('.lx-switch-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      applyFilters();
+    }
+
+    function setCategory(cat, btn) {
+      currentCategory = cat;
+      document.querySelectorAll('.lx-cat-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      applyFilters();
+    }
+
+    function applyFilters() {
+      const cards = Array.from(document.querySelectorAll('.lx-card'));
+      const visible = [];
+
+      // 1. Tapis kad ikut jenis media & kategori
+      cards.forEach(card => {
+        const matchType = currentMediaType === 'all' || card.dataset.type === currentMediaType;
+        const matchCat = currentCategory === 'all' || card.dataset.cat === currentCategory;
+        const isVisible = matchType && matchCat;
+        card.classList.toggle('hide', !isVisible);
+
+        // Simpan class span asal supaya boleh dipulihkan bila balik ke 'All Media'
+        if (!card.dataset.origSpan) {
+          const orig = Array.from(card.classList).find(c => c.startsWith('span-'));
+          card.dataset.origSpan = orig || 'span-4';
+        }
+
+        if (isVisible) visible.push(card);
+      });
+
+      // 2. Susun span supaya SETIAP baris sentiasa penuh 12 kolum (tiada lopong)
+      const isCuratedView = currentMediaType === 'all';
+      visible.forEach(card => {
+        card.classList.remove('span-12', 'span-8', 'span-7', 'span-6', 'span-5', 'span-4');
+        if (isCuratedView) {
+          // Kekalkan susunan majalah asal (semua kategori dah genap 12 kolum)
+          card.classList.add(card.dataset.origSpan);
+        } else {
+          // Mod Photos / Videos: guna grid 3 sebaris (span-4) sebagai asas
+          card.classList.add('span-4');
+        }
+      });
+
+      // Jika dalam mod Photos/Videos, genapkan baki kad pada baris terakhir supaya penuh hujung ke hujung
+      if (!isCuratedView && visible.length > 0) {
+        const remainder = visible.length % 3;
+        if (remainder === 1) {
+          visible[visible.length - 1].classList.remove('span-4');
+          visible[visible.length - 1].classList.add('span-12');
+        } else if (remainder === 2) {
+          visible[visible.length - 2].classList.remove('span-4');
+          visible[visible.length - 1].classList.remove('span-4');
+          visible[visible.length - 2].classList.add('span-6');
+          visible[visible.length - 1].classList.add('span-6');
+        }
+      }
+
+      // 3. Kemas kini jumlah item
+      const count = visible.length;
+      const num = count < 10 ? '0' + count : count;
+      document.getElementById('galleryCount').textContent = `Showing ${num} ${count === 1 ? 'item' : 'items'}`;
+    }
+
+    let visibleCards = [];
+    let currentIdx = 0;
+
+    function openLightbox(el) {
+      visibleCards = Array.from(document.querySelectorAll('.lx-card:not(.hide)'));
+      currentIdx = visibleCards.indexOf(el);
+      renderLightbox();
+      document.getElementById('lxLightbox').classList.add('open');
+    }
+
+    function renderLightbox() {
+      const card = visibleCards[currentIdx];
+      const container = document.getElementById('lbMediaContainer');
+      document.getElementById('lbTitle').textContent = card.dataset.title;
+      document.getElementById('lbDesc').textContent = card.dataset.desc;
+
+      if (card.dataset.type === 'video') {
+        container.innerHTML = `<div class="lx-lb-video-wrap"><iframe src="${card.dataset.video}" allow="autoplay; encrypted-media" allowfullscreen></iframe></div>`;
+      } else {
+        const img = card.querySelector('img');
+        container.innerHTML = `<img src="${img.src}" alt="${img.alt}">`;
+      }
+    }
+
+    function navLightbox(dir) {
+      currentIdx = (currentIdx + dir + visibleCards.length) % visibleCards.length;
+      renderLightbox();
+    }
+
+    function closeLightbox() {
+      document.getElementById('lxLightbox').classList.remove('open');
+      document.getElementById('lbMediaContainer').innerHTML = '';
+    }
+
+    function closeLightboxOutside(e) {
+      if (e.target.id === 'lxLightbox') closeLightbox();
+    }
+
+    document.addEventListener('keydown', e => {
+      const lb = document.getElementById('lxLightbox');
+      if (!lb.classList.contains('open')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowRight') navLightbox(1);
+      if (e.key === 'ArrowLeft') navLightbox(-1);
+    });
+  </script>
+</body>
+</html>

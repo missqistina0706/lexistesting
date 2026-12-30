@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Outdoor Swimming Pool at Lexis Hibiscus Port Dickson - Poolside Views, Children's Section, Operating Hours, and Safety Guidelines.">
+  <meta name="author" content="IMD318 Corporate Website Group - Universiti Teknologi MARA (UiTM)">
+  <meta name="date" content="2026-12-18">
+  <title>Outdoor Swimming Pool | Lexis Hibiscus Port Dickson</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* Breadcrumb / Back Navigation */
+    .breadcrumb-bar {
+      background-color: var(--dark-teal-deep);
+      padding: 0.85rem 0;
+      border-top: 1px solid rgba(217, 183, 126, 0.2);
+      border-bottom: 1px solid rgba(217, 183, 126, 0.2);
+      font-size: 0.85rem;
+    }
+
+    .breadcrumb-bar a {
+      color: var(--soft-champagne);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .breadcrumb-bar a:hover {
+      text-decoration: underline;
+    }
+
+    /* Two-Column Layout: 5-Image Carousel + Description */
+    .pool-overview-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    /* 5-Image Interactive Slider */
+    .slider-wrapper {
+      position: relative;
+      overflow: hidden;
+      border: 5px solid #ffffff;
+      box-shadow: 0 14px 34px rgba(6, 70, 83, 0.14);
+      background-color: var(--dark-teal-deep);
+    }
+
+    .slider-track {
+      display: flex;
+      transition: transform 0.45s ease-in-out;
+    }
+
+    .slider-track img {
+      width: 100%;
+      min-width: 100%;
+      height: 400px;
+      object-fit: cover;
+      display: block;
+      cursor: zoom-in;
+    }
+
+    .slider-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background-color: rgba(6, 70, 83, 0.82);
+      color: var(--soft-champagne);
+      border: 1px solid var(--soft-champagne);
+      width: 40px;
+      height: 40px;
+      font-size: 1.2rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.25s ease;
+      z-index: 2;
+    }
+
+    .slider-btn:hover {
+      background-color: var(--soft-champagne);
+      color: var(--midnight-teal);
+    }
+
+    .slider-prev { left: 12px; }
+    .slider-next { right: 12px; }
+
+    .slider-dots {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      padding: 0.75rem 0;
+      background-color: var(--midnight-teal);
+    }
+
+    .slider-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      border: 1px solid var(--soft-champagne);
+      background: transparent;
+      cursor: pointer;
+      padding: 0;
+    }
+
+    .slider-dot.active {
+      background-color: var(--soft-champagne);
+    }
+
+    /* Features Grid */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .feature-box {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(217, 183, 126, 0.3);
+      padding: 1.5rem;
+    }
+
+    .feature-box h3 {
+      font-family: var(--font-serif);
+      color: var(--soft-champagne);
+      font-size: 1.35rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .feature-box p {
+      font-size: 0.92rem;
+      color: rgba(248, 240, 231, 0.9);
+      line-height: 1.6;
+    }
+
+    .more-link-wrapper {
+      text-align: center;
+      margin-top: 2.2rem;
+    }
+
+    .btn-more-file {
+      display: inline-block;
+      padding: 0.75rem 1.8rem;
+      background-color: var(--soft-champagne);
+      color: var(--midnight-teal);
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      text-decoration: none;
+      border: 1px solid var(--soft-champagne);
+      transition: all 0.25s ease;
+    }
+
+    .btn-more-file:hover {
+      background-color: transparent;
+      color: var(--soft-champagne);
+    }
+
+    /* 3 Info Cards (Operating Hours + Location & Access + Safety Guidelines) */
+    .info-cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.8rem;
+      margin-top: 2rem;
+    }
+
+    .pool-info-card {
+      background: #ffffff;
+      border: 1px solid rgba(6, 70, 83, 0.16);
+      border-top: 4px solid var(--midnight-teal);
+      padding: 1.75rem;
+      box-shadow: 0 10px 26px rgba(6, 70, 83, 0.06);
+    }
+
+    .pool-info-card .card-tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--dusty-rose);
+      font-weight: 600;
+      margin-bottom: 0.4rem;
+    }
+
+    .pool-info-card h3 {
+      font-family: var(--font-serif);
+      color: var(--midnight-teal);
+      font-size: 1.4rem;
+      margin-bottom: 0.8rem;
+    }
+
+    .pool-info-card ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--text-dark);
+      line-height: 1.75;
+    }
+
+    .pool-info-card ul li strong {
+      color: var(--midnight-teal);
+    }
+
+    /* Back to Top Anchor Button */
+    .back-to-top {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background-color: var(--midnight-teal);
+      color: var(--soft-champagne);
+      border: 1px solid var(--soft-champagne);
+      padding: 0.65rem 1rem;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      text-decoration: none;
+      box-shadow: 0 8px 20px rgba(6, 70, 83, 0.25);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s ease, background-color 0.25s ease;
+      z-index: 999;
+    }
+
+    .back-to-top.show {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .back-to-top:hover {
+      background-color: var(--soft-champagne);
+      color: var(--midnight-teal);
+      transform: translateY(-3px);
+    }
+
+    /* Lightbox Modal Popup (Uniform Centered Size) */
+    .lightbox-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background-color: rgba(0, 0, 0, 0.85);
+      z-index: 9999;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+    }
+
+    .lightbox-overlay.active {
+      display: flex;
+    }
+
+    .lightbox-content {
+      position: relative;
+      width: 820px;
+      max-width: 92vw;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .lightbox-content img {
+      width: 100%;
+      height: 500px;
+      max-height: 75vh;
+      object-fit: cover;
+      display: block;
+      margin: 0 auto;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+      border: 3px solid rgba(217, 183, 126, 0.45);
+    }
+
+    .lightbox-close {
+      position: fixed;
+      top: 20px;
+      right: 28px;
+      background: transparent;
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      width: 42px;
+      height: 42px;
+      font-size: 1.5rem;
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    .lightbox-close:hover {
+      background-color: var(--soft-champagne);
+      color: var(--midnight-teal);
+    }
+
+    .lightbox-controls {
+      margin-top: 1rem;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+      color: #ffffff;
+      font-size: 1rem;
+      letter-spacing: 0.08em;
+    }
+
+    .lightbox-arrow {
+      background: transparent;
+      border: none;
+      color: #ffffff;
+      font-size: 1.3rem;
+      cursor: pointer;
+      padding: 0.25rem 0.5rem;
+    }
+
+    .lightbox-arrow:hover {
+      color: var(--soft-champagne);
+    }
+
+    .page-banner {
+      background:
+        linear-gradient(rgba(6, 70, 83, 0.74), rgba(4, 48, 58, 0.84)),
+        url('swimmingpool1.webp') center / cover no-repeat !important;
+    }
+
+    @media (max-width: 900px) {
+      .pool-overview-grid,
+      .info-cards-grid,
+      .features-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body id="top">
+
+  <!-- Accessibility & Site Search Utility Bar -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="a11y-controls" aria-label="Accessibility Options">
+        <span>Accessibility:</span>
+        <button type="button" onclick="toggleTextSize()">A+ Text Size</button>
+        <button type="button" onclick="toggleTextOnly()">Text-Only Mode</button>
+        <a href="#pool-main" style="color: var(--soft-champagne); margin-left: 0.5rem;">Skip to Content</a>
+      </div>
+      <form class="site-search-form" onsubmit="handleSiteSearch(event)">
+        <label for="siteSearch" style="display:none;">Search Website</label>
+        <input type="text" id="siteSearch" placeholder="Search villas, dining, history...">
+        <button type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Main Navigation Header -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <div class="brand-emblem">LH</div>
+        <div class="brand-text">
+          <span>Lexis Hibiscus</span>
+          <span>Port Dickson • Malaysia</span>
+        </div>
+      </a>
+
+      <button class="mobile-toggle" onclick="toggleMobileMenu()" aria-label="Toggle Menu">☰</button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="accommodation.html">Accommodation</a>
+        <a href="facilities.html" class="active">Facilities</a>
+        <a href="dining.html">Dining</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html" class="btn-champagne">Book Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page Hero Banner -->
+  <section class="page-banner">
+    <div class="container">
+      <div class="eyebrow">Coastal & Open-Air Leisure</div>
+      <h1>Outdoor Swimming Pool</h1>
+      <p style="max-width: 660px; margin: 0 auto; color: rgba(248,240,231,0.9);">
+        Take a refreshing dip overlooking our iconic overwater villas and the sparkling waters of the Straits of Malacca.
+      </p>
+    </div>
+  </section>
+
+  <!-- Back to Facilities Breadcrumb -->
+  <div class="breadcrumb-bar">
+    <div class="container">
+      <a href="facilities.html#outdoor-pool">← Back to Facilities & Activities</a>
+    </div>
+  </div>
+
+  <!-- SECTION 1: 5-IMAGE SLIDER + DESCRIPTION -->
+  <section class="section-ivory" id="pool-main">
+    <div class="container">
+      <div class="pool-overview-grid">
+        <!-- Left: 5-Image Interactive Carousel -->
+        <div class="slider-wrapper" aria-label="Outdoor Swimming Pool Photo Slider">
+          <div class="slider-track" id="poolSliderTrack">
+            <img src="swimmingpool3.webp" alt="Lexis Hibiscus Outdoor Swimming Pool Overview" onclick="openLightbox(0)">
+            <img src="swimmingpool1.webp" alt="Poolside Lounge and Sun Decks" onclick="openLightbox(1)">
+            <img src="swimmingpool2.webp" alt="Children's Section at the Outdoor Pool" onclick="openLightbox(2)">
+            </div>
+
+          <button type="button" class="slider-btn slider-prev" onclick="moveSlide(-1)" aria-label="Previous Image">❮</button>
+          <button type="button" class="slider-btn slider-next" onclick="moveSlide(1)" aria-label="Next Image">❯</button>
+
+          <div class="slider-dots" id="poolSliderDots">
+            <button type="button" class="slider-dot active" onclick="goToSlide(0)" aria-label="Slide 1"></button>
+            <button type="button" class="slider-dot" onclick="goToSlide(1)" aria-label="Slide 2"></button>
+            <button type="button" class="slider-dot" onclick="goToSlide(2)" aria-label="Slide 3"></button>
+            </div>
+        </div>
+
+        <!-- Right: Detailed Description -->
+        <div>
+          <div class="eyebrow rose">Refreshing Coastal Escape</div>
+          <h2 style="font-size: 2.2rem; color: var(--midnight-teal); margin-bottom: 1rem;">Swim With Sweeping Views Of The Water Villas</h2>
+          <p style="margin-bottom: 1rem; line-height: 1.7;">
+            Located on the <strong>Ground Floor</strong> beside the resort gymnasium at <strong>Lexis Hibiscus Port Dickson</strong>, our main outdoor swimming pool invites guests of all ages to unwind beneath the tropical sky.
+          </p>
+          <p style="margin-bottom: 1rem; line-height: 1.7;">
+            Complete with a dedicated children's section, the pool offers sweeping views of the overwater villas and the open sea—perfect for a morning swim or relaxing sunset soak.
+          </p>
+          <blockquote class="story-highlight">
+            “Enjoy calm, crystal-clear waters and panoramic sea breezes right at the heart of the resort.”
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: POOL HIGHLIGHTS + "MORE" LINK TO YOUR FILE -->
+  <section class="section-teal">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Poolside Experience</div>
+        <h2>Highlights at the Outdoor Swimming Pool</h2>
+        <p>Designed for families, leisure swimmers, and resort guests looking to relax outdoors.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-box">
+          <h3>1. Main Adult Swimming Zone</h3>
+          <p>Spacious open-air pool ideal for morning laps, leisurely afternoon swims, and cooling off under the warm Port Dickson sun.</p>
+        </div>
+
+        <div class="feature-box">
+          <h3>2. Dedicated Children's Section</h3>
+          <p>A shallower swimming area specially suited for younger guests to splash and enjoy the water safely with family nearby.</p>
+        </div>
+
+        <div class="feature-box">
+          <h3>3. Sweeping Water Villa & Sea Views</h3>
+          <p>Unobstructed beachfront vantage point overlooking the resort's signature hibiscus-shaped overwater villas and the sea.</p>
+        </div>
+
+        <div class="feature-box">
+          <h3>4. Convenient Gym & Beachfront Access</h3>
+          <p>Situated directly beside the Gymnasium & Sauna on the Ground Floor and just steps away from the coastal promenade.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 3: 3 INFO CARDS (OPERATING HOURS + LOCATION & ATTIRE + SAFETY GUIDELINES) -->
+  <section class="section-ivory">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow rose">Visitor Guide</div>
+        <h2 style="color: var(--midnight-teal);">Essential Pool Information</h2>
+        <p>Key details on daily operating hours, location, and safety guidelines before you take a dip.</p>
+      </div>
+
+      <div class="info-cards-grid">
+        <!-- Card 1: Operating Hours & Days -->
+        <div class="pool-info-card">
+          <span class="card-tag">Schedule</span>
+          <h3>Operating Hours</h3>
+          <ul>
+            <li><strong>Opening Days:</strong> Open Daily (Monday – Sunday)</li>
+            <li><strong>Operating Hours:</strong> 7:00 AM – 9:00 PM</li>
+            <li><strong>Weather Note:</strong> Pool may temporarily close during heavy rain or lightning</li>
+          </ul>
+        </div>
+
+        <!-- Card 2: Location & Swimwear -->
+        <div class="pool-info-card">
+          <span class="card-tag">Location & Attire</span>
+          <h3>Location & Swimwear</h3>
+          <ul>
+            <li><strong>Location:</strong> Ground Floor, Main Building (Beside Gym & Sauna)</li>
+            <li><strong>Proper Attire:</strong> Appropriate swimwear is required in the pool</li>
+            <li><strong>Pre-Swim:</strong> Guests are encouraged to shower before entering the water</li>
+          </ul>
+        </div>
+
+        <!-- Card 3: Safety & Family Tips -->
+        <div class="pool-info-card">
+          <span class="card-tag">Guest Safety</span>
+          <h3>Pool Safety Guidelines</h3>
+          <ul>
+            <li><strong>Children:</strong> Must be supervised by parents or guardians at all times</li>
+            <li><strong>Deck Safety:</strong> No running, diving, or horseplay around the pool deck</li>
+            <li><strong>Glassware:</strong> Food and glass containers are not permitted inside the pool</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Master Footer with Full Sitemap -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <div class="brand-logo" style="margin-bottom: 1rem;">
+            <div class="brand-emblem">LH</div>
+            <div class="brand-text">
+              <span>Lexis Hibiscus</span>
+              <span>Port Dickson</span>
+            </div>
+          </div>
+          <p style="font-size: 0.88rem; color: rgba(248,240,231,0.78); max-width: 340px;">
+            An iconic luxury beach resort managed by Lexis Hotel Group, celebrating Malaysian heritage and overwater tranquility.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Site Map</h4>
+          <ul class="sitemap-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us & Profile</a></li>
+            <li><a href="accommodation.html">Rooms & Villas</a></li>
+            <li><a href="facilities.html">Facilities & Activities</a></li>
+            <li><a href="dining.html">Restaurants & Dining</a></li>
+            <li><a href="gallery.html">Photo Gallery</a></li>
+            <li><a href="contact.html">Contact & Booking</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h4 class="footer-heading">Contact & Location</h4>
+          <p>📍 12th Mile, Jalan Pantai, Pasir Panjang, 71250 Port Dickson, Negeri Sembilan</p>
+          <p>📞 +606-660 2626</p>
+          <p>✉ reservations@lexishibiscuspd.com</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Lexis Hibiscus Port Dickson (Academic Corporate Project – UiTM IMD318).</span>
+        <span>Created: Dec 18, 2026 | Last Updated: Dec 18, 2026 | Data Verified: Dec 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Anchor Button: Back to Top -->
+  <a href="#top" id="backToTopBtn" class="back-to-top" aria-label="Back to Top">↑ Top</a>
+
+  <!-- Lightbox Modal Popup (5 Images) -->
+  <div id="imageLightbox" class="lightbox-overlay" onclick="handleBackdropClick(event)">
+    <button type="button" class="lightbox-close" onclick="closeLightbox()" aria-label="Close Preview">×</button>
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="" alt="Enlarged Outdoor Swimming Pool Image">
+      <div class="lightbox-controls">
+        <button type="button" class="lightbox-arrow" onclick="changeLightboxSlide(-1)" aria-label="Previous">❮</button>
+        <span id="lightboxCounter">1 / 5</span>
+        <button type="button" class="lightbox-arrow" onclick="changeLightboxSlide(1)" aria-label="Next">❯</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive JavaScript -->
+  <script>
+    let currentSlide = 0;
+    const totalSlides = 5;
+
+    function updateSlider() {
+      const track = document.getElementById('poolSliderTrack');
+      const dots = document.querySelectorAll('.slider-dot');
+      track.style.transform = `translateX(-${currentSlide * 100}%)`;
+      dots.forEach((dot, idx) => {
+        dot.classList.toggle('active', idx === currentSlide);
+      });
+    }
+
+    function moveSlide(step) {
+      currentSlide = (currentSlide + step + totalSlides) % totalSlides;
+      updateSlider();
+    }
+
+    function goToSlide(index) {
+      currentSlide = index;
+      updateSlider();
+    }
+
+    const lightboxImages = [
+      "swimmingpool1.webp",
+      "swimmingpool2.webp",
+      "swimmingpool3.webp",
+      "swimmingpool4.webp",
+      "swimmingpool5.webp"
+    ];
+    let lightboxIndex = 0;
+
+    function renderLightbox() {
+      document.getElementById("lightboxImg").src = lightboxImages[lightboxIndex];
+      document.getElementById("lightboxCounter").textContent = `${lightboxIndex + 1} / ${lightboxImages.length}`;
+    }
+
+    function openLightbox(index) {
+      lightboxIndex = index;
+      renderLightbox();
+      document.getElementById("imageLightbox").classList.add("active");
+    }
+
+    function closeLightbox() {
+      document.getElementById("imageLightbox").classList.remove("active");
+    }
+
+    function changeLightboxSlide(step) {
+      lightboxIndex = (lightboxIndex + step + lightboxImages.length) % lightboxImages.length;
+      renderLightbox();
+    }
+
+    function handleBackdropClick(event) {
+      if (event.target.id === "imageLightbox") {
+        closeLightbox();
+      }
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById('navLinks').classList.toggle('show');
+    }
+
+    function toggleTextSize() {
+      document.body.classList.toggle('large-text');
+    }
+
+    function toggleTextOnly() {
+      document.body.classList.toggle('text-only-mode');
+    }
+
+    function handleSiteSearch(e) {
+      e.preventDefault();
+      const q = document.getElementById('siteSearch').value.toLowerCase().trim();
+      if (!q) return;
+      if (q.includes('room') || q.includes('villa') || q.includes('suite')) window.location.href = 'accommodation.html';
+      else if (q.includes('food') || q.includes('eat') || q.includes('dining')) window.location.href = 'dining.html';
+      else if (q.includes('pool') || q.includes('spa') || q.includes('facility')) window.location.href = 'facilities.html';
+      else if (q.includes('photo') || q.includes('gallery')) window.location.href = 'gallery.html';
+      else if (q.includes('contact') || q.includes('book')) window.location.href = 'contact.html';
+      else window.location.href = 'index.html';
+    }
+
+    const backToTopBtn = document.getElementById('backToTopBtn');
+    window.addEventListener('scroll', function () {
+      if (window.scrollY > 300) {
+        backToTopBtn.classList.add('show');
+      } else {
+        backToTopBtn.classList.remove('show');
+      }
+    });
+  </script>
+</body>
+</html>

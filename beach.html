@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Beach & Land Recreation at Lexis Hibiscus Port Dickson - Page Under Maintenance.">
+  <meta name="author" content="IMD318 Corporate Website Group - Universiti Teknologi MARA (UiTM)">
+  <meta name="date" content="2026-12-18">
+  <title>Beach & Land Recreation — Under Maintenance | Lexis Hibiscus Port Dickson</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .maintenance-section {
+      padding: 4.5rem 0;
+      min-height: 55vh;
+      display: flex;
+      align-items: center;
+    }
+
+    .maintenance-card {
+      max-width: 720px;
+      margin: 0 auto;
+      background: #ffffff;
+      border: 1px solid rgba(6, 70, 83, 0.18);
+      border-top: 5px solid var(--midnight-teal);
+      padding: 2.75rem 2rem;
+      text-align: center;
+      box-shadow: 0 14px 34px rgba(6, 70, 83, 0.08);
+    }
+
+    .maintenance-code {
+      display: inline-block;
+      font-family: var(--font-serif);
+      font-size: 3rem;
+      font-weight: 700;
+      color: var(--dusty-rose);
+      letter-spacing: 0.08em;
+      line-height: 1;
+      margin-bottom: 0.6rem;
+    }
+
+    .maintenance-card h1 {
+      font-family: var(--font-serif);
+      font-size: 2rem;
+      color: var(--midnight-teal);
+      margin-bottom: 0.9rem;
+    }
+
+    .maintenance-card p {
+      font-size: 0.96rem;
+      color: var(--text-dark);
+      line-height: 1.7;
+      max-width: 540px;
+      margin: 0 auto 1.8rem;
+    }
+
+    .maintenance-actions {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary-teal {
+      display: inline-block;
+      padding: 0.7rem 1.4rem;
+      background-color: var(--midnight-teal);
+      color: var(--soft-champagne);
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      text-decoration: none;
+      border: 1px solid var(--midnight-teal);
+      transition: all 0.25s ease;
+    }
+
+    .btn-primary-teal:hover {
+      background-color: var(--soft-champagne);
+      color: var(--midnight-teal);
+    }
+
+    .btn-outline-teal {
+      display: inline-block;
+      padding: 0.7rem 1.4rem;
+      background-color: transparent;
+      color: var(--midnight-teal);
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      text-decoration: none;
+      border: 1px solid var(--midnight-teal);
+      transition: all 0.25s ease;
+    }
+
+    .btn-outline-teal:hover {
+      background-color: var(--midnight-teal);
+      color: var(--soft-champagne);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Accessibility & Site Search Utility Bar -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="a11y-controls" aria-label="Accessibility Options">
+        <span>Accessibility:</span>
+        <button type="button" onclick="toggleTextSize()">A+ Text Size</button>
+        <button type="button" onclick="toggleTextOnly()">Text-Only Mode</button>
+        <a href="#maintenance-main" style="color: var(--soft-champagne); margin-left: 0.5rem;">Skip to Content</a>
+      </div>
+      <form class="site-search-form" onsubmit="handleSiteSearch(event)">
+        <label for="siteSearch" style="display:none;">Search Website</label>
+        <input type="text" id="siteSearch" placeholder="Search villas, dining, history...">
+        <button type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Main Navigation Header -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <div class="brand-emblem">LH</div>
+        <div class="brand-text">
+          <span>Lexis Hibiscus</span>
+          <span>Port Dickson • Malaysia</span>
+        </div>
+      </a>
+
+      <button class="mobile-toggle" onclick="toggleMobileMenu()" aria-label="Toggle Menu">☰</button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="accommodation.html">Accommodation</a>
+        <a href="facilities.html" class="active">Facilities</a>
+        <a href="dining.html">Dining</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html" class="btn-champagne">Book Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Maintenance / 404 Section -->
+  <section class="section-ivory maintenance-section" id="maintenance-main">
+    <div class="container">
+      <div class="maintenance-card">
+        <div class="maintenance-code">404</div>
+        <h1>Beach & Land Recreation — Under Maintenance</h1>
+        <p>
+          This page is currently undergoing scheduled maintenance and content updates for <strong>Beach & Land Recreation</strong> at Lexis Hibiscus Port Dickson. Please check back soon or explore our other facilities.
+        </p>
+        <div class="maintenance-actions">
+        <a href="facilities.html#beach-recreation" class="btn-primary-teal">&larr; Back to Facilities &amp; Activities</a>
+          <a href="index.html" class="btn-outline-teal">Go to Home</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Master Footer with Full Sitemap -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <div class="brand-logo" style="margin-bottom: 1rem;">
+            <div class="brand-emblem">LH</div>
+            <div class="brand-text">
+              <span>Lexis Hibiscus</span>
+              <span>Port Dickson</span>
+            </div>
+          </div>
+          <p style="font-size: 0.88rem; color: rgba(248,240,231,0.78); max-width: 340px;">
+            An iconic luxury beach resort managed by Lexis Hotel Group, celebrating Malaysian heritage and overwater tranquility.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Site Map</h4>
+          <ul class="sitemap-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us & Profile</a></li>
+            <li><a href="accommodation.html">Rooms & Villas</a></li>
+            <li><a href="facilities.html">Facilities & Activities</a></li>
+            <li><a href="dining.html">Restaurants & Dining</a></li>
+            <li><a href="gallery.html">Photo Gallery</a></li>
+            <li><a href="contact.html">Contact & Booking</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h4 class="footer-heading">Contact & Location</h4>
+          <p>📍 12th Mile, Jalan Pantai, Pasir Panjang, 71250 Port Dickson, Negeri Sembilan</p>
+          <p>📞 +606-660 2626</p>
+          <p>✉ reservations@lexishibiscuspd.com</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Lexis Hibiscus Port Dickson (Academic Corporate Project – UiTM IMD318).</span>
+        <span>Created: Dec 18, 2026 | Last Updated: Dec 18, 2026 | Data Verified: Dec 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive JavaScript -->
+  <script>
+    function toggleMobileMenu() {
+      document.getElementById('navLinks').classList.toggle('show');
+    }
+
+    function toggleTextSize() {
+      document.body.classList.toggle('large-text');
+    }
+
+    function toggleTextOnly() {
+      document.body.classList.toggle('text-only-mode');
+    }
+
+    function handleSiteSearch(e) {
+      e.preventDefault();
+      const q = document.getElementById('siteSearch').value.toLowerCase().trim();
+      if (!q) return;
+      if (q.includes('room') || q.includes('villa') || q.includes('suite')) window.location.href = 'accommodation.html';
+      else if (q.includes('food') || q.includes('eat') || q.includes('dining')) window.location.href = 'dining.html';
+      else if (q.includes('pool') || q.includes('spa') || q.includes('facility')) window.location.href = 'facilities.html';
+      else if (q.includes('photo') || q.includes('gallery')) window.location.href = 'gallery.html';
+      else if (q.includes('contact') || q.includes('book')) window.location.href = 'contact.html';
+      else window.location.href = 'index.html';
+    }
+  </script>
+</body>
+</html>

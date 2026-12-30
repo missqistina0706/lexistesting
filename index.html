@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lexis Hibiscus Port Dickson - Iconic overwater villas with private pools along the Straits of Malacca.">
+  <meta name="author" content="IMD318 Corporate Website Group - Universiti Teknologi MARA (UiTM)">
+  <title>Lexis Hibiscus Port Dickson | Overwater Luxury &amp; Private Pool Villas</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    @keyframes floatY {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    .villa-badge, .brand-emblem { animation: floatY 3.5s ease-in-out infinite; }
+
+    @keyframes softPulse {
+      0% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.55); }
+      70% { box-shadow: 0 0 0 12px rgba(212, 175, 55, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0); }
+    }
+    .hero .btn-champagne, .booking-bar .btn-champagne { animation: softPulse 2.8s infinite; }
+
+    @keyframes slowZoom {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.07); }
+      100% { transform: scale(1); }
+    }
+    .split-image, .villa-img { overflow: hidden; }
+    .split-image img, .villa-img img { animation: slowZoom 14s ease-in-out infinite; }
+
+    .marquee-bar {
+      overflow: hidden;
+      white-space: nowrap;
+      background: rgba(6, 70, 83, 0.95);
+      color: var(--soft-champagne, #f3e5ab);
+      padding: 0.55rem 0;
+      font-size: 0.85rem;
+      letter-spacing: 0.06em;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .marquee-track {
+      display: inline-block;
+      padding-left: 100%;
+      animation: marqueeScroll 24s linear infinite;
+    }
+    .marquee-bar:hover .marquee-track { animation-play-state: paused; }
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-100%); }
+    }
+    body.text-only-mode * { animation: none !important; }
+  </style>
+</head>
+<body>
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="a11y-controls" aria-label="Accessibility Options">
+        <span>Accessibility:</span>
+        <button type="button" onclick="toggleTextSize()">A+ Text Size</button>
+        <button type="button" onclick="toggleTextOnly()">Text-Only Mode</button>
+        <a href="#main-content" style="color: var(--soft-champagne); margin-left: 0.5rem;">Skip to Content</a>
+      </div>
+      <form class="site-search-form" onsubmit="handleSiteSearch(event)">
+        <label for="siteSearch" style="display:none;">Search Website</label>
+        <input type="text" id="siteSearch" placeholder="Search villas, dining, history...">
+        <button type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <div class="brand-emblem">LH</div>
+        <div class="brand-text">
+          <span>Lexis Hibiscus</span>
+          <span>Port Dickson &bull; Malaysia</span>
+        </div>
+      </a>
+      <button class="mobile-toggle" onclick="toggleMobileMenu()" aria-label="Toggle Menu">&#9776;</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="accommodation.html">Accommodation</a>
+        <a href="facilities.html">Facilities</a>
+        <a href="dining.html">Dining</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html" class="btn-champagne">Book Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="marquee-bar" aria-label="Resort Highlights">
+    <div class="marquee-track">
+      &#10022; Two-Time Guinness World Record Holder &nbsp;&bull;&nbsp; 643 Swimming Pools &nbsp;&bull;&nbsp; 522 Overwater Villas &nbsp;&bull;&nbsp; Enjoy 25% Off Extended Stays &nbsp;&bull;&nbsp; Private Dip Pool &amp; Steam Room in Every Villa &nbsp;&bull;&nbsp; Book Direct for Exclusive Privileges &#10022;
+    </div>
+  </div>
+
+  <section class="hero" id="main-content">
+    <div class="hero-content">
+      <div class="eyebrow">Overwater Villas &amp; Private Pools</div>
+      <h1>A Quieter Kind<br>Of Luxury</h1>
+      <p>Blooming over the emerald waters of the Straits of Malacca, Lexis Hibiscus Port Dickson pairs iconic Malaysian architecture with secluded private pool sanctuaries and heartfelt hospitality.</p>
+      <a href="accommodation.html" class="btn-champagne">Explore Villas</a>
+    </div>
+  </section>
+
+  <div class="booking-bar-wrapper">
+    <div class="container">
+      <form class="booking-bar" onsubmit="checkAvailability(event)">
+        <div class="booking-field">
+          <label for="checkin">Arrival</label>
+          <input type="date" id="checkin" required>
+        </div>
+        <div class="booking-field">
+          <label for="checkout">Departure</label>
+          <input type="date" id="checkout" required>
+        </div>
+        <div class="booking-field">
+          <label for="guests">Guests</label>
+          <select id="guests">
+            <option value="2 Adults">2 Adults</option>
+            <option value="2 Adults, 2 Children">2 Adults, 2 Children</option>
+            <option value="4 Adults">4 Adults</option>
+          </select>
+        </div>
+        <div class="booking-field">
+          <label for="villaType">Villa Category</label>
+          <select id="villaType">
+            <option value="All Overwater Villas">All Overwater Villas</option>
+            <option value="Executive Pool Villa">Executive Pool Villa</option>
+            <option value="Panorama Pool Villa">Panorama Pool Villa</option>
+            <option value="Presidential Suite">Presidential Suite</option>
+          </select>
+        </div>
+        <button type="submit" class="btn-champagne">Check Availability</button>
+      </form>
+    </div>
+  </div>
+
+  <section class="section-teal">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Hibiscus Sanctuary</div>
+        <h2>Find Your Perfect Stay</h2>
+        <p>Thoughtfully crafted overwater villas, each featuring a private dip pool, steam room, and panoramic views of the Straits of Malacca.</p>
+      </div>
+      <div class="cards-grid">
+        <article class="villa-card">
+          <div class="villa-img">
+            <span class="villa-badge">Leaf Wing</span>
+            <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800&q=80" alt="Executive Pool Villa">
+          </div>
+          <div class="villa-body">
+            <div>
+              <h3>Executive Pool Villa</h3>
+              <p>A tranquil overwater retreat along the hibiscus leaf, complete with private plunge pool and glass floor viewing panel.</p>
+            </div>
+            <div class="villa-meta">
+              <div class="villa-price"><strong>RM 780</strong> <span>/ night</span></div>
+              <div class="villa-stars" aria-label="4.5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+            </div>
+          </div>
+        </article>
+        <article class="villa-card">
+          <div class="villa-img">
+            <span class="villa-badge">Petal Wing</span>
+            <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=800&q=80" alt="Panorama Pool Villa">
+          </div>
+          <div class="villa-body">
+            <div>
+              <h3>Panorama Pool Villa</h3>
+              <p>Positioned along the outer hibiscus petals, offering uninterrupted sea horizons, spacious sun deck, and refined coastal interiors.</p>
+            </div>
+            <div class="villa-meta">
+              <div class="villa-price"><strong>RM 1,150</strong> <span>/ night</span></div>
+              <div class="villa-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            </div>
+          </div>
+        </article>
+        <article class="villa-card">
+          <div class="villa-img">
+            <span class="villa-badge">Crown Suite</span>
+            <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=800&q=80" alt="Presidential Suite">
+          </div>
+          <div class="villa-body">
+            <div>
+              <h3>Presidential Suite</h3>
+              <p>Our flagship duplex overwater residence at the tip of the hibiscus stamen with two private pools and sunset lounge.</p>
+            </div>
+            <div class="villa-meta">
+              <div class="villa-price"><strong>RM 3,200</strong> <span>/ night</span></div>
+              <div class="villa-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="center-cta">
+        <a href="accommodation.html" class="btn-outline-champagne">View All Villas</a>
+      </div>
+      <div class="split-feature" style="margin-top: 5rem;">
+        <div class="split-image">
+          <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=900&q=80" alt="Lexis Hibiscus Private Pool Lounge">
+        </div>
+        <div class="split-content">
+          <div class="eyebrow" style="margin-bottom:0.5rem;">Exclusive Offer</div>
+          <h3>Stay A Little Longer</h3>
+          <p>Unwind by the Straits of Malacca and enjoy extended resort privileges, complimentary breakfast at Roselle Coffee House, and sunset cocktails.</p>
+          <div class="offer-stats">
+            <div class="stat-box"><strong>25%</strong><span>Off Extended Stays</span></div>
+            <div class="stat-box"><strong>48h</strong><span>Flexible Rebooking</span></div>
+          </div>
+          <a href="contact.html" class="btn-champagne">View Offer &amp; Reserve</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-ivory">
+    <div class="container two-col-story">
+      <div>
+        <div class="eyebrow rose">Our Story &amp; Heritage</div>
+        <h2 style="font-size: 2.5rem; color: var(--midnight-teal); margin-bottom: 1rem;">Two Guinness World Records On Malaysia's Coast</h2>
+        <p style="margin-bottom: 1rem;">Opened in 2015 by Lexis Hotel Group, Lexis Hibiscus Port Dickson reimagined coastal hospitality by crafting 639 pool villas arranged in the silhouette of Malaysia's national flower, the <em>Bunga Raya</em>.</p>
+        <blockquote class="story-highlight">"Recognized globally for holding the most swimming pools (643) and most overwater villas (522) in a single resort."</blockquote>
+        <a href="about.html" class="btn-champagne" style="background: var(--midnight-teal); color: var(--warm-ivory) !important; border-color: var(--midnight-teal);">Discover Our Company Profile</a>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80" alt="Resort Aerial View" style="border: 6px solid #fff; box-shadow: 0 15px 35px rgba(6,70,83,0.12);">
+      </div>
+    </div>
+  </section>
+
+  <div class="modal-backdrop" id="bookingModal" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="eyebrow rose">Availability Confirmed</div>
+      <h3>Your Sanctuary Awaits</h3>
+      <p id="modalSummary" style="margin-bottom: 1.5rem; font-size: 0.95rem;"></p>
+      <a href="contact.html" class="btn-champagne" style="margin-right: 0.5rem;">Proceed to Booking</a>
+      <button type="button" class="btn-outline-champagne" style="color: var(--midnight-teal); border-color: var(--midnight-teal);" onclick="closeModal()">Close</button>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <div class="brand-logo" style="margin-bottom: 1rem;">
+            <div class="brand-emblem">LH</div>
+            <div class="brand-text"><span>Lexis Hibiscus</span><span>Port Dickson</span></div>
+          </div>
+          <p style="font-size: 0.88rem; color: rgba(248,240,231,0.78); max-width: 340px;">An iconic luxury beach resort managed by Lexis Hotel Group, celebrating Malaysian heritage and overwater tranquility.</p>
+        </div>
+        <div>
+          <h4 class="footer-heading">Site Map</h4>
+          <ul class="sitemap-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us &amp; Profile</a></li>
+            <li><a href="accommodation.html">Rooms &amp; Villas</a></li>
+            <li><a href="facilities.html">Facilities &amp; Activities</a></li>
+            <li><a href="dining.html">Restaurants &amp; Dining</a></li>
+            <li><a href="gallery.html">Photo Gallery</a></li>
+            <li><a href="contact.html">Contact &amp; Booking</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4 class="footer-heading">Contact &amp; Location</h4>
+          <p>&#128205; 12th Mile, Jalan Pantai, Pasir Panjang, 71250 Port Dickson, Negeri Sembilan</p>
+          <p>&#128222; +606-660 2626</p>
+          <p>&#9993; reservations@lexishibiscuspd.com</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Lexis Hibiscus Port Dickson (Academic Corporate Project &ndash; UiTM IMD318).</span>
+        <span>Created: Nov 2026 | Last Updated: Dec 12, 2026 | Data Verified: Dec 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const today = new Date();
+    const tomorrow = new Date(today);
+    tomorrow.setDate(tomorrow.getDate() + 2);
+    document.getElementById('checkin').valueAsDate = today;
+    document.getElementById('checkout').valueAsDate = tomorrow;
+
+    function toggleMobileMenu() { document.getElementById('navLinks').classList.toggle('show'); }
+    function toggleTextSize() { document.body.classList.toggle('large-text'); }
+    function toggleTextOnly() { document.body.classList.toggle('text-only-mode'); }
+
+    function checkAvailability(e) {
+      e.preventDefault();
+      const checkin = document.getElementById('checkin').value;
+      const checkout = document.getElementById('checkout').value;
+      const guests = document.getElementById('guests').value;
+      const villa = document.getElementById('villaType').value;
+
+      const stayData = { checkin, checkout, guests, villa };
+      localStorage.setItem('lhStaySelection', JSON.stringify(stayData));
+
+      const proceedLink = document.querySelector('#bookingModal a[href^="contact.html"]');
+      if (proceedLink) {
+        proceedLink.href = `contact.html?${new URLSearchParams(stayData).toString()}`;
+      }
+
+      document.getElementById('modalSummary').innerHTML =
+        `Good news! <strong>${villa}</strong> is available for <strong>${guests}</strong> from <strong>${checkin}</strong> to <strong>${checkout}</strong>.`;
+      document.getElementById('bookingModal').classList.add('open');
+    }
+
+    function closeModal() { document.getElementById('bookingModal').classList.remove('open'); }
+
+    function handleSiteSearch(e) {
+      e.preventDefault();
+      const q = document.getElementById('siteSearch').value.toLowerCase().trim();
+      if (!q) return;
+      if (q.includes('room') || q.includes('villa') || q.includes('suite')) window.location.href = 'accommodation.html';
+      else if (q.includes('food') || q.includes('eat') || q.includes('dining') || q.includes('restaurant')) window.location.href = 'dining.html';
+      else if (q.includes('pool') || q.includes('spa') || q.includes('facility') || q.includes('activity')) window.location.href = 'facilities.html';
+      else if (q.includes('photo') || q.includes('gallery')) window.location.href = 'gallery.html';
+      else if (q.includes('book') || q.includes('contact') || q.includes('location')) window.location.href = 'contact.html';
+      else window.location.href = 'about.html';
+    }
+  </script>
+</body>
+</html>

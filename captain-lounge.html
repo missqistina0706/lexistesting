@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- SEO & Academic Project Metadata -->
+  <meta name="description" content="Explore dining venues, operating hours, and culinary highlights at Lexis Hibiscus Port Dickson.">
+  <meta name="author" content="IMD318 Corporate Website Group - Universiti Teknologi MARA (UiTM)">
+  <title>Captain Lounge | Lexis Hibiscus Port Dickson</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .captain-page { background: #0f2136; color: #f4efe6; font-family: 'Montserrat', sans-serif; }
+    .captain-banner { position: relative; height: 60vh; min-height: 420px; display: flex; align-items: flex-end; background: linear-gradient(to top, #0f2136 12%, rgba(15,33,54,0.35) 100%), url('https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1600&q=85') center/cover; padding: 4rem 6vw; }
+    .captain-banner-inner { max-width: 720px; border-left: 4px solid #d4af70; padding-left: 1.75rem; }
+    .captain-banner-inner small { color: #d4af70; letter-spacing: 3.5px; text-transform: uppercase; font-size: 0.72rem; font-weight: 600; }
+    .captain-banner-inner h1 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(2.8rem, 5.5vw, 4.5rem); color: #fff; margin: 0.4rem 0 0.85rem; line-height: 1; }
+    .captain-banner-inner p { color: #d6dee8; font-size: 0.98rem; line-height: 1.75; }
+
+    .captain-content { max-width: 1080px; margin: 0 auto; padding: 4rem 6vw; display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 3rem; align-items: start; }
+    .captain-content h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 2.2rem; color: #fff; margin-bottom: 1rem; }
+    .captain-content p { color: #cdd6e0; line-height: 1.8; margin-bottom: 1.25rem; font-size: 0.95rem; }
+    .captain-card { background: #142a44; border: 1px solid rgba(212,175,112,0.45); padding: 2rem; }
+    .captain-card-row { padding: 0.85rem 0; border-bottom: 1px solid rgba(212,175,112,0.2); }
+    .captain-card-row:last-child { border-bottom: none; }
+    .captain-card-row span { display: block; font-size: 0.68rem; letter-spacing: 2px; text-transform: uppercase; color: #d4af70; margin-bottom: 0.25rem; }
+    .captain-card-row strong { font-size: 0.96rem; color: #fff; }
+
+    .captain-highlights { max-width: 1080px; margin: 0 auto; padding: 0 6vw 4rem; }
+    .captain-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 1.75rem; }
+    .captain-box { background: #142a44; border: 1px solid rgba(212,175,112,0.3); padding: 1.75rem; border-top: 3px solid #d4af70; }
+    .captain-box small { color: #d4af70; font-size: 0.68rem; letter-spacing: 2px; text-transform: uppercase; }
+    .captain-box h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.55rem; color: #fff; margin: 0.35rem 0 0.5rem; }
+    .captain-box p { font-size: 0.88rem; color: #cdd6e0; line-height: 1.65; margin: 0; }
+
+    .captain-btn-group { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem; }
+    .captain-cta-bar { width: min(1080px, 90%); margin: 0 auto 4rem; padding: 2.25rem; background: #142a44; border: 1px solid rgba(212,175,112,0.45); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1.5rem; }
+    .captain-btn { display: inline-block; background: #d4af70; color: #0f2136 !important; padding: 0.85rem 1.75rem; font-size: 0.78rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; text-decoration: none; margin: 0; }
+    .captain-btn-ghost { display: inline-block; border: 1px solid #d4af70; color: #d4af70 !important; padding: 0.85rem 1.75rem; font-size: 0.78rem; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; text-decoration: none; margin: 0; }
+
+    @media (max-width: 820px) { .captain-content, .captain-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body class="captain-page">
+
+  <!-- Utility & Accessibility Bar -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="a11y-controls" aria-label="Accessibility Options">
+        <span>Accessibility:</span>
+        <button type="button" onclick="toggleTextSize()">A+ Text Size</button>
+        <button type="button" onclick="toggleTextOnly()">Text-Only Mode</button>
+        <a href="#main-content" style="color: var(--soft-champagne); margin-left: 0.5rem;">Skip to Content</a>
+      </div>
+      <form class="site-search-form" onsubmit="handleSiteSearch(event)">
+        <label for="siteSearch" style="display:none;">Search Website</label>
+        <input type="text" id="siteSearch" placeholder="Search venues, Japanese, reserve...">
+        <button type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo"><div class="brand-emblem">LH</div><div class="brand-text"><span>Lexis Hibiscus</span><span>Port Dickson &bull; Malaysia</span></div></a>
+      <button type="button" class="mobile-toggle" onclick="toggleMobileMenu()" aria-label="Toggle Menu">&#9776;</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a><a href="about.html">About Us</a><a href="accommodation.html">Accommodation</a>
+        <a href="facilities.html">Facilities</a><a href="dining.html" class="active">Dining</a><a href="gallery.html">Gallery</a>
+        <a href="dining-reservation.html" class="btn-champagne">Book Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="captain-banner" id="main-content">
+    <div class="captain-banner-inner">
+      <small>Lighthouse Club &bull; Ground Level</small>
+      <h1>Captain Lounge</h1>
+      <p>A comfortable maritime-inspired lounge offering freshly prepared cakes, sandwiches, pastries, and a curated selection of coffee and tea.</p>
+    </div>
+  </section>
+
+  <section class="captain-content">
+    <div>
+      <h2>A Refined Seaside Club Lounge</h2>
+      <p>Set on the Ground Level of the iconic Lighthouse Club, Captain Lounge provides a calm and stylish retreat where guests can pause between coastal adventures and overwater relaxation.</p>
+      <p>With comfortable seating and warm nautical accents, it is an inviting stop for morning coffee, light afternoon bites, or quiet conversation overlooking the resort's waterfront surroundings.</p>
+      <div class="captain-btn-group">
+        <a href="dining.html" class="captain-btn-ghost">&larr; Back to Dining</a>
+        <a href="https://www.lexishibiscuspd.com/dining/captain-lounge" target="_blank" rel="noopener" class="captain-btn">Official Website &rarr;</a>
+      </div>
+    </div>
+    <aside class="captain-card">
+      <div class="captain-card-row"><span>Location</span><strong>Ground Level, Lighthouse Club</strong></div>
+      <div class="captain-card-row"><span>Venue Type</span><strong>Club Lounge</strong></div>
+      <div class="captain-card-row"><span>Food Offerings</span><strong>Cakes, Sandwiches &amp; Pastries</strong></div>
+      <div class="captain-card-row"><span>Beverages</span><strong>Coffee &amp; Tea Selection</strong></div>
+      <div class="captain-card-row"><span>Reservations</span><strong>+606-660 2626</strong></div>
+    </aside>
+  </section>
+
+  <section class="captain-highlights">
+    <small style="color:#d4af70; letter-spacing:3px; text-transform:uppercase; font-size:0.72rem;">Lounge Offerings</small>
+    <h2 style="font-family:'Cormorant Garamond', Georgia, serif; font-size:2.1rem; color:#fff; margin-top:0.25rem;">What You Can Enjoy at Captain Lounge</h2>
+    <div class="captain-grid">
+      <div class="captain-box">
+        <small>Light Bites</small>
+        <h3>Sandwiches &amp; Savories</h3>
+        <p>Freshly prepared sandwiches ideal for a quick, satisfying bite between resort activities.</p>
+      </div>
+      <div class="captain-box">
+        <small>Sweet Treats</small>
+        <h3>Cakes &amp; Pastries</h3>
+        <p>An assortment of classic cakes and delicate pastries crafted for relaxed afternoon breaks.</p>
+      </div>
+      <div class="captain-box">
+        <small>Hot &amp; Iced</small>
+        <h3>Coffee &amp; Tea</h3>
+        <p>A comforting menu of freshly brewed coffee and specialty teas served in a welcoming lounge setting.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <div class="brand-logo" style="margin-bottom: 1rem;">
+            <div class="brand-emblem">LH</div>
+            <div class="brand-text"><span>Lexis Hibiscus</span><span>Port Dickson</span></div>
+          </div>
+          <p style="font-size: 0.88rem; color: rgba(248,240,231,0.78); max-width: 340px;">An iconic luxury beach resort managed by Lexis Hotel Group, celebrating Malaysian heritage and overwater tranquility.</p>
+        </div>
+        <div>
+          <h4 class="footer-heading">Site Map</h4>
+          <ul class="sitemap-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us &amp; Profile</a></li>
+            <li><a href="accommodation.html">Rooms &amp; Villas</a></li>
+            <li><a href="facilities.html">Facilities &amp; Activities</a></li>
+            <li><a href="dining.html">Restaurants &amp; Dining</a></li>
+            <li><a href="gallery.html">Photo Gallery</a></li>
+            <li><a href="dining-reservation.html">Dining Reservations</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4 class="footer-heading">Contact &amp; Location</h4>
+          <p>&#128205; 12th Mile, Jalan Pantai, Pasir Panjang, 71250 Port Dickson, Negeri Sembilan</p>
+          <p>&#128222; +606-660 2626</p>
+          <p>&#9993; reservations@lexishibiscuspd.com</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Lexis Hibiscus Port Dickson (Academic Corporate Project &ndash; UiTM IMD318). Created: Nov 2026 | Last Updated: Dec 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Anchor Arrow (Matched to Captain Lounge Theme) -->
+  <button type="button" id="backToTop" aria-label="Back to top" style="
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    width: 44px;
+    height: 44px;
+    border: 1px solid #d4af70;
+    background: #142a44;
+    color: #d4af70;
+    font-size: 1.2rem;
+    cursor: pointer;
+    border-radius: 4px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease, transform 0.25s ease;
+    z-index: 999;
+  ">&#8593;</button>
+
+  <script>
+    function toggleMobileMenu() { document.getElementById('navLinks').classList.toggle('show'); }
+
+    function toggleTextSize() {
+      const active = document.body.classList.toggle('large-text');
+      localStorage.setItem('a11yLargeText', active ? 'on' : 'off');
+    }
+
+    function toggleTextOnly() {
+      const active = document.body.classList.toggle('text-only-mode');
+      localStorage.setItem('a11yTextOnly', active ? 'on' : 'off');
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      if (localStorage.getItem('a11yLargeText') === 'on') document.body.classList.add('large-text');
+      if (localStorage.getItem('a11yTextOnly') === 'on') document.body.classList.add('text-only-mode');
+    });
+
+    function handleSiteSearch(e) {
+      e.preventDefault();
+      const q = document.getElementById('siteSearch').value.toLowerCase().trim();
+      if (!q) return;
+
+      if (q.includes('umi') || q.includes('japanese') || q.includes('japan') || q.includes('sushi') || q.includes('sashimi')) {
+        window.location.href = 'umi.html';
+      } else if (q.includes('roselle') || q.includes('buffet') || q.includes('coffee house') || q.includes('breakfast')) {
+        window.location.href = 'roselle.html';
+      } else if (q.includes('coralz') || q.includes('bistro') || q.includes('pastry') || q.includes('pastries') || q.includes('ice cream')) {
+        window.location.href = 'coralz.html';
+      } else if (q.includes('captain') || q.includes('lounge') || q.includes('cake') || q.includes('sandwich')) {
+        window.location.href = 'captain-lounge.html';
+      } else if (q.includes('wave') || q.includes('western') || q.includes('steak')) {
+        window.location.href = 'wave-dining.html';
+      } else if (q.includes('horizon') || q.includes('deck') || q.includes('extension')) {
+        window.location.href = 'horizon-deck.html';
+      } else if (q.includes('reserve') || q.includes('reservation') || q.includes('book') || q.includes('in-room') || q.includes('in room') || q.includes('table')) {
+        window.location.href = 'dining-reservation.html';
+      } else if (q.includes('explore') || q.includes('compare') || q.includes('guide') || q.includes('directory')) {
+        window.location.href = 'explore-dining.html';
+      } else if (q.includes('food') || q.includes('eat') || q.includes('dining') || q.includes('restaurant') || q.includes('menu')) {
+        window.location.href = 'dining.html';
+      } else if (q.includes('room') || q.includes('villa') || q.includes('suite') || q.includes('stay')) {
+        window.location.href = 'accommodation.html';
+      } else if (q.includes('pool') || q.includes('spa') || q.includes('facility') || q.includes('activity')) {
+        window.location.href = 'facilities.html';
+      } else if (q.includes('photo') || q.includes('gallery') || q.includes('picture')) {
+        window.location.href = 'gallery.html';
+      } else if (q.includes('about') || q.includes('history') || q.includes('profile')) {
+        window.location.href = 'about.html';
+      } else if (q.includes('home')) {
+        window.location.href = 'index.html';
+      } else {
+        alert('No exact match found for "' + q + '". Showing all dining options.');
+        window.location.href = 'explore-dining.html';
+      }
+    }
+
+    const backToTopBtn = document.getElementById('backToTop');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 300) {
+        backToTopBtn.style.opacity = '1';
+        backToTopBtn.style.pointerEvents = 'auto';
+      } else {
+        backToTopBtn.style.opacity = '0';
+        backToTopBtn.style.pointerEvents = 'none';
+      }
+    });
+    backToTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>

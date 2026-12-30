@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Us &amp; Book Accommodations at Lexis Hibiscus Port Dickson.">
+  <meta name="author" content="IMD318 Corporate Website Group - Universiti Teknologi MARA (UiTM)">
+  <meta name="date" content="2026-12-29">
+  <title>Contact Us &amp; Booking | Lexis Hibiscus Port Dickson</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .booking-hero {
+      position: relative;
+      background:
+        radial-gradient(circle at top center, rgba(217, 183, 126, 0.16) 0%, transparent 58%),
+        linear-gradient(180deg, rgba(3, 35, 42, 0.72) 0%, rgba(4, 50, 59, 0.94) 100%),
+        url('https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      color: var(--warm-ivory);
+      text-align: center;
+      padding: 6.5rem 1.5rem 8.5rem;
+      border-bottom: 1px solid rgba(217, 183, 126, 0.45);
+    }
+
+    .booking-hero h1 {
+      font-size: clamp(2.5rem, 5vw, 4.2rem);
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      margin-bottom: 0.8rem;
+    }
+
+    .booking-bar-wrap {
+      max-width: 1120px;
+      margin: -4.2rem auto 3.5rem;
+      position: relative;
+      z-index: 10;
+    }
+
+    .booking-bar {
+      background: linear-gradient(155deg, rgba(4, 50, 59, 0.98) 0%, #021c22 100%);
+      border: 1px solid rgba(217, 183, 126, 0.65);
+      padding: 1.5rem 1.8rem;
+      box-shadow: 0 26px 60px rgba(0, 0, 0, 0.45);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr) auto;
+      gap: 1.1rem;
+      align-items: end;
+    }
+
+    .bar-field label {
+      display: block;
+      font-size: 0.64rem;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--soft-champagne);
+      margin-bottom: 0.4rem;
+    }
+
+    .bar-field input,
+    .bar-field select {
+      width: 100%;
+      padding: 0.7rem 0.8rem;
+      background-color: var(--midnight-teal);
+      border: 1px solid rgba(217, 183, 126, 0.4);
+      color: var(--warm-ivory);
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
+      outline: none;
+    }
+
+    .bar-btn {
+      padding: 0.76rem 1.5rem;
+      background: linear-gradient(90deg, #c9a467, #e8cf9b);
+      color: #021c22;
+      border: none;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: var(--transition);
+    }
+
+    .bar-btn:hover { filter: brightness(1.06); }
+
+    .wing-filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      justify-content: center;
+      margin-bottom: 2.2rem;
+    }
+
+    .filter-pill {
+      padding: 0.55rem 1.25rem;
+      background: transparent;
+      border: 1px solid rgba(217, 183, 126, 0.45);
+      color: var(--warm-ivory);
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .filter-pill.active,
+    .filter-pill:hover {
+      background: var(--soft-champagne);
+      color: var(--dark-teal-deep);
+      border-color: var(--soft-champagne);
+      font-weight: 700;
+    }
+
+    .accom-catalog {
+      display: grid;
+      gap: 1.6rem;
+      margin-bottom: 3.5rem;
+    }
+
+    .accom-card {
+      display: grid;
+      grid-template-columns: 330px 1fr auto;
+      background: linear-gradient(160deg, var(--dark-teal-deep) 0%, #021e24 100%);
+      border: 1px solid rgba(217, 183, 126, 0.45);
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+      overflow: hidden;
+      transition: var(--transition);
+    }
+
+    .accom-card.selected {
+      border-color: var(--blush-pink);
+      box-shadow: 0 0 0 1px var(--blush-pink), 0 24px 55px rgba(0, 0, 0, 0.45);
+    }
+
+    .accom-media {
+      position: relative;
+      min-height: 220px;
+      overflow: hidden;
+      background: rgba(2, 28, 34, 0.85);
+    }
+
+    .accom-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .accom-badge {
+      position: absolute;
+      top: 0.9rem;
+      left: 0.9rem;
+      background: rgba(2, 28, 34, 0.9);
+      border: 1px solid var(--soft-champagne);
+      color: var(--soft-champagne);
+      padding: 0.3rem 0.7rem;
+      font-size: 0.64rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+    }
+
+    .accom-body {
+      padding: 1.7rem 2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .accom-body h3 {
+      font-size: 1.75rem;
+      color: var(--warm-ivory);
+      margin-bottom: 0.35rem;
+    }
+
+    .accom-meta {
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--soft-champagne);
+      margin-bottom: 0.75rem;
+    }
+
+    .accom-body p {
+      font-size: 0.9rem;
+      color: rgba(248, 240, 231, 0.84);
+      margin-bottom: 0.9rem;
+    }
+
+    .accom-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .accom-tags span {
+      font-size: 0.72rem;
+      padding: 0.25rem 0.65rem;
+      border: 1px solid rgba(217, 183, 126, 0.3);
+      color: rgba(248, 240, 231, 0.88);
+    }
+
+    .accom-action {
+      padding: 1.7rem 2rem;
+      border-left: 1px solid rgba(217, 183, 126, 0.22);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      min-width: 215px;
+      background: rgba(2, 28, 34, 0.45);
+    }
+
+    .accom-action small {
+      font-size: 0.66rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--soft-champagne);
+    }
+
+    .accom-action strong {
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      color: var(--blush-pink);
+      margin: 0.25rem 0 0.9rem;
+    }
+
+    .select-villa-btn {
+      width: 100%;
+      padding: 0.78rem 1.1rem;
+      background: transparent;
+      border: 1px solid var(--soft-champagne);
+      color: var(--soft-champagne);
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .select-villa-btn:hover,
+    .accom-card.selected .select-villa-btn {
+      background: var(--soft-champagne);
+      color: var(--dark-teal-deep);
+    }
+
+    .grand-folio {
+      position: relative;
+      background: linear-gradient(165deg, var(--dark-teal-deep) 0%, #021e24 100%);
+      border: 1px solid rgba(217, 183, 126, 0.52);
+      padding: 0.75rem;
+      box-shadow: 0 30px 65px rgba(0, 0, 0, 0.45);
+    }
+
+    .grand-folio-inner {
+      border: 1px solid rgba(217, 183, 126, 0.24);
+      padding: 2.6rem;
+    }
+
+    .selected-villa-banner {
+      display: grid;
+      grid-template-columns: 240px 1fr;
+      gap: 1.4rem;
+      align-items: center;
+      background: rgba(2, 28, 34, 0.75);
+      border: 1px solid rgba(217, 183, 126, 0.45);
+      padding: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .selected-villa-banner img {
+      width: 100%;
+      height: 140px;
+      object-fit: cover;
+      border: 1px solid rgba(217, 183, 126, 0.35);
+      opacity: 1;
+      transform: scale(1);
+      transition: opacity 0.22s ease, transform 0.35s ease;
+    }
+
+    .selected-villa-banner img.is-switching {
+      opacity: 0.25;
+      transform: scale(0.97);
+    }
+
+    .selected-villa-banner small {
+      display: block;
+      font-size: 0.66rem;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--soft-champagne);
+      margin-bottom: 0.25rem;
+    }
+
+    .selected-villa-banner h3 {
+      font-size: 1.65rem;
+      color: var(--warm-ivory);
+      margin-bottom: 0.25rem;
+    }
+
+    .selected-villa-banner p {
+      font-size: 0.86rem;
+      color: rgba(248, 240, 231, 0.82);
+    }
+
+    .folio-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem 2rem;
+    }
+
+    .folio-field { margin-bottom: 1.2rem; }
+    .folio-field.full { grid-column: 1 / -1; }
+
+    .folio-field label {
+      display: block;
+      font-size: 0.66rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--soft-champagne);
+      margin-bottom: 0.4rem;
+    }
+
+    .folio-field input,
+    .folio-field select,
+    .folio-field textarea {
+      width: 100%;
+      padding: 0.7rem 0.15rem;
+      border: none;
+      border-bottom: 1px solid rgba(217, 183, 126, 0.45);
+      background: transparent;
+      color: var(--warm-ivory);
+      font-family: var(--font-sans);
+      font-size: 0.94rem;
+      outline: none;
+    }
+
+    .folio-field select option {
+      background-color: var(--midnight-teal);
+      color: var(--warm-ivory);
+    }
+
+    .folio-field textarea {
+      min-height: 95px;
+      resize: vertical;
+    }
+
+    .luxe-submit-btn {
+      width: 100%;
+      padding: 1.05rem 1.8rem;
+      background: linear-gradient(90deg, #c9a467, #e8cf9b, #c9a467);
+      background-size: 200% auto;
+      color: #021c22;
+      border: none;
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.24em;
+      cursor: pointer;
+      transition: all 0.45s ease;
+    }
+
+    .luxe-submit-btn:hover {
+      background-position: right center;
+      letter-spacing: 0.28em;
+    }
+
+    .contact-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      margin-top: 2.5rem;
+    }
+
+    .contact-mini {
+      background: var(--midnight-teal);
+      border: 1px solid rgba(217, 183, 126, 0.4);
+      padding: 1.5rem;
+    }
+
+    .contact-mini h4 {
+      color: var(--soft-champagne);
+      font-size: 1.2rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .contact-mini p,
+    .contact-mini a {
+      font-size: 0.9rem;
+      color: rgba(248, 240, 231, 0.88);
+    }
+
+    @media (max-width: 980px) {
+      .booking-bar { grid-template-columns: 1fr 1fr; }
+      .bar-btn { grid-column: 1 / -1; }
+      .accom-card { grid-template-columns: 1fr; }
+      .accom-action {
+        border-left: none;
+        border-top: 1px solid rgba(217, 183, 126, 0.22);
+      }
+      .contact-strip { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 640px) {
+      .booking-bar, .folio-grid, .selected-villa-banner { grid-template-columns: 1fr; }
+      .grand-folio-inner { padding: 1.6rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="a11y-controls" aria-label="Accessibility Options">
+        <span>Accessibility:</span>
+        <button type="button" onclick="toggleTextSize()">A+ Text Size</button>
+        <button type="button" onclick="toggleTextOnly()">Text-Only Mode</button>
+        <a href="#accom-list" style="color: var(--soft-champagne); margin-left: 0.5rem;">Skip to Content</a>
+      </div>
+      <form class="site-search-form" onsubmit="handleSiteSearch(event)">
+        <label for="siteSearch" style="display:none;">Search Website</label>
+        <input type="text" id="siteSearch" placeholder="Search villas, dining, history...">
+        <button type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <div class="brand-emblem">LH</div>
+        <div class="brand-text">
+          <span>Lexis Hibiscus</span>
+          <span>Port Dickson &bull; Malaysia</span>
+        </div>
+      </a>
+      <button class="mobile-toggle" onclick="toggleMobileMenu()" aria-label="Toggle Menu">&#9776;</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="accommodation.html">Accommodation</a>
+        <a href="facilities.html">Facilities</a>
+        <a href="dining.html">Dining</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html" class="btn-champagne">Book Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="booking-hero">
+    <div class="container">
+      <div class="eyebrow">Direct Resort Booking &amp; Concierge</div>
+      <h1>Contact Us</h1>
+      <p style="max-width: 660px; margin: 0 auto; color: rgba(248,240,231,0.9); font-weight: 300;">
+        Set your stay dates in the bar above, choose your villa or suite, and send your inquiry directly to our team.
+      </p>
+    </div>
+  </section>
+
+  <section class="section-teal" id="accom-list" style="padding-top: 0;">
+    <div class="container">
+
+      <div class="booking-bar-wrap">
+        <form class="booking-bar" onsubmit="syncDatesToForm(event)">
+          <div class="bar-field">
+            <label for="barCheckIn">Check-In Date</label>
+            <input type="date" id="barCheckIn" onchange="syncDatesToForm()">
+          </div>
+          <div class="bar-field">
+            <label for="barCheckOut">Check-Out Date</label>
+            <input type="date" id="barCheckOut" onchange="syncDatesToForm()">
+          </div>
+          <div class="bar-field">
+            <label for="barRooms">Rooms</label>
+            <select id="barRooms" onchange="syncDatesToForm()">
+              <option value="1 Room">1 Room</option>
+              <option value="2 Rooms">2 Rooms</option>
+              <option value="3+ Rooms">3+ Rooms</option>
+            </select>
+          </div>
+          <div class="bar-field">
+            <label for="barAdults">Adults</label>
+            <select id="barAdults" onchange="syncDatesToForm()">
+              <option value="1 Adult">1 Adult</option>
+              <option value="2 Adults" selected>2 Adults</option>
+              <option value="4 Adults">4 Adults</option>
+              <option value="Up to 6 Guests">Up to 6 Guests</option>
+              <option value="Up to 8 Guests">Up to 8 Guests</option>
+            </select>
+          </div>
+          <button type="submit" class="bar-btn">Update Stay</button>
+        </form>
+      </div>
+
+      <div class="wing-filter-row" role="tablist" aria-label="Filter Accommodation Categories">
+        <button type="button" class="filter-pill active" onclick="filterCategory('all', this)">All (7 Types)</button>
+        <button type="button" class="filter-pill" onclick="filterCategory('water', this)">Water Villas &amp; Suites</button>
+        <button type="button" class="filter-pill" onclick="filterCategory('tower', this)">Tower Block</button>
+      </div>
+
+      <div class="accom-catalog">
+        <article class="accom-card selected" data-category="water" data-villa="Executive Pool Villa">
+          <div class="accom-media">
+            <span class="accom-badge">Water Villa &bull; Leaf Boardwalk</span>
+            <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1000&q=80" alt="Executive Pool Villa">
+          </div>
+          <div class="accom-body">
+            <div class="accom-meta">764–770 sq ft (71 m²) &bull; Up to 4 Guests &bull; 2 King Beds</div>
+            <h3>Executive Pool Villa</h3>
+            <p>Positioned along the "leaf" boardwalk closest to the main building, the entry-level overwater option.</p>
+            <div class="accom-tags">
+              <span>Private Dip Pool</span><span>Steam Room</span><span>Glass Floor Panel</span><span>Rain Shower</span>
+            </div>
+          </div>
+          <div class="accom-action">
+            <small>Water Villas</small>
+            <strong>Executive</strong>
+            <button type="button" class="select-villa-btn" onclick="selectVillaCard(this)">Selected</button>
+          </div>
+        </article>
+
+        <article class="accom-card" data-category="water" data-villa="Premium Pool Villa">
+          <div class="accom-media">
+            <span class="accom-badge">Water Villa &bull; Hibiscus Petals</span>
+            <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1000&q=80" alt="Premium Pool Villa">
+          </div>
+          <div class="accom-body">
+            <div class="accom-meta">872 sq ft (81 m²) &bull; Up to 4 Guests &bull; 2 King Beds</div>
+            <h3>Premium Pool Villa</h3>
+            <p>Located along the inner and outer rings of the hibiscus "petals" with extra floor space and a bathtub.</p>
+            <div class="accom-tags">
+              <span>Separate Bathtub</span><span>Private Dip Pool</span><span>Steam Room</span><span>Glass Floor Panel</span>
+            </div>
+          </div>
+          <div class="accom-action">
+            <small>Water Villas</small>
+            <strong>Premium</strong>
+            <button type="button" class="select-villa-btn" onclick="selectVillaCard(this)">Select Villa</button>
+          </div>
+        </article>
+
+        <article class="accom-card" data-category="water" data-villa="Panorama Pool Villa">
+          <div class="accom-media">
+            <span class="accom-badge">Water Villa &bull; Central Style</span>
+            <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1000&q=80" alt="Panorama Pool Villa">
+          </div>
+          <div class="accom-body">
+            <div class="accom-meta">926 sq ft (86 m²) &bull; Up to 4 Guests &bull; 2 King Beds</div>
+            <h3>Panorama Pool Villa</h3>
+            <p>Situated along the central "style" boardwalk leading toward the tip of the flower with wider sea views.</p>
+            <div class="accom-tags">
+              <span>Expanded Deck</span><span>Freestanding Tub</span><span>Private Dip Pool</span><span>Steam Room</span>
+            </div>
+          </div>
+          <div class="accom-action">
+            <small>Water Villas</small>
+            <strong>Panorama</strong>
+            <button type="button" class="select-villa-btn" onclick="selectVillaCard(this)">Select Villa</button>
+          </div>
+        </article>
+
+        <article class="accom-card" data-category="water" data-villa="Imperial Suite">
+          <div class="accom-media">
+            <span class="accom-badge">Water Suite &bull; Stigma</span>
+            <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1000&q=80" alt="Imperial Suite">
+          </div>
+          <div class="accom-body">
+            <div class="accom-meta">2,605 sq ft (242 m²) &bull; Up to 6 Guests &bull; 2 Bedrooms (3 King Beds)</div>
+            <h3>Imperial Suite</h3>
+            <p>Set at the upper "stigma" section over the water with living/dining area, kitchenette, and Lighthouse Club VIP perks.</p>
+            <div class="accom-tags">
+              <span>Infinity Pool</span><span>Kitchenette &amp; Bar</span><span>Glass Floor Panel</span><span>Lighthouse Club VIP</span>
+            </div>
+          </div>
+          <div class="accom-action">
+            <small>Water Suites</small>
+            <strong>Imperial</strong>
+            <button type="button" class="select-villa-btn" onclick="selectVillaCard(this)">Select Suite</button>
+          </div>
+        </article>
+
+        <article class="accom-card" data-category="water" data-villa="Presidential Suite">
+          <div class="accom-media">
+            <span class="accom-badge">Water Duplex &bull; Flower Tip</span>
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1000&q=80" alt="Presidential Suite">
+          </div>
+          <div class="accom-body">
+            <div class="accom-meta">4,112 sq ft (382 m²) Duplex &bull; Up to 8 Guests &bull; 4 Bedrooms (5 King Beds)</div>
+            <h3>Presidential Suite</h3>
+            <p>Occupying the tip of the hibiscus flower, a two-storey duplex offering maximum privacy and panoramic ocean views.</p>
+            <div class="accom-tags">
+              <span>2 Infinity Pools</span><span>Outdoor Jacuzzi</span><span>3 Bathtubs</span><span>Lighthouse Club VIP</span>
+            </div>
+          </div>
+          <div class="accom-action">
+            <small>Water Suites</small>
+            <strong>Presidential</strong>
+            <button type="button" class="select-villa-btn" onclick="selectVillaCard(this)">Select Suite</button>
+          </div>
+        </article>
+
+        <article class="accom-card" data-category="tower" data-villa="Sky Pool Villa">
+          <div class="accom-media">
+            <span class="accom-badge">Tower Block &bull; Onshore</span>
+            <img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1000&q=80" alt="Sky Pool Villa">
+          </div>
+          <div class="accom-body">
+            <div class="accom-meta">Up to 1,040 sq ft (96 m²) &bull; Up to 4 Guests &bull; 2 King Beds</div>
+            <h3>Sky Pool Villa</h3>
+            <p>A bright onshore villa in the tower with waterfront and sea views, balcony dip pool, and personal steam room.</p>
+            <div class="accom-tags">
+              <span>Balcony Dip Pool</span><span>Steam Room</span><span>Bathtub &amp; Shower</span><span>Sea View</span>
+            </div>
+          </div>
+          <div class="accom-action">
+            <small>Tower Block</small>
+            <strong>Sky Pool Villa</strong>
+            <button type="button" class="select-villa-btn" onclick="selectVillaCard(this)">Select Villa</button>
+          </div>
+        </article>
+
+        <article class="accom-card" data-category="tower" data-villa="Royal Suite">
+          <div class="accom-media">
+            <span class="accom-badge">Tower Block &bull; Top Floor</span>
+            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1000&q=80" alt="Royal Suite">
+          </div>
+          <div class="accom-body">
+            <div class="accom-meta">1,930 sq ft (179 m²) &bull; 2 Bedrooms &bull; Living, Dining &amp; Pantry</div>
+            <h3>Royal Suite</h3>
+            <p>A top-floor suite with sea views, private sauna in master bedroom, outdoor steam room, and Lighthouse Club privileges.</p>
+            <div class="accom-tags">
+              <span>Private Pool</span><span>Master Sauna</span><span>Steam Room</span><span>Lighthouse Club VIP</span>
+            </div>
+          </div>
+          <div class="accom-action">
+            <small>Tower Block</small>
+            <strong>Royal Suite</strong>
+            <button type="button" class="select-villa-btn" onclick="selectVillaCard(this)">Select Suite</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="grand-folio" id="booking-folio">
+        <div class="grand-folio-inner">
+          <div class="eyebrow" style="margin-bottom: 0.4rem;">Complete Reservation Inquiry</div>
+          <h2 style="font-size: 2.2rem; color: var(--warm-ivory); margin-bottom: 0.4rem;">Guest Details &amp; Confirmation</h2>
+          <p style="font-size: 0.9rem; color: rgba(248,240,231,0.78); margin-bottom: 1.5rem;">
+            Your dates, rooms, and guests from the bar above are attached automatically when you submit.
+          </p>
+
+          <div class="selected-villa-banner">
+            <img id="folioPreviewImg" src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1000&q=80" alt="Executive Pool Villa">
+            <div>
+              <small id="folioPreviewWing">Water Villa &bull; Leaf Boardwalk</small>
+              <h3 id="folioPreviewTitle">Executive Pool Villa</h3>
+              <p id="folioPreviewSpec">764–770 sq ft (71 m²) &bull; Up to 4 Guests &bull; 2 King Beds</p>
+            </div>
+          </div>
+
+          <!-- Gantikan EMAIL_ANDA@GMAIL.COM dengan e-mel sebenar anda -->
+          <form id="reservationForm" action="https://formsubmit.co/ajax/EMAIL_ANDA@GMAIL.COM" method="POST" onsubmit="submitReservation(event)">
+            <input type="hidden" name="_subject" value="New Accommodation Booking Request - Lexis Hibiscus PD">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" id="hiddenReference" name="Booking Reference" value="">
+            <input type="hidden" id="arrivalDate" name="Check-In Date">
+            <input type="hidden" id="departureDate" name="Check-Out Date">
+            <input type="hidden" id="roomCount" name="Rooms" value="1 Room">
+            <input type="hidden" id="guestCount" name="Guests" value="2 Adults">
+
+            <div class="folio-grid">
+              <div class="folio-field">
+                <label for="fullName">Full Name *</label>
+                <input type="text" id="fullName" name="Full Name" placeholder="e.g. Aina Sofea" required>
+              </div>
+              <div class="folio-field">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="Email" placeholder="e.g. aina@email.com" required>
+              </div>
+              <div class="folio-field">
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="Phone Number" placeholder="e.g. +6012-345 6789" required>
+              </div>
+              <div class="folio-field">
+                <label for="villaChoice">Selected Villa / Suite</label>
+                <select id="villaChoice" name="Preferred Villa" onchange="syncVillaByName(this.value, false)">
+                  <option value="Executive Pool Villa">Executive Pool Villa (Water Villa)</option>
+                  <option value="Premium Pool Villa">Premium Pool Villa (Water Villa)</option>
+                  <option value="Panorama Pool Villa">Panorama Pool Villa (Water Villa)</option>
+                  <option value="Imperial Suite">Imperial Suite (Water Suite)</option>
+                  <option value="Presidential Suite">Presidential Suite (Water Duplex)</option>
+                  <option value="Sky Pool Villa">Sky Pool Villa (Tower Block)</option>
+                  <option value="Royal Suite">Royal Suite (Tower Block)</option>
+                </select>
+              </div>
+              <div class="folio-field full">
+                <label for="message">Special Requests / Notes</label>
+                <textarea id="message" name="Message" placeholder="Late check-in, airport transfer, Lighthouse Club requests, or dietary preferences..."></textarea>
+              </div>
+              <div class="folio-field full">
+                <button type="submit" id="submitBtn" class="luxe-submit-btn">Send Booking Request to Email</button>
+              </div>
+            </div>
+          </form>
+
+          <div class="contact-strip">
+            <div class="contact-mini">
+              <h4>Resort Address</h4>
+              <p>12th Mile, Jalan Pantai, Pasir Panjang, 71250 Port Dickson, Negeri Sembilan</p>
+            </div>
+            <div class="contact-mini">
+              <h4>Reservations Desk</h4>
+              <p><a href="tel:+6066602626">+606-660 2626</a></p>
+            </div>
+            <div class="contact-mini">
+              <h4>Email</h4>
+              <p><a href="mailto:reservations@lexishibiscuspd.com">reservations@lexishibiscuspd.com</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="modal-backdrop" id="confirmModal" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="eyebrow rose" id="modalEyebrow">Request Received</div>
+      <h3 id="modalTitle">Thank You!</h3>
+      <p id="confirmSummary" style="margin-bottom: 1.5rem; font-size: 0.95rem;"></p>
+      <a href="index.html" class="btn-champagne" style="margin-right: 0.5rem;">Back to Home</a>
+      <button type="button" class="btn-outline-champagne" style="color: var(--midnight-teal); border-color: var(--midnight-teal);" onclick="closeConfirmModal()">Close</button>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <div class="brand-logo" style="margin-bottom: 1rem;">
+            <div class="brand-emblem">LH</div>
+            <div class="brand-text">
+              <span>Lexis Hibiscus</span>
+              <span>Port Dickson</span>
+            </div>
+          </div>
+          <p style="font-size: 0.88rem; color: rgba(248,240,231,0.78); max-width: 340px;">
+            An iconic luxury beach resort managed by Lexis Hotel Group, celebrating Malaysian heritage and overwater tranquility.
+          </p>
+        </div>
+        <div>
+          <h4 class="footer-heading">Site Map</h4>
+          <ul class="sitemap-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us &amp; Profile</a></li>
+            <li><a href="accommodation.html">Rooms &amp; Villas</a></li>
+            <li><a href="facilities.html">Facilities &amp; Activities</a></li>
+            <li><a href="dining.html">Restaurants &amp; Dining</a></li>
+            <li><a href="gallery.html">Photo Gallery</a></li>
+            <li><a href="contact.html">Contact &amp; Booking</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4 class="footer-heading">Contact &amp; Location</h4>
+          <p>&#128205; 12th Mile, Jalan Pantai, Pasir Panjang, 71250 Port Dickson, Negeri Sembilan</p>
+          <p>&#128222; +606-660 2626</p>
+          <p>&#9993; reservations@lexishibiscuspd.com</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Lexis Hibiscus Port Dickson (Academic Corporate Project &ndash; UiTM IMD318).</span>
+        <span>Created: Nov 2026 | Last Updated: Dec 29, 2026 | Data Verified: Dec 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const VILLA_CATALOG = {
+      'Executive Pool Villa': {
+        img: 'https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1000&q=80',
+        wing: 'Water Villa • Leaf Boardwalk',
+        spec: '764–770 sq ft (71 m²) • Up to 4 Guests • 2 King Beds'
+      },
+      'Premium Pool Villa': {
+        img: 'https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1000&q=80',
+        wing: 'Water Villa • Hibiscus Petals',
+        spec: '872 sq ft (81 m²) • Up to 4 Guests • 2 King Beds'
+      },
+      'Panorama Pool Villa': {
+        img: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1000&q=80',
+        wing: 'Water Villa • Central Style',
+        spec: '926 sq ft (86 m²) • Up to 4 Guests • 2 King Beds'
+      },
+      'Imperial Suite': {
+        img: 'https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1000&q=80',
+        wing: 'Water Suite • Stigma',
+        spec: '2,605 sq ft (242 m²) • Up to 6 Guests • 2 Bedrooms (3 King Beds)'
+      },
+      'Presidential Suite': {
+        img: 'https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1000&q=80',
+        wing: 'Water Duplex • Flower Tip',
+        spec: '4,112 sq ft (382 m²) Duplex • Up to 8 Guests • 4 Bedrooms (5 King Beds)'
+      },
+      'Sky Pool Villa': {
+        img: 'https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1000&q=80',
+        wing: 'Tower Block • Onshore',
+        spec: 'Up to 1,040 sq ft (96 m²) • Up to 4 Guests • 2 King Beds'
+      },
+      'Royal Suite': {
+        img: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1000&q=80',
+        wing: 'Tower Block • Top Floor',
+        spec: '1,930 sq ft (179 m²) • 2 Bedrooms • Living, Dining & Pantry'
+      }
+    };
+
+    const dIn = new Date();
+    const dOut = new Date(dIn);
+    dOut.setDate(dOut.getDate() + 1);
+    document.getElementById('barCheckIn').valueAsDate = dIn;
+    document.getElementById('barCheckOut').valueAsDate = dOut;
+
+    const params = new URLSearchParams(window.location.search);
+    let saved = {};
+    try { saved = JSON.parse(localStorage.getItem('lhStaySelection') || '{}'); } catch (_) {}
+
+    const checkinVal = params.get('checkin') || saved.checkin;
+    const checkoutVal = params.get('checkout') || saved.checkout;
+    const guestsVal = params.get('guests') || saved.guests;
+    const villaVal = params.get('villa') || saved.villa;
+
+    if (checkinVal) document.getElementById('barCheckIn').value = checkinVal;
+    if (checkoutVal) document.getElementById('barCheckOut').value = checkoutVal;
+    if (guestsVal) {
+      const adultsSelect = document.getElementById('barAdults');
+      const mapped = guestsVal === '2 Adults, 2 Children' ? '4 Adults' : guestsVal;
+      if ([...adultsSelect.options].some(o => o.value === mapped)) adultsSelect.value = mapped;
+    }
+    if (villaVal && VILLA_CATALOG[villaVal]) syncVillaByName(villaVal, false);
+
+    syncDatesToForm();
+
+    function syncDatesToForm(e) {
+      if (e) e.preventDefault();
+      document.getElementById('arrivalDate').value = document.getElementById('barCheckIn').value;
+      document.getElementById('departureDate').value = document.getElementById('barCheckOut').value;
+      document.getElementById('roomCount').value = document.getElementById('barRooms').value;
+      document.getElementById('guestCount').value = document.getElementById('barAdults').value;
+    }
+
+    function filterCategory(category, btn) {
+      document.querySelectorAll('.filter-pill').forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('.accom-card').forEach(card => {
+        card.style.display = (category === 'all' || card.dataset.category === category) ? 'grid' : 'none';
+      });
+    }
+
+    function selectVillaCard(btn) {
+      const card = btn.closest('.accom-card');
+      syncVillaByName(card.dataset.villa, true);
+    }
+
+    function syncVillaByName(villaName, shouldScroll) {
+      const info = VILLA_CATALOG[villaName] || VILLA_CATALOG['Executive Pool Villa'];
+      const select = document.getElementById('villaChoice');
+      select.value = villaName;
+
+      document.querySelectorAll('.accom-card').forEach(c => {
+        const isMatch = c.dataset.villa === villaName;
+        c.classList.toggle('selected', isMatch);
+        const btn = c.querySelector('.select-villa-btn');
+        if (isMatch) {
+          btn.textContent = 'Selected';
+        } else {
+          btn.textContent = c.dataset.villa.includes('Suite') ? 'Select Suite' : 'Select Villa';
+        }
+      });
+
+      const previewImg = document.getElementById('folioPreviewImg');
+      previewImg.classList.add('is-switching');
+      setTimeout(() => {
+        previewImg.src = info.img;
+        previewImg.alt = villaName;
+        previewImg.classList.remove('is-switching');
+      }, 120);
+
+      document.getElementById('folioPreviewWing').textContent = info.wing;
+      document.getElementById('folioPreviewTitle').textContent = villaName;
+      document.getElementById('folioPreviewSpec').textContent = info.spec;
+
+      if (shouldScroll) {
+        document.getElementById('booking-folio').scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+
+    function toggleMobileMenu() { document.getElementById('navLinks').classList.toggle('show'); }
+    function toggleTextSize() { document.body.classList.toggle('large-text'); }
+    function toggleTextOnly() { document.body.classList.toggle('text-only-mode'); }
+
+    async function submitReservation(e) {
+      e.preventDefault();
+      syncDatesToForm();
+      const form = document.getElementById('reservationForm');
+      const btn = document.getElementById('submitBtn');
+      const name = document.getElementById('fullName').value.trim();
+      const villa = document.getElementById('villaChoice').value;
+      const refCode = 'LH-PD-' + Math.floor(100000 + Math.random() * 900000);
+      document.getElementById('hiddenReference').value = refCode;
+
+      btn.disabled = true;
+      btn.textContent = 'Sending Request...';
+
+      try {
+        const response = await fetch(form.action, {
+          method: 'POST',
+          body: new FormData(form),
+          headers: { 'Accept': 'application/json' }
+        });
+        const data = await response.json();
+        if (response.ok && (data.success === 'true' || data.success === true || data.message)) {
+          document.getElementById('modalEyebrow').textContent = 'Sent to Reservations';
+          document.getElementById('modalTitle').textContent = 'Thank You!';
+          document.getElementById('confirmSummary').innerHTML =
+            `Dear <strong>${name}</strong>, your booking request for <strong>${villa}</strong> (Ref: <strong>${refCode}</strong>) has been emailed to our team.`;
+          form.reset();
+          syncDatesToForm();
+          syncVillaByName('Executive Pool Villa', false);
+        } else {
+          throw new Error('Activation needed');
+        }
+      } catch (err) {
+        document.getElementById('modalEyebrow').textContent = 'Notice';
+        document.getElementById('modalTitle').textContent = 'Check Email Activation';
+        document.getElementById('confirmSummary').innerHTML =
+          `Replace <strong>EMAIL_ANDA@GMAIL.COM</strong> with your email and click <strong>Activate Form</strong> in your inbox on the first test.`;
+      } finally {
+        btn.disabled = false;
+        btn.textContent = 'Send Booking Request to Email';
+        document.getElementById('confirmModal').classList.add('open');
+      }
+    }
+
+    function closeConfirmModal() { document.getElementById('confirmModal').classList.remove('open'); }
+
+    function handleSiteSearch(e) {
+      e.preventDefault();
+      const q = document.getElementById('siteSearch').value.toLowerCase().trim();
+      if (!q) return;
+      if (q.includes('room') || q.includes('villa') || q.includes('suite')) window.location.href = 'accommodation.html';
+      else if (q.includes('food') || q.includes('eat') || q.includes('dining') || q.includes('restaurant')) window.location.href = 'dining.html';
+      else if (q.includes('pool') || q.includes('spa') || q.includes('facility') || q.includes('activity')) window.location.href = 'facilities.html';
+      else if (q.includes('photo') || q.includes('gallery')) window.location.href = 'gallery.html';
+      else if (q.includes('about') || q.includes('history')) window.location.href = 'about.html';
+      else window.location.href = 'index.html';
+    }
+  </script>
+</body>
+</html>

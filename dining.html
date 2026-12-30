@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- SEO & Academic Project Metadata -->
+  <meta name="description" content="Dining at Lexis Hibiscus Port Dickson - All-day dining, Japanese cuisine, casual bistros, and 24-hour in-room dining along the Straits of Malacca.">
+  <meta name="author" content="IMD318 Corporate Website Group - Universiti Teknologi MARA (UiTM)">
+  <title>Dining | Lexis Hibiscus Port Dickson</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .faq-list { max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; gap: 0.65rem; }
+    .faq-item { background: #ffffff; border: 1px solid rgba(6, 70, 83, 0.16); transition: border-color 0.25s ease; }
+    .faq-item[open] { border-color: var(--midnight-teal); }
+    .faq-item summary { list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 0.9rem 1.25rem; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.12rem; font-weight: 600; color: var(--midnight-teal); cursor: pointer; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: "+"; font-family: 'Montserrat', sans-serif; font-size: 1.05rem; font-weight: 400; color: var(--hibiscus-rose, #d98290); flex-shrink: 0; }
+    .faq-item[open] summary::after { content: "\2212"; }
+    .faq-answer { padding: 0.75rem 1.25rem 1rem; font-size: 0.88rem; line-height: 1.6; color: var(--charcoal-slate); border-top: 1px solid rgba(6, 70, 83, 0.08); }
+  </style>
+</head>
+<body>
+
+  <!-- Utility & Accessibility Bar -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="a11y-controls" aria-label="Accessibility Options">
+        <span>Accessibility:</span>
+        <button type="button" onclick="toggleTextSize()">A+ Text Size</button>
+        <button type="button" onclick="toggleTextOnly()">Text-Only Mode</button>
+        <a href="#main-content" style="color: var(--soft-champagne); margin-left: 0.5rem;">Skip to Content</a>
+      </div>
+      <form class="site-search-form" onsubmit="handleSiteSearch(event)">
+        <label for="siteSearch" style="display:none;">Search Website</label>
+        <input type="text" id="siteSearch" placeholder="Search venues, Japanese, reserve...">
+        <button type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <div class="brand-emblem">LH</div>
+        <div class="brand-text">
+          <span>Lexis Hibiscus</span>
+          <span>Port Dickson &bull; Malaysia</span>
+        </div>
+      </a>
+      <button type="button" class="mobile-toggle" onclick="toggleMobileMenu()" aria-label="Toggle Menu">&#9776;</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="accommodation.html">Accommodation</a>
+        <a href="facilities.html">Facilities</a>
+        <a href="dining.html" class="active">Dining</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="dining-reservation.html" class="btn-champagne">Book Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="hero" id="main-content" style="background-image: linear-gradient(rgba(6, 70, 83, 0.72), rgba(6, 70, 83, 0.80)), url('https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1600&q=85'); background-position: center;">
+    <div class="hero-content">
+      <div class="eyebrow">An Extraordinary Dining Experience</div>
+      <h1>Dining At Lexis<br>Hibiscus</h1>
+      <p>Discover a variety of dining experiences at Lexis Hibiscus Port Dickson, from international favourites and Japanese cuisine to freshly prepared pastries and convenient in-room dining.</p>
+      <a href="explore-dining.html" class="btn-champagne">Explore Dining</a>
+    </div>
+  </section>
+
+  <!-- Full-Width 4-Column Stats Band -->
+  <section style="background: #043640; padding: 3.25rem 0; border-top: 1px solid rgba(226, 195, 145, 0.25); border-bottom: 1px solid rgba(226, 195, 145, 0.15);">
+    <div class="container">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 2rem; text-align: center; align-items: start;">
+        <div>
+          <strong style="display: block; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 3.1rem; font-weight: 600; line-height: 1; color: var(--hibiscus-rose, #e89ba7);">6</strong>
+          <span style="display: block; font-size: 0.72rem; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; color: var(--soft-champagne); margin-top: 0.75rem; line-height: 1.6;">Dining Venues &amp; Lounges</span>
+        </div>
+        <div>
+          <strong style="display: block; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 3.1rem; font-weight: 600; line-height: 1; color: var(--hibiscus-rose, #e89ba7);">24/7</strong>
+          <span style="display: block; font-size: 0.72rem; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; color: var(--soft-champagne); margin-top: 0.75rem; line-height: 1.6;">In-Room Dining Service</span>
+        </div>
+        <div>
+          <strong style="display: block; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 3.1rem; font-weight: 600; line-height: 1; color: var(--hibiscus-rose, #e89ba7);">4</strong>
+          <span style="display: block; font-size: 0.72rem; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; color: var(--soft-champagne); margin-top: 0.75rem; line-height: 1.6;">Signature Cuisines</span>
+        </div>
+        <div>
+          <strong style="display: block; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 3.1rem; font-weight: 600; line-height: 1; color: var(--hibiscus-rose, #e89ba7);">100%</strong>
+          <span style="display: block; font-size: 0.72rem; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; color: var(--soft-champagne); margin-top: 0.75rem; line-height: 1.6;">Halal Certified Kitchens</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Restaurants & Lounges -->
+  <section class="section-teal" id="restaurants">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Restaurants &amp; Lounges</div>
+        <h2>Explore Our Dining Venues</h2>
+        <p>Click "View Details" on any venue below to open its dedicated page with full information, hours, and contact details.</p>
+      </div>
+
+      <div class="cards-grid" id="restaurantContainer">
+        <!-- 1. Roselle -->
+        <article class="villa-card">
+          <div class="villa-img">
+            <span class="villa-badge">All-Day Dining</span>
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=85" alt="Roselle Coffee House">
+          </div>
+          <div class="villa-body">
+            <div>
+              <h3>Roselle Coffee House</h3>
+              <p>Enjoy local and international flavours at this all-day dining restaurant, featuring breakfast and dinner buffets plus &agrave; la carte selections.</p>
+            </div>
+            <div class="villa-meta" style="display: flex; justify-content: space-between; align-items: center; gap: 1rem;">
+              <div style="font-size: 0.8rem; line-height: 1.45; color: rgba(248, 240, 231, 0.82);">
+                <strong style="display: block; color: var(--warm-ivory); font-weight: 600;">6:30 AM – 11:00 PM</strong>
+                <span>Ground Floor, Main Bldg</span>
+              </div>
+              <a href="roselle.html" style="color: var(--soft-champagne); font-size: 0.78rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.8px; white-space: nowrap; border-bottom: 1px solid var(--soft-champagne); padding-bottom: 2px;">View Details &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. UMI -->
+        <article class="villa-card">
+          <div class="villa-img">
+            <span class="villa-badge">Japanese Cuisine</span>
+            <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=900&q=85" alt="UMI Japanese Restaurant">
+          </div>
+          <div class="villa-body">
+            <div>
+              <h3>UMI Japanese Restaurant</h3>
+              <p>Experience classic Japanese delicacies at UMI, focusing on authentic taste, fresh sashimi, and refined presentation.</p>
+            </div>
+            <div class="villa-meta" style="display: flex; justify-content: space-between; align-items: center; gap: 1rem;">
+              <div style="font-size: 0.8rem; line-height: 1.45; color: rgba(248, 240, 231, 0.82);">
+                <strong style="display: block; color: var(--warm-ivory); font-weight: 600;">12:00 PM – 10:00 PM</strong>
+                <span>Ground Floor, Main Bldg</span>
+              </div>
+              <a href="umi.html" style="color: var(--soft-champagne); font-size: 0.78rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.8px; white-space: nowrap; border-bottom: 1px solid var(--soft-champagne); padding-bottom: 2px;">View Details &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. Coralz Bistro -->
+        <article class="villa-card">
+          <div class="villa-img">
+            <span class="villa-badge">Casual Bistro</span>
+            <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=900&q=85" alt="Coralz Bistro">
+          </div>
+          <div class="villa-body">
+            <div>
+              <h3>Coralz Bistro</h3>
+              <p>A casual place to enjoy freshly brewed coffee, tea, ice cream, sandwiches, cakes, and freshly baked pastries.</p>
+            </div>
+            <div class="villa-meta" style="display: flex; justify-content: space-between; align-items: center; gap: 1rem;">
+              <div style="font-size: 0.8rem; line-height: 1.45; color: rgba(248, 240, 231, 0.82);">
+                <strong style="display: block; color: var(--warm-ivory); font-weight: 600;">7:00 AM – 10:00 PM</strong>
+                <span>Ground Floor, Main Bldg</span>
+              </div>
+              <a href="coralz.html" style="color: var(--soft-champagne); font-size: 0.78rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.8px; white-space: nowrap; border-bottom: 1px solid var(--soft-champagne); padding-bottom: 2px;">View Details &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. Captain Lounge -->
+        <article class="villa-card">
+          <div class="villa-img">
+            <span class="villa-badge">Lounge</span>
+            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=900&q=85" alt="Captain Lounge">
+          </div>
+          <div class="villa-body">
+            <div>
+              <h3>Captain Lounge</h3>
+              <p>Located at Ground Level, Lighthouse Club, offering freshly prepared cakes, sandwiches, and pastries accompanied by coffee and tea.</p>
+            </div>
+            <div class="villa-meta" style="display: flex; justify-content: space-between; align-items: center; gap: 1rem;">
+              <div style="font-size: 0.8rem; line-height: 1.45; color: rgba(248, 240, 231, 0.82);">
+                <strong style="display: block; color: var(--warm-ivory); font-weight: 600;">Lighthouse Club</strong>
+                <span>Ground Level</span>
+              </div>
+              <a href="captain-lounge.html" style="color: var(--soft-champagne); font-size: 0.78rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.8px; white-space: nowrap; border-bottom: 1px solid var(--soft-champagne); padding-bottom: 2px;">View Details &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. Wave Dining -->
+        <article class="villa-card">
+          <div class="villa-img">
+            <span class="villa-badge">Western Cuisine</span>
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=85" alt="Wave Dining">
+          </div>
+          <div class="villa-body">
+            <div>
+              <h3>Wave Dining</h3>
+              <p>Enjoy modern Western cuisine and chef-recommended specialities overlooking the ocean and overwater villas.</p>
+            </div>
+            <div class="villa-meta" style="display: flex; justify-content: space-between; align-items: center; gap: 1rem;">
+              <div style="font-size: 0.8rem; line-height: 1.45; color: rgba(248, 240, 231, 0.82);">
+                <strong style="display: block; color: var(--warm-ivory); font-weight: 600;">7:00 AM – 10:00 PM</strong>
+                <span>2nd Floor, Lighthouse Club</span>
+              </div>
+              <a href="wave-dining.html" style="color: var(--soft-champagne); font-size: 0.78rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.8px; white-space: nowrap; border-bottom: 1px solid var(--soft-champagne); padding-bottom: 2px;">View Details &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6. Horizon Deck -->
+        <article class="villa-card">
+          <div class="villa-img">
+            <span class="villa-badge">Dining Space</span>
+            <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=900&q=85" alt="Horizon Deck">
+          </div>
+          <div class="villa-body">
+            <div>
+              <h3>Horizon Deck</h3>
+              <p>A multi-function extension dining space offering scenic panoramic views of the resort and the Straits of Malacca.</p>
+            </div>
+            <div class="villa-meta" style="display: flex; justify-content: space-between; align-items: center; gap: 1rem;">
+              <div style="font-size: 0.8rem; line-height: 1.45; color: rgba(248, 240, 231, 0.82);">
+                <strong style="display: block; color: var(--warm-ivory); font-weight: 600;">Main Building</strong>
+                <span>2nd Floor Extension</span>
+              </div>
+              <a href="horizon-deck.html" style="color: var(--soft-champagne); font-size: 0.78rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.8px; white-space: nowrap; border-bottom: 1px solid var(--soft-champagne); padding-bottom: 2px;">View Details &rarr;</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- In-Room Dining Split Feature -->
+      <div class="split-feature" style="margin-top: 5rem;">
+        <div class="split-image">
+          <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=1000&q=85" alt="In-Room Dining">
+        </div>
+        <div class="split-content">
+          <div class="eyebrow" style="margin-bottom:0.5rem;">Dining At Your Convenience</div>
+          <h3>In-Room Dining</h3>
+          <p>Prefer to enjoy your meal in the comfort of your own overwater villa? Lexis Hibiscus Port Dickson provides round-the-clock in-room dining service for guests who wish to dine privately without leaving their accommodation.</p>
+          <a href="dining-reservation.html" class="btn-champagne" style="margin-top: 1rem;">Contact For Reservations</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dining Experiences & FAQ -->
+  <section class="section-ivory">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow rose">A Variety Of Flavours</div>
+        <h2 style="color: var(--midnight-teal);">Dining Experiences &amp; Highlights</h2>
+        <p style="color: var(--charcoal-slate);">From buffet selections to Japanese specialities and casual refreshments, discover different ways to enjoy dining during your stay.</p>
+      </div>
+
+      <div class="cards-grid" style="margin-bottom: 5rem;">
+        <article class="villa-card" style="background: var(--midnight-teal);">
+          <div class="villa-img">
+            <span class="villa-badge">Experience 01</span>
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85" alt="Buffet Dining">
+          </div>
+          <div class="villa-body">
+            <div>
+              <h3>Buffet Dining</h3>
+              <p>Enjoy breakfast and dinner buffet selections featuring a wide variety of local and international flavours at Roselle Coffee House.</p>
+            </div>
+            <div class="villa-meta" style="display: flex; justify-content: space-between; align-items: center; gap: 1rem;">
+              <div style="font-size: 0.8rem; color: rgba(248, 240, 231, 0.82);"><strong style="display: block; color: var(--warm-ivory);">Roselle Coffee House</strong><span>Breakfast &amp; Dinner</span></div>
+              <a href="roselle.html" style="color: var(--soft-champagne); font-size: 0.78rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.8px; border-bottom: 1px solid var(--soft-champagne); padding-bottom: 2px;">View Details &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="villa-card" style="background: var(--midnight-teal);">
+          <div class="villa-img">
+            <span class="villa-badge">Experience 02</span>
+            <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=900&q=85" alt="Japanese Cuisine">
+          </div>
+          <div class="villa-body">
+            <div>
+              <h3>Japanese Cuisine</h3>
+              <p>Discover classic Japanese delicacies, fresh sushi, and carefully presented dishes at UMI Japanese Restaurant.</p>
+            </div>
+            <div class="villa-meta" style="display: flex; justify-content: space-between; align-items: center; gap: 1rem;">
+              <div style="font-size: 0.8rem; color: rgba(248, 240, 231, 0.82);"><strong style="display: block; color: var(--warm-ivory);">UMI Restaurant</strong><span>Lunch &amp; Dinner</span></div>
+              <a href="umi.html" style="color: var(--soft-champagne); font-size: 0.78rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.8px; border-bottom: 1px solid var(--soft-champagne); padding-bottom: 2px;">View Details &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="villa-card" style="background: var(--midnight-teal);">
+          <div class="villa-img">
+            <span class="villa-badge">Experience 03</span>
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=85" alt="Coffee & Refreshments">
+          </div>
+          <div class="villa-body">
+            <div>
+              <h3>Coffee &amp; Refreshments</h3>
+              <p>Take a break with freshly brewed coffee, tea, cakes, pastries, and light refreshments at Coralz Bistro and Captain Lounge.</p>
+            </div>
+            <div class="villa-meta" style="display: flex; justify-content: space-between; align-items: center; gap: 1rem;">
+              <div style="font-size: 0.8rem; color: rgba(248, 240, 231, 0.82);"><strong style="display: block; color: var(--warm-ivory);">Bistro &amp; Lounge</strong><span>All-Day Light Bites</span></div>
+              <a href="captain-lounge.html" style="color: var(--soft-champagne); font-size: 0.78rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.8px; border-bottom: 1px solid var(--soft-champagne); padding-bottom: 2px;">View Details &rarr;</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Compact FAQ Accordion -->
+      <div style="border-top: 1px solid rgba(6, 70, 83, 0.12); padding-top: 4.5rem;">
+        <div class="section-header" style="margin-bottom: 2.25rem;">
+          <div class="eyebrow rose">Guest Information</div>
+          <h2 style="color: var(--midnight-teal); text-transform: uppercase; letter-spacing: 2px;">Frequently Asked<br>Questions</h2>
+          <p style="color: var(--charcoal-slate);">Expand each question to learn more about our dining venues, operating hours, and in-room service.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>What are the breakfast and operating hours at Roselle Coffee House?</summary>
+            <div class="faq-answer">Roselle Coffee House opens daily from 6:30 AM to 11:00 PM for all-day dining, serving daily breakfast buffets in the morning alongside lunch and dinner selections.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Is 24-hour in-room dining available for all overwater villas?</summary>
+            <div class="faq-answer">Yes, 24-hour in-room dining is available around the clock for all staying guests who wish to dine in the privacy of their room or overwater pool villa.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Are the restaurants at Lexis Hibiscus Halal-certified?</summary>
+            <div class="faq-answer">Yes, the resort's main dining outlets—including Roselle Coffee House—serve Halal-certified cuisine.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Where can I find Japanese or Western specialty dining?</summary>
+            <div class="faq-answer">Visit <strong>UMI Japanese Restaurant</strong> (Ground Floor, Main Building, 12:00 PM – 10:00 PM) for Japanese cuisine, or <strong>Wave Dining</strong> (2nd Floor, Lighthouse Club) for modern Western dishes.</div>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <div class="brand-logo" style="margin-bottom: 1rem;">
+            <div class="brand-emblem">LH</div>
+            <div class="brand-text"><span>Lexis Hibiscus</span><span>Port Dickson</span></div>
+          </div>
+          <p style="font-size: 0.88rem; color: rgba(248,240,231,0.78); max-width: 340px;">An iconic luxury beach resort managed by Lexis Hotel Group, celebrating Malaysian heritage and overwater tranquility.</p>
+        </div>
+        <div>
+          <h4 class="footer-heading">Site Map</h4>
+          <ul class="sitemap-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us &amp; Profile</a></li>
+            <li><a href="accommodation.html">Rooms &amp; Villas</a></li>
+            <li><a href="facilities.html">Facilities &amp; Activities</a></li>
+            <li><a href="dining.html">Restaurants &amp; Dining</a></li>
+            <li><a href="gallery.html">Photo Gallery</a></li>
+            <li><a href="dining-reservation.html">Dining Reservations</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4 class="footer-heading">Dining Desk</h4>
+          <p>&#128205; 12th Mile, Jalan Pantai, Pasir Panjang, 71250 Port Dickson, Negeri Sembilan</p>
+          <p>&#128222; +606-660 2626</p>
+          <p>&#9993; reservations@lexishibiscuspd.com</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Lexis Hibiscus Port Dickson (Academic Corporate Project &ndash; UiTM IMD318).</span>
+        <span>Created: Nov 2026 | Last Updated: Dec 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button type="button" id="backToTop" aria-label="Back to top" style="
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    width: 44px;
+    height: 44px;
+    border: 1px solid var(--soft-champagne, #e2c391);
+    background: var(--midnight-teal, #064653);
+    color: var(--soft-champagne, #e2c391);
+    font-size: 1.2rem;
+    cursor: pointer;
+    border-radius: 4px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease, transform 0.25s ease;
+    z-index: 999;
+  ">&#8593;</button>
+
+  <!-- Interactive Scripts -->
+  <script>
+    function toggleMobileMenu() { document.getElementById('navLinks').classList.toggle('show'); }
+
+    function toggleTextSize() {
+      const active = document.body.classList.toggle('large-text');
+      localStorage.setItem('a11yLargeText', active ? 'on' : 'off');
+    }
+
+    function toggleTextOnly() {
+      const active = document.body.classList.toggle('text-only-mode');
+      localStorage.setItem('a11yTextOnly', active ? 'on' : 'off');
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      if (localStorage.getItem('a11yLargeText') === 'on') document.body.classList.add('large-text');
+      if (localStorage.getItem('a11yTextOnly') === 'on') document.body.classList.add('text-only-mode');
+    });
+
+    function handleSiteSearch(e) {
+      e.preventDefault();
+      const q = document.getElementById('siteSearch').value.toLowerCase().trim();
+      if (!q) return;
+
+      if (q.includes('umi') || q.includes('japanese') || q.includes('japan') || q.includes('sushi') || q.includes('sashimi')) {
+        window.location.href = 'umi.html';
+      } else if (q.includes('roselle') || q.includes('buffet') || q.includes('coffee house') || q.includes('breakfast')) {
+        window.location.href = 'roselle.html';
+      } else if (q.includes('coralz') || q.includes('bistro') || q.includes('pastry') || q.includes('pastries') || q.includes('ice cream')) {
+        window.location.href = 'coralz.html';
+      } else if (q.includes('captain') || q.includes('lounge') || q.includes('cake') || q.includes('sandwich')) {
+        window.location.href = 'captain-lounge.html';
+      } else if (q.includes('wave') || q.includes('western') || q.includes('steak')) {
+        window.location.href = 'wave-dining.html';
+      } else if (q.includes('horizon') || q.includes('deck') || q.includes('extension')) {
+        window.location.href = 'horizon-deck.html';
+      } else if (q.includes('reserve') || q.includes('reservation') || q.includes('book') || q.includes('in-room') || q.includes('in room') || q.includes('table')) {
+        window.location.href = 'dining-reservation.html';
+      } else if (q.includes('explore') || q.includes('compare') || q.includes('guide') || q.includes('directory')) {
+        window.location.href = 'explore-dining.html';
+      } else if (q.includes('food') || q.includes('eat') || q.includes('dining') || q.includes('restaurant') || q.includes('menu')) {
+        window.location.href = 'dining.html';
+      } else if (q.includes('room') || q.includes('villa') || q.includes('suite') || q.includes('stay')) {
+        window.location.href = 'accommodation.html';
+      } else if (q.includes('pool') || q.includes('spa') || q.includes('facility') || q.includes('activity')) {
+        window.location.href = 'facilities.html';
+      } else if (q.includes('photo') || q.includes('gallery') || q.includes('picture')) {
+        window.location.href = 'gallery.html';
+      } else if (q.includes('about') || q.includes('history') || q.includes('profile')) {
+        window.location.href = 'about.html';
+      } else if (q.includes('home')) {
+        window.location.href = 'index.html';
+      } else {
+        alert('No exact match found for "' + q + '". Showing all dining options.');
+        window.location.href = 'explore-dining.html';
+      }
+    }
+
+    const backToTopBtn = document.getElementById('backToTop');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 300) {
+        backToTopBtn.style.opacity = '1';
+        backToTopBtn.style.pointerEvents = 'auto';
+      } else {
+        backToTopBtn.style.opacity = '0';
+        backToTopBtn.style.pointerEvents = 'none';
+      }
+    });
+    backToTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    const revealItems = document.querySelectorAll('section, .villa-card');
+    revealItems.forEach(el => el.classList.add('reveal'));
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    revealItems.forEach(el => revealObserver.observe(el));
+  </script>
+</body>
+</html>

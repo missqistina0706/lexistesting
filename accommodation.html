@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pool villas and suites at Lexis Hibiscus Port Dickson.">
+  <meta name="author" content="IMD318 Corporate Website Group - Universiti Teknologi MARA (UiTM)">
+  <title>Accommodation | Lexis Hibiscus Port Dickson</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap');
+
+    :root {
+      --midnight-teal: #064653;
+      --ocean-blue: #287F91;
+      --blush-pink: #E8A0A8;
+      --dusty-rose: #C96F83;
+      --warm-ivory: #F8F0E7;
+      --soft-champagne: #D9B77E;
+      --dark-teal-deep: #04323b;
+      --text-dark: #1d2d30;
+      --text-muted: #5a6e73;
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', Arial, sans-serif;
+      --transition: all 0.35s ease;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--warm-ivory);
+      color: var(--text-dark);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+    body.large-text { font-size: 19px; }
+    body.text-only-mode img, body.text-only-mode .hero-bg { display: none !important; }
+    body.text-only-mode { background: #ffffff !important; color: #000000 !important; }
+
+    h1, h2, h3, h4 {
+      font-family: var(--font-serif);
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      line-height: 1.2;
+    }
+    a { text-decoration: none; color: inherit; transition: var(--transition); }
+    ul { list-style: none; }
+    img { max-width: 100%; display: block; }
+    .container { width: 90%; max-width: 1240px; margin: 0 auto; }
+
+    .utility-bar {
+      background-color: var(--dark-teal-deep);
+      color: var(--warm-ivory);
+      font-size: 0.78rem;
+      padding: 0.45rem 0;
+      border-bottom: 1px solid rgba(217, 183, 126, 0.2);
+    }
+    .utility-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; }
+    .a11y-controls button {
+      background: transparent;
+      border: 1px solid var(--soft-champagne);
+      color: var(--warm-ivory);
+      padding: 0.2rem 0.6rem;
+      font-size: 0.72rem;
+      cursor: pointer;
+      margin-right: 0.4rem;
+      border-radius: 2px;
+      transition: var(--transition);
+    }
+    .a11y-controls button:hover { background: var(--soft-champagne); color: var(--midnight-teal); }
+    .site-search-form { display: flex; align-items: center; gap: 0.3rem; }
+    .site-search-form input {
+      padding: 0.25rem 0.6rem;
+      border: 1px solid rgba(217, 183, 126, 0.4);
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--warm-ivory);
+      font-size: 0.78rem;
+      border-radius: 2px;
+    }
+    .site-search-form input::placeholder { color: rgba(248, 240, 231, 0.65); }
+    .site-search-form button {
+      background: var(--soft-champagne);
+      color: var(--midnight-teal);
+      border: none;
+      padding: 0.28rem 0.7rem;
+      font-size: 0.75rem;
+      font-weight: 600;
+      cursor: pointer;
+      border-radius: 2px;
+    }
+
+    .navbar {
+      background-color: var(--midnight-teal);
+      color: var(--warm-ivory);
+      padding: 1.1rem 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      border-bottom: 1px solid rgba(217, 183, 126, 0.25);
+    }
+    .nav-container { display: flex; justify-content: space-between; align-items: center; }
+    .brand-logo { display: flex; align-items: center; gap: 0.75rem; }
+    .brand-emblem {
+      width: 36px; height: 36px;
+      border: 1.5px solid var(--soft-champagne);
+      border-radius: 50% 50% 4px 4px;
+      display: flex; align-items: center; justify-content: center;
+      color: var(--blush-pink);
+      font-family: var(--font-serif);
+      font-size: 1.2rem;
+      font-weight: 700;
+    }
+    .brand-text span:first-child {
+      display: block; font-family: var(--font-serif); font-size: 1.35rem;
+      letter-spacing: 0.14em; color: var(--warm-ivory); text-transform: uppercase;
+    }
+    .brand-text span:last-child {
+      display: block; font-size: 0.65rem; letter-spacing: 0.22em;
+      color: var(--soft-champagne); text-transform: uppercase;
+    }
+    .nav-links { display: flex; align-items: center; gap: 1.6rem; }
+    .nav-links a {
+      font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.14em;
+      color: var(--warm-ivory); position: relative; padding-bottom: 4px;
+    }
+    .nav-links a::after {
+      content: ''; position: absolute; bottom: 0; left: 0; width: 0; height: 1.5px;
+      background-color: var(--soft-champagne); transition: var(--transition);
+    }
+    .nav-links a:hover::after, .nav-links a.active::after { width: 100%; }
+    .nav-links a.active { color: var(--soft-champagne); }
+
+    .btn-champagne {
+      background-color: var(--soft-champagne); color: var(--midnight-teal) !important;
+      padding: 0.65rem 1.35rem; font-size: 0.76rem; font-weight: 600;
+      text-transform: uppercase; letter-spacing: 0.14em; border: 1px solid var(--soft-champagne);
+      cursor: pointer; display: inline-block; transition: var(--transition);
+    }
+    .btn-champagne:hover { background-color: transparent; color: var(--soft-champagne) !important; }
+    .btn-outline-champagne {
+      background-color: transparent; color: var(--soft-champagne);
+      padding: 0.65rem 1.5rem; font-size: 0.76rem; font-weight: 600;
+      text-transform: uppercase; letter-spacing: 0.14em; border: 1px solid var(--soft-champagne);
+      cursor: pointer; display: inline-block; transition: var(--transition);
+    }
+    .btn-outline-champagne:hover { background-color: var(--soft-champagne); color: var(--midnight-teal); }
+    .mobile-toggle {
+      display: none; background: none; border: 1px solid var(--soft-champagne);
+      color: var(--soft-champagne); font-size: 1.3rem; padding: 0.25rem 0.6rem; cursor: pointer;
+    }
+
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 0.8rem;
+      font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.25em;
+      color: var(--soft-champagne); margin-bottom: 0.9rem;
+    }
+    .eyebrow::before, .eyebrow::after { content: ''; width: 28px; height: 1px; background-color: var(--soft-champagne); }
+    .eyebrow.rose { color: var(--dusty-rose); }
+    .eyebrow.rose::before, .eyebrow.rose::after { background-color: var(--dusty-rose); }
+
+    .page-banner {
+      background: linear-gradient(rgba(6, 70, 83, 0.82), rgba(4, 50, 59, 0.9)),
+                  url('accom1.png') center/cover no-repeat;
+      color: var(--warm-ivory); text-align: center; padding: 5rem 1.5rem;
+    }
+    .page-banner h1 { font-size: clamp(2.2rem, 4.5vw, 3.6rem); text-transform: uppercase; margin-bottom: 0.8rem; }
+    .page-banner .btn-champagne, .page-banner .btn-outline-champagne { margin: 0 0.35rem; }
+
+    .section-ivory {
+      background-color: var(--warm-ivory);
+      color: var(--text-dark);
+      padding: 5rem 0;
+    }
+    .section-ivory.tower {
+      border-top: 1px solid rgba(6, 70, 83, 0.14);
+      background-color: #f3eae0;
+    }
+    .section-header { text-align: center; max-width: 680px; margin: 0 auto 3.5rem; }
+    .section-header h2 {
+      font-size: clamp(2rem, 3.6vw, 2.9rem);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 0.85rem;
+      color: var(--midnight-teal);
+    }
+    .section-header p { font-size: 0.95rem; color: var(--text-muted); }
+
+    .cards-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2rem;
+    }
+    .villa-card {
+      flex: 0 1 calc((100% - 4rem) / 3);
+      max-width: calc((100% - 4rem) / 3);
+      background-color: #ffffff;
+      border: 1px solid rgba(6, 70, 83, 0.14);
+      box-shadow: 0 10px 26px rgba(6, 70, 83, 0.06);
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+    }
+    .villa-card:hover { transform: translateY(-6px); border-color: var(--ocean-blue); }
+    .villa-img { height: 240px; overflow: hidden; position: relative; }
+    .villa-img > img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease; cursor: zoom-in; }
+    .villa-card:hover .villa-img > img { transform: scale(1.06); }
+
+    .villa-slider {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+    }
+    .villa-slide {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+      cursor: zoom-in;
+    }
+    .villa-slide.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+    .slider-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 20;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1.5px solid var(--soft-champagne);
+      background-color: rgba(4, 50, 59, 0.88);
+      color: var(--warm-ivory);
+      font-size: 1.5rem;
+      line-height: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    .slider-arrow:hover {
+      background-color: var(--soft-champagne);
+      color: var(--midnight-teal);
+    }
+    .slider-arrow.prev { left: 10px; }
+    .slider-arrow.next { right: 10px; }
+
+    .slider-dots {
+      position: absolute;
+      bottom: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 20;
+      display: flex;
+      gap: 7px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background-color: rgba(4, 50, 59, 0.8);
+    }
+    .slider-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      border: none;
+      background-color: rgba(248, 240, 231, 0.6);
+      cursor: pointer;
+      padding: 0;
+      transition: var(--transition);
+    }
+    .slider-dot.active {
+      background-color: var(--soft-champagne);
+      transform: scale(1.25);
+    }
+    .slider-counter {
+      position: absolute;
+      bottom: 10px;
+      left: 12px;
+      z-index: 20;
+      background-color: rgba(4, 50, 59, 0.86);
+      color: var(--warm-ivory);
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      padding: 2px 7px;
+      border-radius: 2px;
+    }
+    .villa-body { padding: 1.6rem; flex-grow: 1; display: flex; flex-direction: column; justify-content: space-between; }
+    .villa-content { display: flex; flex-direction: column; height: 100%; }
+    .villa-body h3 { font-size: 1.35rem; text-transform: uppercase; color: var(--midnight-teal); margin-bottom: 0.5rem; }
+    .villa-body p { font-size: 0.88rem; color: var(--text-dark); margin-bottom: 0.85rem; }
+    .facility-list {
+      margin: 1.1rem 0 0.4rem;
+      padding-top: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+    .facility-list li {
+      font-size: 0.8rem;
+      line-height: 1.75;
+      color: var(--text-dark);
+      position: relative;
+      padding-left: 1.15rem;
+    }
+    .facility-list li::before { content: '•'; position: absolute; left: 0; color: var(--dusty-rose); }
+
+    .lightbox-modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 2000;
+      background-color: rgba(4, 30, 36, 0.92);
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+    }
+    .lightbox-modal.open { display: flex; }
+    .lightbox-box {
+      position: relative;
+      max-width: 920px;
+      width: 100%;
+      text-align: center;
+    }
+    .lightbox-box img {
+      width: 100%;
+      max-height: 78vh;
+      object-fit: contain;
+      margin: 0 auto;
+      border: 1.5px solid var(--soft-champagne);
+      background: #04323b;
+    }
+    .lightbox-caption {
+      margin-top: 0.75rem;
+      color: var(--warm-ivory);
+      font-size: 0.9rem;
+      letter-spacing: 0.04em;
+    }
+    .lightbox-close {
+      position: fixed;
+      top: 20px;
+      right: 26px;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 1.5px solid var(--soft-champagne);
+      background: rgba(4, 50, 59, 0.9);
+      color: var(--warm-ivory);
+      font-size: 1.6rem;
+      line-height: 1;
+      cursor: pointer;
+    }
+    .lightbox-close:hover { background: var(--soft-champagne); color: var(--midnight-teal); }
+    .lightbox-nav {
+      position: fixed;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1.5px solid var(--soft-champagne);
+      background: rgba(4, 50, 59, 0.9);
+      color: var(--warm-ivory);
+      font-size: 1.8rem;
+      line-height: 1;
+      cursor: pointer;
+    }
+    .lightbox-nav:hover { background: var(--soft-champagne); color: var(--midnight-teal); }
+    .lightbox-nav.prev { left: 20px; }
+    .lightbox-nav.next { right: 20px; }
+
+    .site-footer {
+      background-color: var(--dark-teal-deep); color: var(--warm-ivory);
+      padding: 4rem 0 2rem; border-top: 1px solid rgba(217, 183, 126, 0.3);
+    }
+    .footer-top {
+      display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 2.5rem;
+      padding-bottom: 2.5rem; border-bottom: 1px solid rgba(217, 183, 126, 0.2);
+    }
+    .footer-heading {
+      font-family: var(--font-serif); font-size: 1.2rem; color: var(--soft-champagne);
+      text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 1rem;
+    }
+    .sitemap-links { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.5rem 1.2rem; font-size: 0.88rem; }
+    .sitemap-links a:hover { color: var(--blush-pink); }
+    .footer-contact p { font-size: 0.88rem; margin-bottom: 0.5rem; color: rgba(248, 240, 231, 0.85); }
+    .footer-bottom {
+      padding-top: 1.5rem; display: flex; justify-content: space-between; flex-wrap: wrap;
+      gap: 1rem; font-size: 0.78rem; color: rgba(248, 240, 231, 0.65);
+    }
+
+    @media (max-width: 960px) {
+      .villa-card { flex: 0 1 calc((100% - 2rem) / 2); max-width: calc((100% - 2rem) / 2); }
+      .footer-top { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 768px) {
+      .mobile-toggle { display: block; }
+      .nav-links {
+        display: none; flex-direction: column; position: absolute; top: 100%; left: 0; width: 100%;
+        background: var(--midnight-teal); padding: 1.5rem; border-bottom: 1px solid var(--soft-champagne);
+      }
+      .nav-links.show { display: flex; }
+      .villa-card { flex: 0 1 100%; max-width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="a11y-controls" aria-label="Accessibility Options">
+        <span>Accessibility:</span>
+        <button type="button" onclick="toggleTextSize()">A+ Text Size</button>
+        <button type="button" onclick="toggleTextOnly()">Text-Only Mode</button>
+        <a href="#main-content" style="color: var(--soft-champagne); margin-left: 0.5rem;">Skip to Content</a>
+      </div>
+      <form class="site-search-form" onsubmit="handleSiteSearch(event)">
+        <label for="siteSearch" style="display:none;">Search Website</label>
+        <input type="text" id="siteSearch" placeholder="Search villas, dining, history...">
+        <button type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <div class="brand-emblem">LH</div>
+        <div class="brand-text">
+          <span>Lexis Hibiscus</span>
+          <span>Port Dickson &bull; Malaysia</span>
+        </div>
+      </a>
+      <button class="mobile-toggle" onclick="toggleMobileMenu()" aria-label="Toggle Menu">&#9776;</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="accommodation.html" class="active">Accommodation</a>
+        <a href="facilities.html">Facilities</a>
+        <a href="dining.html">Dining</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html" class="btn-champagne">Book Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-banner" id="main-content">
+    <div class="container">
+      <div class="eyebrow">Villas &amp; Suites</div>
+      <h1>Accommodation</h1>
+      <p style="max-width: 660px; margin: 0 auto 1.5rem; color: rgba(248,240,231,0.9);">Discover 639 luxurious pool villas and suites, blending overwater tranquility with elevated sea views.</p>
+      <a href="#water" class="btn-champagne">Water Villas</a>
+      <a href="#tower" class="btn-outline-champagne">Tower Block</a>
+    </div>
+  </section>
+
+  <main>
+    <section class="section-ivory" id="water">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow rose">Above The Sea</div>
+          <h2>Water Villas &amp; Suites</h2>
+          <p>Five ways to stay overwater off Port Dickson.</p>
+        </div>
+        <div class="cards-grid">
+          <article class="villa-card">
+            <div class="villa-img">
+              <div class="villa-slider" data-slide-index="0">
+                <img class="villa-slide active" src="executive1.png" alt="Executive Pool Villa View 1">
+                <img class="villa-slide" src="executive2.png" alt="Executive Pool Villa View 2">
+                <img class="villa-slide" src="executive3.png" alt="Executive Pool Villa View 3">
+                <img class="villa-slide" src="executive4.png" alt="Executive Pool Villa View 4">
+                <img class="villa-slide" src="executive5.png" alt="Executive Pool Villa View 5">
+                <span class="slider-counter">1 / 5</span>
+                <button type="button" class="slider-arrow prev" aria-label="Previous photo" onclick="changeSlide(this, -1)">&#8249;</button>
+                <button type="button" class="slider-arrow next" aria-label="Next photo" onclick="changeSlide(this, 1)">&#8250;</button>
+                <div class="slider-dots">
+                  <button type="button" class="slider-dot active" aria-label="Photo 1" onclick="goToSlide(this, 0)"></button>
+                  <button type="button" class="slider-dot" aria-label="Photo 2" onclick="goToSlide(this, 1)"></button>
+                  <button type="button" class="slider-dot" aria-label="Photo 3" onclick="goToSlide(this, 2)"></button>
+                  <button type="button" class="slider-dot" aria-label="Photo 4" onclick="goToSlide(this, 3)"></button>
+                  <button type="button" class="slider-dot" aria-label="Photo 5" onclick="goToSlide(this, 4)"></button>
+                </div>
+              </div>
+            </div>
+            <div class="villa-body">
+              <div class="villa-content">
+                <h3>Executive Pool Villa</h3>
+                <p>Positioned along the "leaf" boardwalk closest to the main building, the Executive Pool Villa is the entry-level overwater option.</p>
+                <ul class="facility-list">
+                  <li><strong>Size &amp; Capacity:</strong> 764–770 sq ft (71 m²), accommodating up to 4 guests with 2 King beds in an open studio layout.</li>
+                  <li><strong>Key Features &amp; Facilities:</strong> Includes a glass floor panel to view marine life below, a covered balcony with a private dip pool (non-heated) and steam room, a standing rain shower (no bathtub), flat-screen TV, mini-fridge, coffee/tea maker, safe, and free Wi-Fi.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="villa-card">
+            <div class="villa-img">
+              <div class="villa-slider" data-slide-index="0">
+                <img class="villa-slide active" src="pre1.png" alt="Premium Pool Villa View 1">
+                <img class="villa-slide" src="pre2.png" alt="Premium Pool Villa View 2">
+                <img class="villa-slide" src="pre3.png" alt="Premium Pool Villa View 3">
+                <img class="villa-slide" src="pre4.png" alt="Premium Pool Villa View 4">
+                <img class="villa-slide" src="pre5.png" alt="Premium Pool Villa View 5">
+                <span class="slider-counter">1 / 5</span>
+                <button type="button" class="slider-arrow prev" aria-label="Previous photo" onclick="changeSlide(this, -1)">&#8249;</button>
+                <button type="button" class="slider-arrow next" aria-label="Next photo" onclick="changeSlide(this, 1)">&#8250;</button>
+                <div class="slider-dots">
+                  <button type="button" class="slider-dot active" aria-label="Photo 1" onclick="goToSlide(this, 0)"></button>
+                  <button type="button" class="slider-dot" aria-label="Photo 2" onclick="goToSlide(this, 1)"></button>
+                  <button type="button" class="slider-dot" aria-label="Photo 3" onclick="goToSlide(this, 2)"></button>
+                  <button type="button" class="slider-dot" aria-label="Photo 4" onclick="goToSlide(this, 3)"></button>
+                  <button type="button" class="slider-dot" aria-label="Photo 5" onclick="goToSlide(this, 4)"></button>
+                </div>
+              </div>
+            </div>
+            <div class="villa-body">
+              <div class="villa-content">
+                <h3>Premium Pool Villa</h3>
+                <p>Located along the inner and outer rings of the hibiscus "petals," the Premium Pool Villa adds extra floor space and a bathtub, available in Standard, Beach View, or Sea View tiers.</p>
+                <ul class="facility-list">
+                  <li><strong>Size &amp; Capacity:</strong> 872 sq ft (81 m²), accommodating up to 4 guests with 2 King beds.</li>
+                  <li><strong>Key Features &amp; Facilities:</strong> Upgrades to a larger bathroom with a separate bathtub, floor-to-ceiling glass sliding doors, marine-viewing glass floor panel, private balcony dip pool, steam room, and upgraded bath amenities.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="villa-card">
+            <div class="villa-img">
+              <div class="villa-slider" data-slide-index="0">
+                <img class="villa-slide active" src="pano1.png" alt="Panorama Pool Villa View 1">
+                <img class="villa-slide" src="pano2.png" alt="Panorama Pool Villa View 2">
+                <img class="villa-slide" src="pano3.png" alt="Panorama Pool Villa View 3">
+                <img class="villa-slide" src="pano4.png" alt="Panorama Pool Villa View 4">
+                <img class="villa-slide" src="pano5.png" alt="Panorama Pool Villa View 5">
+                <span class="slider-counter">1 / 5</span>
+                <button type="button" class="slider-arrow prev" aria-label="Previous photo" onclick="changeSlide(this, -1)">&#8249;</button>
+                <button type="button" class="slider-arrow next" aria-label="Next photo" onclick="changeSlide(this, 1)">&#8250;</button>
+                <div class="slider-dots">
+                  <button type="button" class="slider-dot active" aria-label="Photo 1" onclick="goToSlide(this, 0)"></button>
+                  <button type="button" class="slider-dot" aria-label="Photo 2" onclick="goToSlide(this, 1)"></button>
+                  <button type="button" class="slider-dot" aria-label="Photo 3" onclick="goToSlide(this, 2)"></button>
+                  <button type="button" class="slider-dot" aria-label="Photo 4" onclick="goToSlide(this, 3)"></button>
+                  <button type="button" class="slider-dot" aria-label="Photo 5" onclick="goToSlide(this, 4)"></button>
+                </div>
+              </div>
+            </div>
+            <div class="villa-body">
+              <div class="villa-content">
+                <h3>Panorama Pool Villa</h3>
+                <p>Situated along the central "style" boardwalk leading toward the tip of the flower, the Panorama Pool Villa offers wider, unobstructed Beach View or Sea View perspectives.</p>
+                <ul class="facility-list">
+                  <li><strong>Size &amp; Capacity:</strong> 926 sq ft (86 m²), accommodating up to 4 guests with 2 King beds.</li>
+                  <li><strong>Key Features &amp; Facilities:</strong> Features an expanded balcony deck, private dip pool, steam room, freestanding bathtub, glass floor panel, and full-height glass windows.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="villa-card">
+            <div class="villa-img">
+              <div class="villa-slider" data-slide-index="0">
+                <img class="villa-slide active" src="imp1.png" alt="Imperial Suite View 1">
+                <img class="villa-slide" src="imp2.png" alt="Imperial Suite View 2">
+                <img class="villa-slide" src="imp3.png" alt="Imperial Suite View 3">
+                <img class="villa-slide" src="imp4.png" alt="Imperial Suite View 4">
+                <img class="villa-slide" src="imp5.png" alt="Imperial Suite View 5">
+                <span class="slider-counter">1 / 5</span>
+                <button type="button" class="slider-arrow prev" aria-label="Previous photo" onclick="changeSlide(this, -1)">&#8249;</button>
+                <button type="button" class="slider-arrow next" aria-label="Next photo" onclick="changeSlide(this, 1)">&#8250;</button>
+                <div class="slider-dots">
+                  <button type="button" class="slider-dot active" aria-label="Photo 1" onclick="goToSlide(this, 0)"></button>
+                  <button type="button" class="slider-dot" aria-label="Photo 2" onclick="goToSlide(this, 1)"></button>
+                  <button type="button" class="slider-dot" aria-label="Photo 3" onclick="goToSlide(this, 2)"></button>
+                  <button type="button" class="slider-dot" aria-label="Photo 4" onclick="goToSlide(this, 3)"></button>
+                  <button type="button" class="slider-dot" aria-label="Photo 5" onclick="goToSlide(this, 4)"></button>
+                </div>
+              </div>
+            </div>
+            <div class="villa-body">
+              <div class="villa-content">
+                <h3>Imperial Suite</h3>
+                <p>Set at the upper "stigma" section far out over the water, the Imperial Suite is a single-level luxury suite built for families or groups wanting separate rooms and VIP perks.</p>
+                <ul class="facility-list">
+                  <li><strong>Size &amp; Capacity:</strong> 2,605 sq ft (242 m²), accommodating up to 6 guests across 2 separate bedrooms (3 King beds total) with en-suite bathrooms.</li>
+                  <li><strong>Key Features &amp; Facilities:</strong> Boasts a private infinity pool, steam room, spacious living and dining room, bar counter with kitchenette and full fridge, pod coffee machine, guest powder room, glass floor panel, and Lighthouse Club VIP privileges (private check-in/out, complimentary daily breakfast, and evening cocktails).</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="villa-card">
+            <div class="villa-img">
+              <div class="villa-slider" data-slide-index="0">
+                <img class="villa-slide active" src="pres1.png" alt="Presidential Suite View 1">
+                <img class="villa-slide" src="pres2.png" alt="Presidential Suite View 2">
+                <img class="villa-slide" src="pres3.png" alt="Presidential Suite View 3">
+                <img class="villa-slide" src="pres4.png" alt="Presidential Suite View 4">
+                <img class="villa-slide" src="pres5.png" alt="Presidential Suite View 5">
+                <span class="slider-counter">1 / 5</span>
+                <button type="button" class="slider-arrow prev" aria-label="Previous photo" onclick="changeSlide(this, -1)">&#8249;</button>
+                <button type="button" class="slider-arrow next" aria-label="Next photo" onclick="changeSlide(this, 1)">&#8250;</button>
+                <div class="slider-dots">
+                  <button type="button" class="slider-dot active" aria-label="Photo 1" onclick="goToSlide(this, 0)"></button>
+                  <button type="button" class="slider-dot" aria-label="Photo 2" onclick="goToSlide(this, 1)"></button>
+                  <button type="button" class="slider-dot" aria-label="Photo 3" onclick="goToSlide(this, 2)"></button>
+                  <button type="button" class="slider-dot" aria-label="Photo 4" onclick="goToSlide(this, 3)"></button>
+                  <button type="button" class="slider-dot" aria-label="Photo 5" onclick="goToSlide(this, 4)"></button>
+                </div>
+              </div>
+            </div>
+            <div class="villa-body">
+              <div class="villa-content">
+                <h3>Presidential Suite</h3>
+                <p>Occupying the very tip of the hibiscus flower, the Presidential Suite is a two-storey duplex offering maximum privacy and panoramic ocean views.</p>
+                <ul class="facility-list">
+                  <li><strong>Size &amp; Capacity:</strong> 4,112 sq ft (382 m²) duplex, accommodating up to 8 guests across 4 bedrooms (5 King beds total; 3 bedrooms with attached bathrooms and 1 bedroom without).</li>
+                  <li><strong>Key Features &amp; Facilities:</strong> Equipped with 2 private infinity pools, an outdoor jacuzzi, steam room, 3 bathtubs, expansive living and dining areas, kitchenette and bar counter, pod coffee machine, glass floor panel, and Lighthouse Club VIP privileges.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-ivory tower" id="tower">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow rose">Onshore Living</div>
+          <h2>Tower Block</h2>
+          <p>Onshore stays with a view from above.</p>
+        </div>
+        <div class="cards-grid">
+          <article class="villa-card">
+            <div class="villa-img">
+              <div class="villa-slider" data-slide-index="0">
+                <img class="villa-slide active" src="sky1.png" alt="Sky Pool Villa View 1">
+                <img class="villa-slide" src="sky2.png" alt="Sky Pool Villa View 2">
+                <img class="villa-slide" src="sky3.png" alt="Sky Pool Villa View 3">
+                <img class="villa-slide" src="sky4.png" alt="Sky Pool Villa View 4">
+                <img class="villa-slide" src="sky5.png" alt="Sky Pool Villa View 5">
+                <span class="slider-counter">1 / 5</span>
+                <button type="button" class="slider-arrow prev" aria-label="Previous photo" onclick="changeSlide(this, -1)">&#8249;</button>
+                <button type="button" class="slider-arrow next" aria-label="Next photo" onclick="changeSlide(this, 1)">&#8250;</button>
+                <div class="slider-dots">
+                  <button type="button" class="slider-dot active" aria-label="Photo 1" onclick="goToSlide(this, 0)"></button>
+                  <button type="button" class="slider-dot" aria-label="Photo 2" onclick="goToSlide(this, 1)"></button>
+                  <button type="button" class="slider-dot" aria-label="Photo 3" onclick="goToSlide(this, 2)"></button>
+                  <button type="button" class="slider-dot" aria-label="Photo 4" onclick="goToSlide(this, 3)"></button>
+                  <button type="button" class="slider-dot" aria-label="Photo 5" onclick="goToSlide(this, 4)"></button>
+                </div>
+              </div>
+            </div>
+            <div class="villa-body">
+              <div class="villa-content">
+                <h3>Sky Pool Villa</h3>
+                <p>A bright onshore villa in the tower with a view of the waterfront and sea.</p>
+                <ul class="facility-list">
+                  <li><strong>Size &amp; Capacity:</strong> Measures up to 1,040 sq ft (96 m²) and accommodates up to 4 guests with 2 King-sized beds in one spacious room.</li>
+                  <li><strong>Pool &amp; Spa Facilities:</strong> Includes a private dip pool (non-heated) and a personal steam room on the covered balcony, plus an indoor bathroom equipped with a bathtub and separate shower.</li>
+                  <li><strong>Room Amenities:</strong> Flat-screen TV with satellite channels, complimentary Wi-Fi, air conditioning, in-room safe, ironing facilities, mini-fridge, and coffee/tea-making facilities.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="villa-card">
+            <div class="villa-img">
+              <div class="villa-slider" data-slide-index="0">
+                <img class="villa-slide active" src="royal1.png" alt="Royal Suite View 1">
+                <img class="villa-slide" src="royal2.png" alt="Royal Suite View 2">
+                <img class="villa-slide" src="royal3.png" alt="Royal Suite View 3">
+                <img class="villa-slide" src="royal4.png" alt="Royal Suite View 4">
+                <img class="villa-slide" src="royal5.png" alt="Royal Suite View 5">
+                <span class="slider-counter">1 / 5</span>
+                <button type="button" class="slider-arrow prev" aria-label="Previous photo" onclick="changeSlide(this, -1)">&#8249;</button>
+                <button type="button" class="slider-arrow next" aria-label="Next photo" onclick="changeSlide(this, 1)">&#8250;</button>
+                <div class="slider-dots">
+                  <button type="button" class="slider-dot active" aria-label="Photo 1" onclick="goToSlide(this, 0)"></button>
+                  <button type="button" class="slider-dot" aria-label="Photo 2" onclick="goToSlide(this, 1)"></button>
+                  <button type="button" class="slider-dot" aria-label="Photo 3" onclick="goToSlide(this, 2)"></button>
+                  <button type="button" class="slider-dot" aria-label="Photo 4" onclick="goToSlide(this, 3)"></button>
+                  <button type="button" class="slider-dot" aria-label="Photo 5" onclick="goToSlide(this, 4)"></button>
+                </div>
+              </div>
+            </div>
+            <div class="villa-body">
+              <div class="villa-content">
+                <h3>Royal Suite</h3>
+                <p>A top-floor suite with sea views and generous living and dining space.</p>
+                <ul class="facility-list">
+                  <li><strong>Size &amp; Capacity:</strong> Spans 1,930 sq ft (179 m²) and features 2 separate bedrooms (1 King bed in each with en-suite bathrooms) alongside a large living room, dining area, and kitchenette/pantry.</li>
+                  <li><strong>Pool &amp; Spa Facilities:</strong> Features a private balcony pool, an outdoor steam room, a private sauna inside the master bedroom, a bathtub, and an extra guest powder room.</li>
+                  <li><strong>Amenities &amp; VIP Perks:</strong> Equipped with a private capsule coffee machine, luxury bath amenities, and full Lighthouse Club privileges (VIP check-in/check-out, complimentary daily breakfast from 7:00 AM – 11:00 AM, and evening cocktails with canapés from 5:00 PM – 7:00 PM at Wave Dining).</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox-modal" id="lightboxModal" onclick="handleLightboxBackdrop(event)">
+    <button type="button" class="lightbox-close" aria-label="Close" onclick="closeLightbox()">&times;</button>
+    <button type="button" class="lightbox-nav prev" id="lbPrev" aria-label="Previous image" onclick="stepLightbox(-1)">&#8249;</button>
+    <div class="lightbox-box">
+      <img id="lightboxImg" src="" alt="">
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+    <button type="button" class="lightbox-nav next" id="lbNext" aria-label="Next image" onclick="stepLightbox(1)">&#8250;</button>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <div class="brand-logo" style="margin-bottom: 1rem;">
+            <div class="brand-emblem">LH</div>
+            <div class="brand-text">
+              <span>Lexis Hibiscus</span>
+              <span>Port Dickson</span>
+            </div>
+          </div>
+          <p style="font-size: 0.88rem; color: rgba(248,240,231,0.78); max-width: 340px;">
+            An iconic luxury beach resort managed by Lexis Hotel Group, celebrating Malaysian heritage and overwater tranquility.
+          </p>
+        </div>
+        <div>
+          <h4 class="footer-heading">Site Map</h4>
+          <ul class="sitemap-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us &amp; Profile</a></li>
+            <li><a href="accommodation.html">Rooms &amp; Villas</a></li>
+            <li><a href="facilities.html">Facilities &amp; Activities</a></li>
+            <li><a href="dining.html">Restaurants &amp; Dining</a></li>
+            <li><a href="gallery.html">Photo Gallery</a></li>
+            <li><a href="contact.html">Contact &amp; Booking</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4 class="footer-heading">Contact &amp; Location</h4>
+          <p>&#128205; 12th Mile, Jalan Pantai, Pasir Panjang, 71250 Port Dickson, Negeri Sembilan</p>
+          <p>&#128222; +606-660 2626</p>
+          <p>&#9993; reservations@lexishibiscuspd.com</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Lexis Hibiscus Port Dickson (Academic Corporate Project &ndash; UiTM IMD318).</span>
+        <span>Created: Nov 2026 | Last Updated: Dec 12, 2026 | Data Verified: Dec 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMobileMenu() { document.getElementById('navLinks').classList.toggle('show'); }
+    function toggleTextSize() { document.body.classList.toggle('large-text'); }
+    function toggleTextOnly() { document.body.classList.toggle('text-only-mode'); }
+
+    function changeSlide(btn, step) {
+      const slider = btn.closest('.villa-slider');
+      const slides = slider.querySelectorAll('.villa-slide');
+      const current = Number(slider.dataset.slideIndex || 0);
+      const next = (current + step + slides.length) % slides.length;
+      setSlide(slider, next);
+    }
+    function goToSlide(dot, index) {
+      const slider = dot.closest('.villa-slider');
+      setSlide(slider, index);
+    }
+    function setSlide(slider, index) {
+      const slides = slider.querySelectorAll('.villa-slide');
+      const dots = slider.querySelectorAll('.slider-dot');
+      const counter = slider.querySelector('.slider-counter');
+      slides.forEach((img, i) => img.classList.toggle('active', i === index));
+      dots.forEach((dot, i) => dot.classList.toggle('active', i === index));
+      if (counter) counter.textContent = `${index + 1} / ${slides.length}`;
+      slider.dataset.slideIndex = String(index);
+    }
+
+    let lbGroup = [];
+    let lbIndex = 0;
+
+    function openLightbox(imgs, index) {
+      lbGroup = imgs;
+      lbIndex = index;
+      renderLightbox();
+      document.getElementById('lightboxModal').classList.add('open');
+    }
+    function renderLightbox() {
+      const img = lbGroup[lbIndex];
+      if (!img) return;
+      document.getElementById('lightboxImg').src = img.currentSrc || img.src;
+      document.getElementById('lightboxImg').alt = img.alt || '';
+      const label = lbGroup.length > 1 ? `${img.alt} (${lbIndex + 1} / ${lbGroup.length})` : (img.alt || '');
+      document.getElementById('lightboxCaption').textContent = label;
+      const showNav = lbGroup.length > 1;
+      document.getElementById('lbPrev').style.display = showNav ? '' : 'none';
+      document.getElementById('lbNext').style.display = showNav ? '' : 'none';
+    }
+    function stepLightbox(step) {
+      if (lbGroup.length <= 1) return;
+      lbIndex = (lbIndex + step + lbGroup.length) % lbGroup.length;
+      renderLightbox();
+      const slider = lbGroup[0].closest('.villa-slider');
+      if (slider) setSlide(slider, lbIndex);
+    }
+    function closeLightbox() {
+      document.getElementById('lightboxModal').classList.remove('open');
+    }
+    function handleLightboxBackdrop(e) {
+      if (e.target.id === 'lightboxModal') closeLightbox();
+    }
+    document.addEventListener('keydown', (e) => {
+      const modal = document.getElementById('lightboxModal');
+      if (!modal.classList.contains('open')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowLeft') stepLightbox(-1);
+      if (e.key === 'ArrowRight') stepLightbox(1);
+    });
+
+    document.querySelectorAll('.villa-slider').forEach((slider) => {
+      const slides = Array.from(slider.querySelectorAll('.villa-slide'));
+      slides.forEach((img, i) => {
+        img.addEventListener('click', () => openLightbox(slides, i));
+      });
+    });
+    document.querySelectorAll('.villa-img > img').forEach((img) => {
+      img.addEventListener('click', () => openLightbox([img], 0));
+    });
+
+    function handleSiteSearch(e) {
+      e.preventDefault();
+      const q = document.getElementById('siteSearch').value.toLowerCase().trim();
+      if (!q) return;
+      if (q.includes('room') || q.includes('villa') || q.includes('suite')) window.location.href = 'accommodation.html';
+      else if (q.includes('food') || q.includes('eat') || q.includes('dining') || q.includes('restaurant')) window.location.href = 'dining.html';
+      else if (q.includes('pool') || q.includes('spa') || q.includes('facility') || q.includes('activity')) window.location.href = 'facilities.html';
+      else if (q.includes('photo') || q.includes('gallery')) window.location.href = 'gallery.html';
+      else if (q.includes('book') || q.includes('contact') || q.includes('location')) window.location.href = 'contact.html';
+      else window.location.href = 'about.html';
+    }
+  </script>
+</body>
+</html>
